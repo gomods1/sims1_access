@@ -46,6 +46,7 @@ activity table get out	กำลังลุกจากโต๊ะกิจก
 activity table react	กำลังแสดงปฏิกิริยาที่โต๊ะกิจกรรม
 adaga	-
 adult shove	กำลังผลักใครบางคน
+adult temper tantrum	กำลังอาละวาด
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	กำลังต่อสู้ เตะสูง
 attack win start	กำลังชนะการต่อสู้
 attack win stop	กำลังลุกขึ้นยืนหลังชนะการต่อสู้
 attraction scope room	กำลังมองหาคนที่น่าดึงดูดในห้อง
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	กำลังซ่อมสปริงเกอร์
 auto sprinkler repair start	กำลังเริ่มซ่อมสปริงเกอร์
@@ -786,6 +788,16 @@ birds love playwith nuzzle	กำลังซุกไซ้นกเลิฟ�
 birds love playwith right	กำลังเล่นกับนกเลิฟเบิร์ด เอนไปทางขวา
 birds love playwith start	กำลังเริ่มเล่นกับนกเลิฟเบิร์ด
 birds love playwith stop	กำลังเล่นกับนกเลิฟเบิร์ดเสร็จ
+birthday horn blow	กำลังเป่าแตรปาร์ตี้
+birthday horn blow stop	กำลังเป่าแตรปาร์ตี้เสร็จ
+birthday horn carry	กำลังถือแตรปาร์ตี้
+birthday horn grasp	กำลังหยิบแตรปาร์ตี้
+birthday horn grasp iktransjig	กำลังหยิบแตรปาร์ตี้
+birthday noisemaker carry	กำลังถือเครื่องทำเสียงปาร์ตี้
+birthday noisemaker grasp	กำลังหยิบเครื่องทำเสียงปาร์ตี้
+birthday noisemaker grasp iktransjig	กำลังหยิบเครื่องทำเสียงปาร์ตี้
+birthday noisemaker spin	กำลังหมุนเครื่องทำเสียงปาร์ตี้
+birthday noisemaker stop	กำลังหมุนเครื่องทำเสียงปาร์ตี้เสร็จ
 birthdaycake all	กำลังฉลองด้วยเค้กวันเกิด
 birthdaycake blowout sit	กำลังเป่าเทียนวันเกิด นั่งอยู่
 birthdaycake blowout stand	กำลังเป่าเทียนวันเกิด
@@ -1034,6 +1046,7 @@ buffet restock pro	กำลังเติมอาหารบุฟเฟต�
 bull get off	กำลังลงจากวัวกระทิงกล
 bull get on	กำลังขึ้นวัวกระทิงกล
 bull hi ccw	กำลังขี่วัวกระทิงกล หมุนเร็ว
+bull hi cw	กำลังขี่วัวกระทิงกล หมุนเร็ว
 bull hi fall l	กำลังตกจากวัวกระทิงกลที่หมุนเร็ว
 bull hi fall r	กำลังตกจากวัวกระทิงกลที่หมุนเร็ว
 bull hi med trans	กำลังขี่วัวกระทิงกล ช้าลง
@@ -2061,6 +2074,7 @@ chewtoy duck stop	กำลังแทะเป็ดของเล่นเ�
 chewtoy duck swish	กำลังแทะเป็ดของเล่น สะบัดหาง
 chewtoy duck wag	กำลังแทะเป็ดของเล่น กระดิกหาง
 chewtoy lick	กำลังเลียของเล่นสำหรับแทะ
+chewtoy play	กำลังแทะของเล่นสำหรับแทะ
 chewtoy start	กำลังเริ่มแทะของเล่นสำหรับแทะ
 chewtoy stop	กำลังแทะของเล่นสำหรับแทะเสร็จ
 chewtoy swish	กำลังแทะของเล่นสำหรับแทะ สะบัดหาง
@@ -2337,6 +2351,7 @@ clown weep big	กำลังร้องไห้เสียงดัง
 clown weep small	กำลังร้องไห้เงียบๆ
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	กำลังวางถ่านหินบนพื้น
 coffee cup coffeetable get	กำลังหยิบแก้วกาแฟจากโต๊ะกาแฟ
 coffee cup coffeetable put	กำลังวางแก้วกาแฟบนโต๊ะกาแฟ
 coffee cup counter get	กำลังหยิบแก้วกาแฟจากเคาน์เตอร์
@@ -2495,6 +2510,88 @@ computer type send	กำลังพิมพ์ กดส่ง
 computer whew	กำลังเอนหลังจากคอมพิวเตอร์อย่างโล่งใจ
 consider	กำลังไตร่ตรอง
 contained pet clean pen	กำลังทำความสะอาดกรงสัตว์เลี้ยง
+contained pet dog chew bone	กำลังแทะกระดูก
+contained pet dog chew bone start	กำลังเริ่มแทะกระดูก
+contained pet dog chew bone stop	กำลังแทะกระดูกเสร็จ
+contained pet dog eat chew	กำลังเคี้ยวอาหาร
+contained pet dog eat sloppy	กำลังกินอย่างมูมมาม
+contained pet dog eat start	กำลังเริ่มกิน
+contained pet dog eat stop	กำลังกินเสร็จ
+contained pet dog fill dish react	กำลังแสดงปฏิกิริยาเมื่อมีคนเติมอาหารในชาม
+contained pet dog hold carry pose	กำลังถูกอุ้มอยู่
+contained pet dog hold get in living chair n	กำลังถูกคนที่กำลังนั่งลงอุ้มอยู่
+contained pet dog hold get out living chair n	กำลังถูกคนที่กำลังลุกขึ้นอุ้มอยู่
+contained pet dog hold pick up	กำลังถูกอุ้มขึ้น
+contained pet dog hold pick up in hand	กำลังถูกอุ้มขึ้น
+contained pet dog hold put down	กำลังถูกวางลง
+contained pet dog hold put down in hand	กำลังถูกวางลง
+contained pet dog hold sitted breathe	กำลังอยู่บนตักของใครบางคน
+contained pet dog hold sitted pet dog	กำลังถูกลูบอยู่บนตัก
+contained pet dog idle down bark	กำลังนอนหมอบ เห่า
+contained pet dog idle down bark start	กำลังนอนหมอบ เริ่มเห่า
+contained pet dog idle down bark stop	กำลังนอนหมอบ เลิกเห่า
+contained pet dog idle down breathe	กำลังนอนหมอบ
+contained pet dog idle down breathe pant	กำลังนอนหมอบ หอบแลบลิ้น
+contained pet dog idle down breathe pant start	กำลังนอนหมอบ เริ่มหอบแลบลิ้น
+contained pet dog idle down breathe pant stop	กำลังนอนหมอบ เลิกหอบ
+contained pet dog idle down scratch	กำลังนอนหมอบ เกา
+contained pet dog idle down whine	กำลังนอนหมอบ ครางหงิงๆ
+contained pet dog idle down whine start	กำลังนอนหมอบ เริ่มครางหงิงๆ
+contained pet dog idle down whine stop	กำลังนอนหมอบ เลิกครางหงิงๆ
+contained pet dog idle down yawn	กำลังนอนหมอบ หาว
+contained pet dog idle sit bark	กำลังนั่ง เห่า
+contained pet dog idle sit bark start	กำลังนั่ง เริ่มเห่า
+contained pet dog idle sit bark stop	กำลังนั่ง เลิกเห่า
+contained pet dog idle sit breathe	กำลังนั่ง
+contained pet dog idle sit breathe pant	กำลังนั่ง หอบแลบลิ้น
+contained pet dog idle sit breathe pant start	กำลังนั่ง เริ่มหอบแลบลิ้น
+contained pet dog idle sit breathe pant stop	กำลังนั่ง เลิกหอบ
+contained pet dog idle sit howl	กำลังนั่ง หอน
+contained pet dog idle sit sniff around	กำลังนั่ง ดมกลิ่นไปรอบๆ
+contained pet dog idle sit whine	กำลังนั่ง ครางหงิงๆ
+contained pet dog idle sit whine start	กำลังนั่ง เริ่มครางหงิงๆ
+contained pet dog idle sit whine stop	กำลังนั่ง เลิกครางหงิงๆ
+contained pet dog idle sit yawn	กำลังนั่ง หาว
+contained pet dog idle stand bark	กำลังยืน เห่า
+contained pet dog idle stand bark start	กำลังยืน เริ่มเห่า
+contained pet dog idle stand bark stop	กำลังยืน เลิกเห่า
+contained pet dog idle stand breathe	กำลังยืน
+contained pet dog idle stand breathe pant	กำลังยืน หอบแลบลิ้น
+contained pet dog idle stand breathe pant start	กำลังยืน เริ่มหอบแลบลิ้น
+contained pet dog idle stand breathe pant stop	กำลังยืน เลิกหอบ
+contained pet dog idle stand howl	กำลังยืน หอน
+contained pet dog idle stand sniff around	กำลังยืน ดมกลิ่นไปรอบๆ
+contained pet dog idle stand stretch	กำลังยืน ยืดตัว
+contained pet dog idle stand whine	กำลังยืน ครางหงิงๆ
+contained pet dog idle stand whine start	กำลังยืน เริ่มครางหงิงๆ
+contained pet dog idle stand whine stop	กำลังยืน เลิกครางหงิงๆ
+contained pet dog pet bed get in	กำลังก้าวเข้าไปในที่นอนสัตว์เลี้ยง
+contained pet dog pet bed get out	กำลังก้าวออกจากที่นอนสัตว์เลี้ยง
+contained pet dog pet bed sleep	กำลังนอนหลับในที่นอนสัตว์เลี้ยง
+contained pet dog play with hold	กำลังถูกอุ้มอยู่
+contained pet dog play with pet	กำลังถูกลูบ
+contained pet dog play with reject	กำลังไม่ยอมเล่นด้วย
+contained pet dog play with shake	กำลังเล่น ถูกเขย่าเบาๆ
+contained pet dog play with snuggle	กำลังถูกกอดซุก
+contained pet dog play with start	กำลังเริ่มเล่น
+contained pet dog play with start in hand	กำลังเริ่มเล่น
+contained pet dog play with stop	กำลังเล่นเสร็จ
+contained pet dog play with stop in hand	กำลังเล่นเสร็จ
+contained pet dog play with tickle	กำลังถูกจั๊กจี้
+contained pet dog poo	กำลังอึ
+contained pet dog react to stalk	กำลังแสดงปฏิกิริยาเมื่อถูกย่องตาม
+contained pet dog react to stalk start	กำลังแสดงปฏิกิริยาเมื่อถูกย่องตาม
+contained pet dog react to stalk stop	กำลังแสดงปฏิกิริยาเมื่อถูกย่องตาม
+contained pet dog receive treat	กำลังงับขนมจากมือ
+contained pet dog route to bone	กำลังเดินไปหากระดูก
+contained pet dog route to opposite slot	กำลังเดิน
+contained pet dog route to slot	กำลังเดิน
+contained pet dog trans down sit	กำลังลุกขึ้นนั่งจากท่านอน
+contained pet dog trans down stand	กำลังลุกขึ้นยืนจากท่านอน
+contained pet dog trans sit down	กำลังนอนลงจากท่านั่ง
+contained pet dog trans sit stand	กำลังลุกขึ้นยืนจากท่านั่ง
+contained pet dog trans stand down	กำลังนอนลงจากท่ายืน
+contained pet dog trans stand sit	กำลังนั่งลงจากท่ายืน
 contained pet fill dish	กำลังเติมจานอาหารของสัตว์เลี้ยงในกรง
 contained pet give treat	กำลังให้ขนมสัตว์เลี้ยงในกรง
 contained pet hold carry pose	กำลังอุ้มสัตว์เลี้ยงตัวเล็ก
@@ -2932,6 +3029,8 @@ df beach swim start	กำลังเริ่มเต้นท่าสวิ
 df beach swim stop	กำลังเต้นท่าสวิมเสร็จ
 df country heel outin l	กำลังเต้นคันทรี บิดส้นเท้าเข้าออก
 df country heel outin r	กำลังเต้นคันทรี บิดส้นเท้าเข้าออก
+df country heeltoe x l	กำลังเต้นคันทรี ส้นเท้าและปลายเท้า
+df country heeltoe x r	กำลังเต้นคันทรี ส้นเท้าและปลายเท้า
 df country lasso circle	กำลังเต้นคันทรี ควงเชือกบ่วงบาศ
 df country scoot l	กำลังเต้นคันทรี ไถลไปทางซ้าย
 df country scoot r	กำลังเต้นคันทรี ไถลไปทางขวา
@@ -3200,13 +3299,18 @@ dj booth take request dj	กำลังรับคำขอเพลงที�
 dj booth take request requester	กำลังขอเพลงจากดีเจ
 dj grab record	กำลังคว้าแผ่นเสียง
 dj headphones off	กำลังถอดหูฟังดีเจ
+dj headphones on	กำลังสวมหูฟังดีเจ
 dj idle	กำลังรออยู่ที่เครื่องเล่นแผ่นเสียง
+dj idle l	กำลังรออยู่ที่เครื่องเล่นแผ่นเสียง
+dj idle r	กำลังรออยู่ที่เครื่องเล่นแผ่นเสียง
 dj place record l	กำลังวางแผ่นเสียงบนเครื่องเล่นด้านซ้าย
 dj place record r	กำลังวางแผ่นเสียงบนเครื่องเล่นด้านขวา
+dj scratch l	กำลังสแครชแผ่นเสียงด้านซ้าย
 dj scratch l loopnorm	กำลังสแครชแผ่นเสียงด้านซ้าย
 dj scratch l loopwild	กำลังสแครชแผ่นเสียงด้านซ้ายอย่างดุเดือด
 dj scratch l start	กำลังเริ่มสแครชแผ่นเสียงด้านซ้าย
 dj scratch l stop	กำลังสแครชแผ่นเสียงด้านซ้ายเสร็จ
+dj scratch r	กำลังสแครชแผ่นเสียงด้านขวา
 dj scratch r loopnorm	กำลังสแครชแผ่นเสียงด้านขวา
 dj scratch r loopwild	กำลังสแครชแผ่นเสียงด้านขวาอย่างดุเดือด
 dj scratch r start	กำลังเริ่มสแครชแผ่นเสียงด้านขวา
@@ -3281,19 +3385,51 @@ douse collapse	กำลังล้มลงหลังถูกสาดน�
 douse slump	กำลังทรุดตัวลงหลังถูกสาดน้ำ
 down pose	กำลังนอนลง
 dr ijgf	-
+dragon burn	กำลังพ่นไฟ
+dragon burn fx	-
+dragon eat	กำลังกิน
+dragon feed	กำลังให้อาหารมังกร
+dragon fly	กำลังบิน
+dragon groom accept	กำลังทำความสะอาดมังกร มันยอมให้ทำ
+dragon groom reject	กำลังทำความสะอาดมังกร มันไม่ยอม
+dragon hop	กำลังกระโดดหยองแหยง
+dragon hop start	กำลังกระโดดหยองแหยง
 dragon legend listen react	กำลังฟังตำนานมังกร แสดงปฏิกิริยา
 dragon legend tell	กำลังเล่าตำนานมังกร
 dragon legend tell generic	กำลังเล่าตำนานมังกร
 dragon legend tell interrupt	กำลังเล่าตำนานมังกร ถูกขัดจังหวะ
 dragon legend tell start	กำลังเริ่มเล่าตำนานมังกร
 dragon legend tell stop	กำลังเล่าตำนานมังกรจบ
+dragon lookaround	กำลังมองไปรอบๆ
+dragon pet getbit	กำลังลูบมังกร ถูกกัด
+dragon pet handonback	กำลังวางมือบนหลังมังกร
+dragon pet pathead	กำลังตบหัวมังกรเบาๆ
+dragon pet scratchchin	กำลังเกาคางมังกร
+dragon pet start	กำลังเริ่มลูบมังกร
+dragon pet stop	กำลังลูบมังกรเสร็จ
+dragon pet strokeback	กำลังลูบหลังมังกร
+dragon scare	กำลังหลอกให้ใครบางคนตกใจ
 dragon scare react	กำลังถูกมังกรทำให้ตกใจ
+dragon stand still	กำลังยืน
+dragon tickle accept	กำลังจั๊กจี้มังกร มันยอมให้ทำ
+dragon tickle reject	กำลังจั๊กจี้มังกร มันไม่ยอม
+dragon turn	กำลังหันหลังกลับ
+dragon turn ccw	กำลังหันไปทางซ้าย
+dragon turn cw	กำลังหันไปทางขวา
+dragon walk	กำลังเดิน
+dragon walk start	กำลังเดิน
+dragonnest getin	กำลังเข้าไปในรัง
+dragonnest getout	กำลังออกจากรัง
+dragonnest hatch	กำลังฟักออกจากไข่
 dragonnest music	กำลังเปิดเพลงให้รังมังกร
 dragonnest music off	กำลังปิดเพลงของรังมังกร
 dragonnest music on	กำลังเปิดเพลงของรังมังกร
 dragonnest rock	กำลังโยกรังมังกร
 dragonnest rock end	กำลังโยกรังมังกรเสร็จ
 dragonnest rock start	กำลังเริ่มโยกรังมังกร
+dragonnest sleep	กำลังนอนหลับในรัง
+dragonnest sleep start	กำลังหลับไปในรัง
+dragonnest sleep stop	กำลังตื่นขึ้นในรัง
 dragonnest turn	กำลังพลิกไข่มังกร
 dresser armoire close	กำลังปิดตู้เสื้อผ้า
 dresser armoire clothes put	กำลังเก็บเสื้อผ้าเข้าตู้เสื้อผ้า
@@ -3378,6 +3514,7 @@ dryclean receiver	กำลังรับเสื้อผ้าซักแ�
 dryclean rest	กำลังพักพร้อมเสื้อผ้าซักแห้ง
 dryclean start	กำลังเริ่มจัดการเสื้อผ้าซักแห้ง
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	กำลังถือที่โกยผง
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	กำลังวาดภาพ เอีย
 easel sell	กำลังขายภาพวาด
 easel startpaint	กำลังเริ่มวาดภาพ
 easel stoppaint	กำลังวาดภาพเสร็จ
+eat	กำลังกิน
 eatloop stand	กำลังยืนกิน
 eclair rarmcarry	กำลังถือเอแคลร์
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	กำลังถูกดีดออกจากลูกบอลเต้นรำ
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	กำลังลื่น�
 fashion runwayright walkdown m good	กำลังเดินลงรันเวย์อย่างมั่นใจ
 fashion runwayright walkdown m slipscramble	กำลังลื่นบนรันเวย์ ตะเกียกตะกายลุกขึ้น
 fat pose	-
+father time hourglass check	กำลังดูนาฬิกาทราย
+father time hourglass get attention	กำลังเรียกความสนใจด้วยนาฬิกาทราย
+father time hourglass get attention start	กำลังเริ่มเรียกความสนใจด้วยนาฬิกาทราย
+father time hourglass get attention stop	กำลังเลิกเรียกความสนใจด้วยนาฬิกาทราย
+father time hourglass transform to toddler	กำลังกลายร่างเป็นเด็กวัยหัดเดินด้วยนาฬิกาทราย
 fb bbbbbe	-
 feed homophagus start	กำลังเริ่มให้อาหารต้นวัว
 feed homophagus stop	กำลังให้อาหารต้นวัวเสร็จ
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	กำลังเขี่ยไฟเสร็จ
 fireplace stove light start	กำลังจุดไฟเตาผิงแบบเตาเหล็ก
 fireplace warm butt	กำลังอังก้นที่เตาผิง
 fireplace warm hands	กำลังอังมือที่เตาผิง
+firework cone light success fullbody	กำลังจุดดอกไม้ไฟทรงกรวย
+fireworks cone explode	กำลังแสดงปฏิกิริยาต่อดอกไม้ไฟทรงกรวยที่ระเบิด
+fireworks cone light success spine overlay	กำลังจุดดอกไม้ไฟทรงกรวย
+fireworks hanging explode	กำลังแสดงปฏิกิริยาต่อดอกไม้ไฟแบบแขวนที่ระเบิด
+fireworks hanging light success fullbody	กำลังจุดดอกไม้ไฟแบบแขวน
+fireworks hanging light success spine overlay	กำลังจุดดอกไม้ไฟแบบแขวน
 fish eat chew	กำลังกินปลา เคี้ยว
 fish eat sloppy	กำลังกินปลาอย่างมูมมาม
 fish eat start	กำลังเริ่มกินปลา
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	กำลังเริ่มทำฮอทด
 foodtray server getorder	กำลังรับออร์เดอร์
 foodtray server greeting	กำลังทักทายลูกค้า
 foosball p	กำลังเล่นฟุตบอลโต๊ะ
+foosball p a	กำลังเล่นฟุตบอลโต๊ะ
+foosball p b	กำลังเล่นฟุตบอลโต๊ะ
 foosball p defeat	กำลังแพ้ฟุตบอลโต๊ะ
 foosball p defeat a	กำลังแพ้ฟุตบอลโต๊ะ
 foosball p defeat b	กำลังแพ้ฟุตบอลโต๊ะ
@@ -4227,6 +4379,8 @@ foosball p stop	กำลังเล่นฟุตบอลโต๊ะเส�
 foosball p stop a	กำลังเล่นฟุตบอลโต๊ะเสร็จ
 foosball p stop b	กำลังเล่นฟุตบอลโต๊ะเสร็จ
 foosball p str	กำลังเล่นฟุตบอลโต๊ะ
+foosball p to a	กำลังเล่นฟุตบอลโต๊ะ
+foosball p to b	กำลังเล่นฟุตบอลโต๊ะ
 foosball p victory	กำลังชนะฟุตบอลโต๊ะ
 foosball p victory a	กำลังชนะฟุตบอลโต๊ะ
 foosball p victory b	กำลังชนะฟุตบอลโต๊ะ
@@ -5178,6 +5332,7 @@ hula turn	กำลังหมุนตัวขณะเต้นฮูลา
 hula turn left	กำลังหันซ้ายขณะเต้นฮูลา
 hula turn right	กำลังหันขวาขณะเต้นฮูลา
 human statue scare sim	กำลังตกใจกับรูปปั้นมีชีวิต
+human statue trans pose to	กำลังเปลี่ยนท่าเป็นรูปปั้นมีชีวิต
 hungry	กำลังลูบท้องที่หิว
 hungry start	กำลังเริ่มรู้สึกหิว
 hydroponic harvest	กำลังเก็บเกี่ยวพืชไฮโดรโปนิกส์
@@ -5510,6 +5665,7 @@ idle neutral left look left	กำลังรอ มองไปทางซ้
 idle neutral left look shldr left	กำลังรอ มองข้ามไหล่ซ้าย
 idle neutral left roll shoulder	กำลังรอ หมุนไหล่
 idle neutral left roll shoulder bail	กำลังรอ หมุนไหล่ หยุดกลางคัน
+idle neutral left scratch shldr with chin	กำลังรอ ใช้คางเกาไหล่
 idle neutral left start	กำลังเริ่มรอ ลงน้ำหนักที่เท้าซ้าย
 idle neutral lhips breathe a	กำลังรอ เท้าสะเอว
 idle neutral lhips breathe a bail	กำลังรอ เท้าสะเอว หยุดกลางคัน
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	กำลังร้องเหมียว
 kynk	-
 l glwm	-
 lamp shade conga line	กำลังเต้นคองกาโดยมีโป๊ะโคมไฟบนหัว
@@ -6505,6 +6662,11 @@ mailbox get love letter	กำลังรับจดหมายรักจ�
 mailbox getbills	กำลังรับบิลจากตู้จดหมาย
 mailbox postcard place	กำลังใส่โปสการ์ดในตู้จดหมาย
 mailbox put	กำลังใส่จดหมายในตู้จดหมาย
+make noise make noise	กำลังเคาะหม้อด้วยช้อน
+make noise make noise bang ground	กำลังเคาะหม้อกับพื้น
+make noise make noise bang pots	กำลังเคาะหม้อเข้าด้วยกัน
+make noise make noise start	กำลังเริ่มเคาะหม้อ
+make noise make noise stop	กำลังเคาะหม้อเสร็จ
 make over chair get makee	กำลังถูกแปลงโฉม
 make over chair get makee start	กำลังนั่งลงเพื่อแปลงโฉม
 make over chair get makee stop bad	กำลังไม่พอใจกับการแปลงโฉม
@@ -6589,6 +6751,7 @@ male walk were wolf	กำลังเดินในร่างมนุษย
 male walk young adult	กำลังเดินสบายๆ
 male walk zombie	กำลังเดินโซเซแบบซอมบี้
 market basket carry	กำลังถือตะกร้าจ่ายตลาด
+market basket deliveree pose	กำลังถือตะกร้าจ่ายตลาด
 market basket grasp	กำลังถือตะกร้าจ่ายตลาด
 market basket grasp iktransjig	กำลังถือตะกร้าจ่ายตลาด
 marryee	กำลังแต่งงาน
@@ -6758,6 +6921,7 @@ memory lost job sob story	กำลังเล่าเรื่องเศร
 memory lost job why me	กำลังถามว่าทำไมต้องเป็นฉันหลังตกงาน
 memory money cavort	กำลังฉลองเรื่องเงิน กระโดดโลดเต้นอย่างมีความสุข
 memory report card get attention	กำลังเรียกความสนใจเรื่องสมุดพก
+memory report card pose	กำลังถือสมุดพก
 memory report card read long	กำลังอ่านสมุดพกอย่างละเอียด
 memory report card read short	กำลังอ่านสมุดพกผ่านๆ
 memory report card read start stop	กำลังเริ่มและเลิกอ่านสมุดพก
@@ -7184,6 +7348,8 @@ need help look around stop	กำลังเลิกมองหาควา�
 neutral face pose	-
 neutral pose sit	กำลังนั่งนิ่งๆ
 neutral pose stand	กำลังยืนนิ่งๆ
+new year toddler appear	กำลังปรากฏตัวเป็นเด็กน้อยปีใหม่
+new year toddler tip hat	กำลังแตะหมวกทักทาย
 news paper bag newspaper carry	กำลังถือหนังสือพิมพ์จากกระเป๋าส่งหนังสือพิมพ์
 news paper bag newspaper get	กำลังหยิบหนังสือพิมพ์จากกระเป๋าส่งหนังสือพิมพ์
 newspaper carry	กำลังถือหนังสือพิมพ์
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	กำลังเริ่มพูดกั
 npc obsess fan idle talkself stop	กำลังเลิกพูดกับตัวเอง
 npc obsess fan idle talkself whatlifeislike	กำลังพึมพำว่าชีวิตเป็นอย่างไร
 npc restaurant host seat	กำลังพาใครบางคนไปที่โต๊ะ
+npc santa ho	กำลังหัวเราะโฮ่ โฮ่ โฮ่
 npc sideshow idle	กำลังรออยู่ที่โชว์ข้างทาง
 npc sideshow levitation begin trick	กำลังเริ่มกลลอยตัว
 npc sideshow levitation high	กำลังเล่นกลลอยตัว ลอยสูง
@@ -7633,6 +7800,7 @@ pastrycart server getorder	กำลังรับออร์เดอร์�
 pastrycart server greeting	กำลังทักทายลูกค้าที่รถเข็นขนมอบ
 pde cnpnxxc e	-
 pee at high	กำลังฉี่รดบางอย่าง ยกขาสูง
+pee at low	กำลังฉี่ใส่บางอย่าง ยกขาต่ำ
 pee at start	กำลังยกขาฉี่รดบางอย่าง
 pee at stop	กำลังฉี่รดบางอย่างเสร็จ
 pee at wave	กำลังฉี่รดบางอย่าง ขาสะบัด
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	กำลังหยิบขวดน้ำ�
 perlogne display counter perlogne get	กำลังหยิบน้ำหอมจากตู้โชว์
 perlogne pull out	กำลังหยิบขวดน้ำหอมออกมา
 perlogne put away	กำลังเก็บขวดน้ำหอม
+perlogne rack	-
 perlogne spray self	กำลังฉีดน้ำหอมใส่ตัวเอง
 pet bed house clean	กำลังทำความสะอาดบ้านสัตว์เลี้ยง
 pet bed house clean end	กำลังทำความสะอาดบ้านสัตว์เลี้ยงเสร็จ
@@ -7718,9 +7887,20 @@ pet food dish fill	กำลังเติมอาหารในชามอ�
 pet mammal clean cage	กำลังทำความสะอาดกรงสัตว์เลี้ยง
 pet mammal clean cage start	กำลังเริ่มทำความสะอาดกรงสัตว์เลี้ยง
 pet mammal clean cage stop	กำลังทำความสะอาดกรงสัตว์เลี้ยงเสร็จ
+pet mammal death	กำลังตาย
+pet mammal eat	กำลังกิน
+pet mammal eat start	กำลังเริ่มกิน
+pet mammal eat stop	กำลังกินเสร็จ
+pet mammal exercise wheel	กำลังวิ่งในวงล้อ
+pet mammal exercise wheel start	กำลังเริ่มวิ่งในวงล้อ
+pet mammal exercise wheel stop	กำลังวิ่งในวงล้อเสร็จ
 pet mammal fill food dish	กำลังเติมอาหารในถ้วยของกรง
 pet mammal fill food dish start	กำลังเริ่มเติมอาหารในถ้วยของกรง
 pet mammal fill food dish stop	กำลังเติมอาหารในถ้วยของกรงเสร็จ
+pet mammal idle breathe	กำลังยืน
+pet mammal idle squeak	กำลังร้องจี๊ดๆ
+pet mammal locomotion	กำลังวิ่งดุ๊กดิ๊กไปมา
+pet mammal panic	กำลังตื่นตระหนก
 pet mammal play	กำลังเล่นกับสัตว์เลี้ยงตัวเล็ก
 pet mammal play snuggle	กำลังกอดสัตว์เลี้ยงตัวเล็ก
 pet mammal play start	กำลังเอาสัตว์เลี้ยงตัวเล็กออกมาเล่น
@@ -8530,6 +8710,15 @@ popn lock student start	กำลังเริ่มเรียนเต้�
 popn lock student stop	กำลังเรียนเต้นป๊อปแอนด์ล็อกเสร็จ
 popn lock teacher start	กำลังเริ่มสอนเต้นป๊อปแอนด์ล็อก
 popn lock teacher stop	กำลังสอนเต้นป๊อปแอนด์ล็อกเสร็จ
+poppers carry	กำลังถือป๊อปเปอร์ปาร์ตี้
+poppers grasp	กำลังหยิบป๊อปเปอร์ปาร์ตี้
+poppers grasp iktransjig	กำลังหยิบป๊อปเปอร์ปาร์ตี้
+poppers pop in front	กำลังดึงป๊อปเปอร์ปาร์ตี้ไปข้างหน้า
+poppers pop in front from carry	กำลังดึงป๊อปเปอร์ปาร์ตี้ไปข้างหน้า
+poppers pop over head	กำลังดึงป๊อปเปอร์ปาร์ตี้เหนือหัว
+poppers pop over head from carry	กำลังดึงป๊อปเปอร์ปาร์ตี้เหนือหัว
+poppers pop side	กำลังดึงป๊อปเปอร์ปาร์ตี้ไปด้านข้าง
+poppers pop side from carry	กำลังดึงป๊อปเปอร์ปาร์ตี้ไปด้านข้าง
 port	-
 portrait pose hold in arms	กำลังโพสท่าถ่ายภาพครอบครัว อุ้มเด็กวัยหัดเดิน
 portrait pose hold left arm	กำลังโพสท่าถ่ายภาพครอบครัว อุ้มทารกไว้ที่แขนซ้าย
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	กำลังโพสท่าถ่ายภ�
 portrait pose hold two babies left	กำลังถูกอุ้มถ่ายภาพครอบครัว อยู่ทางซ้าย
 portrait pose hold two babies right	กำลังถูกอุ้มถ่ายภาพครอบครัว อยู่ทางขวา
 portrait pose slot	กำลังโพสท่าถ่ายภาพครอบครัว
+pose	-
 pose dead	กำลังนอนตาย
 pose neutral sleep	กำลังนอนหลับ
 pose neutral stand	กำลังยืนนิ่ง
@@ -9474,6 +9664,7 @@ recliner nap start	กำลังเอนตัวลงงีบบนเก�
 recliner nap stop	กำลังตื่นจากการงีบบนเก้าอี้ปรับเอน
 refuse strong	กำลังปฏิเสธอย่างหนักแน่น
 refuse subtle	กำลังปฏิเสธอย่างสุภาพ
+reindeer pet	กำลังลูบกวางเรนเดียร์
 reject object disagree	กำลังปฏิเสธ ไม่เห็นด้วย
 reject object mental	กำลังปฏิเสธ ไม่มีอารมณ์
 reject object tired	กำลังปฏิเสธ เหนื่อยเกินไป
@@ -9723,6 +9914,11 @@ sandwich eat trans table	กำลังหยิบแซนด์วิชท�
 sandwich ln eat bite half	กำลังกัดแซนด์วิช
 sandwich ln eat bite whole	กำลังกัดแซนด์วิชคำโต
 sandwich ln eat stop	กำลังกินแซนด์วิชเสร็จ
+santa cookie eat finger anim	กำลังกินคุกกี้ซานต้า
+santa cookie eat table finger anim	กำลังกินคุกกี้ซานต้าที่โต๊ะ
+santa cookie eat table lfingers anim start	กำลังกินคุกกี้ซานต้าที่โต๊ะ
+santa cookie eat table rfingers anim half	กำลังกินคุกกี้ซานต้าที่โต๊ะ
+santa cookie eat table rfingers anim start	กำลังกินคุกกี้ซานต้าที่โต๊ะ
 sated	กำลังอิ่มและพอใจ
 satedstart	กำลังเอนหลัง อิ่มแล้ว
 sauna sit idle	กำลังนั่งในห้องซาวน่า
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	กำลังหมุนหัว หุ�
 servo power off	กำลังปิดเครื่อง หุ่นยนต์ผู้รับใช้
 servo power off pose	กำลังอยู่ในโหมดปิด หุ่นยนต์ผู้รับใช้
 servo power on	กำลังเปิดเครื่อง หุ่นยนต์ผู้รับใช้
+servo repair repairee	กำลังถูกซ่อม
+servo repair repairee start	กำลังถูกซ่อม
+servo repair repairee stop	กำลังซ่อมเสร็จ
 servo repair repairer	กำลังซ่อมหุ่นยนต์ผู้รับใช้
 servo repair repairer start	กำลังเริ่มซ่อมหุ่นยนต์ผู้รับใช้
 servo repair repairer stop	กำลังซ่อมหุ่นยนต์ผู้รับใช้เสร็จ
@@ -10087,6 +10286,7 @@ sit bark start	กำลังนั่ง เริ่มเห่า
 sit bark stop	กำลังนั่ง เลิกเห่า
 sit bark thrice	กำลังนั่ง เห่าสามครั้ง
 sit bark twice	กำลังนั่ง เห่าสองครั้ง
+sit beg	กำลังนั่งยกขาหน้าขอ
 sit beg start	กำลังนั่งยกขาหน้าขอ
 sit beg stop	กำลังเลิกขอ
 sit behind	กำลังนั่งลงจากด้านหลังเก้าอี้
@@ -10199,6 +10399,7 @@ sit tailswish slow	กำลังนั่ง สะบัดหางช้า
 sit tailswish start	กำลังนั่ง เริ่มสะบัดหาง
 sit tailswish stop	กำลังนั่ง เลิกสะบัดหาง
 sit to crawl	กำลังเปลี่ยนจากนั่งเป็นคลาน
+sit wag	กำลังนั่ง กระดิกหาง
 sit wag fast	กำลังนั่ง กระดิกหางเร็ว
 sit wag head tail side	กำลังนั่ง ส่ายหัวและหางไปมา
 sit wag pump front legs	กำลังนั่ง กระดิกหาง ขยับขาหน้าขึ้นลง
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	กำลังทำนายด้ว
 soc make match maker start	กำลังเริ่มจับคู่
 soc market basket deliver to child hold pose	กำลังยื่นตะกร้าตลาดให้เด็ก
 soc market basket delivere hold pose	กำลังถือตะกร้าตลาดที่ได้รับมา
+soc market basket hold pose	กำลังถือตะกร้าจ่ายตลาด
 soc marriage marriagee exchange rings	กำลังแลกแหวนแต่งงาน
 soc marriage marriagee start	กำลังเริ่มกล่าวคำสาบานแต่งงาน
 soc marriage marriager exchange rings	กำลังแลกแหวนแต่งงาน
@@ -11596,10 +11798,15 @@ soc mean insult	กำลังดูถูกใครบางคน
 soc mean kickee	กำลังถูกเตะ
 soc mean kicker	กำลังเตะใครบางคน
 soc mean kissmydingbat	กำลังทำท่าทางหยาบคาย
+soc mistle toe kiss accept kissee	กำลังถูกจูบใต้ต้นมิสเซิลโท ยอมรับ
+soc mistle toe kiss accept kisser	กำลังจูบใครบางคนใต้ต้นมิสเซิลโท อีกฝ่ายยอมรับ
+soc mistle toe kiss reject kissee	กำลังถูกจูบใต้ต้นมิสเซิลโท ปฏิเสธ
+soc mistle toe kiss reject kisser	กำลังจูบใครบางคนใต้ต้นมิสเซิลโท อีกฝ่ายปฏิเสธ
 soc motivate speech motivatee accept	กำลังฟังคำปลุกใจ ได้แรงบันดาลใจ
 soc motivate speech motivatee reject	กำลังฟังคำปลุกใจ ไม่รู้สึกอะไร
 soc motivate speech motivater accept	กำลังกล่าวคำปลุกใจ อีกฝ่ายยอมรับ
 soc motivate speech motivater reject	กำลังกล่าวคำปลุกใจ อีกฝ่ายปฏิเสธ
+soc nag	กำลังบ่นจู้จี้ใครบางคน
 soc nag start	กำลังเริ่มบ่นจู้จี้ใครบางคน
 soc nag stop	กำลังบ่นจู้จี้ใครบางคนเสร็จ
 soc neat preen other preenee brush left	กำลังถูกจัดแต่งตัว ปัดด้านซ้าย
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	กำลังฉีดน้ำล้าง�
 spa mudbath single stand idle	กำลังยืนในบ่อโคลน
 spa mudbath single standup	กำลังลุกขึ้นยืนในบ่อโคลน
 spaceship return sim	กำลังถูกยานอวกาศส่งกลับมา
+sparklers carry	กำลังถือไฟเย็น
+sparklers grasp	กำลังหยิบไฟเย็น
+sparklers grasp iktransjig	กำลังหยิบไฟเย็น
+sparklers wave big	กำลังแกว่งไฟเย็นวงกว้าง
+sparklers wave circles	กำลังวาดวงกลมด้วยไฟเย็น
+sparklers wave dance	กำลังเต้นกับไฟเย็น
+sparklers wave small	กำลังแกว่งไฟเย็นเบาๆ
+sparklers wave stare	กำลังจ้องไฟเย็น
+sparklers wave start	กำลังเริ่มแกว่งไฟเย็น
+sparklers wave start from carry	กำลังเริ่มแกว่งไฟเย็น
+sparklers wave stop	กำลังแกว่งไฟเย็นเสร็จ
+sparklers wave sway	กำลังโยกตัวพร้อมไฟเย็น
 spectral cat appear	กำลังปรากฏตัวขึ้นจากอากาศ
 spectral cat disappear	กำลังเลือนหายไปในอากาศ
 spellbook closed	กำลังถือตำราเวทมนตร์ที่ปิดอยู่
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	กำลังนอนลงดูดาวด�
 stargaze couples hugger	กำลังดูดาว กอดกันอยู่
 stargaze couples hugger breathe	กำลังดูดาว กอดกันอยู่
 stargaze couples hugger start	กำลังนอนลงดูดาวด้วยกัน
+start	-
 starteat stand	กำลังเริ่มกินขณะยืน
 starve	กำลังอดอาหาร
 static charge	กำลังมีไฟฟ้าสถิตแตกเปรี๊ยะ
@@ -13719,6 +13939,7 @@ telescope look stop	กำลังเลิกส่องกล้องโท
 telescope start look	กำลังเริ่มส่องกล้องโทรทรรศน์
 telltravel ee	กำลังฟังเรื่องเล่าการเดินทาง
 telltravel er	กำลังเล่าเรื่องการเดินทาง
+temp pose	-
 template pilo clothe carry	กำลังถือกองเสื้อผ้า
 tent get in	กำลังเข้าไปในเต็นท์
 tent get out	กำลังออกจากเต็นท์
@@ -14137,6 +14358,7 @@ trans static charge locomotion	กำลังเดิน ตัวมีไฟ
 trans static shock locomotion	กำลังเดิน ถูกไฟฟ้าสถิตช็อต
 trans upperbody sitting	กำลังขยับร่างกายท่อนบนขณะนั่ง
 trans upperbody standing	กำลังขยับร่างกายท่อนบนขณะยืน
+transfer r l	กำลังย้ายของจากมือขวาไปมือซ้าย
 transform from wolfman	กำลังกลับร่างจากมนุษย์หมาป่า
 transform to witch	กำลังกลายร่างเป็นแม่มด
 transform to witch evil	กำลังกลายร่างเป็นแม่มดชั่วร้าย
@@ -14958,11 +15180,13 @@ weather control device prolong season	กำลังยืดฤดูด้ว
 weather control device turn off	กำลังปิดเครื่องควบคุมสภาพอากาศ
 weather control device turn on	กำลังเปิดเครื่องควบคุมสภาพอากาศ
 wedding cake cut counter	กำลังตัดเค้กแต่งงานบนเคาน์เตอร์
+wedding cake cut counter plate pose	กำลังตัดเค้กแต่งงานบนเคาน์เตอร์
 wedding cake cut table	กำลังตัดเค้กแต่งงานบนโต๊ะ
 wedding cake feed fork feedee	กำลังถูกป้อนเค้กแต่งงาน
 wedding cake feed fork feeder	กำลังป้อนเค้กแต่งงานให้ใครบางคน
 wedding cake smash face smashee	กำลังถูกโปะเค้กแต่งงานใส่หน้า
 wedding cake smash face smasher	กำลังโปะเค้กแต่งงานใส่หน้าใครบางคน
+weddingcake cut table plate pose	กำลังตัดเค้กแต่งงานบนโต๊ะ
 weeds pull out	กำลังถอนวัชพืช
 window look down left end	กำลังเลิกมองลงไปนอกหน้าต่าง
 window look down left pose	กำลังมองลงไปนอกหน้าต่าง

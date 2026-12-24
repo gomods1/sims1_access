@@ -46,6 +46,7 @@ activity table get out	steht vom Spieltisch auf
 activity table react	reagiert am Spieltisch
 adaga	-
 adult shove	schubst jemanden
+adult temper tantrum	bekommt einen Wutanfall
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	kämpft, tritt hoch
 attack win start	gewinnt einen Kampf
 attack win stop	steht nach einem gewonnenen Kampf auf
 attraction scope room	sucht den Raum nach jemand Attraktivem ab
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	repariert den Rasensprenger
 auto sprinkler repair start	beginnt, den Rasensprenger zu reparieren
@@ -786,6 +788,16 @@ birds love playwith nuzzle	schmiegt sich an die Unzertrennlichen
 birds love playwith right	spielt mit den Unzertrennlichen, beugt sich nach rechts
 birds love playwith start	beginnt, mit den Unzertrennlichen zu spielen
 birds love playwith stop	ist mit dem Spielen mit den Unzertrennlichen fertig
+birthday horn blow	bläst in ein Partyhorn
+birthday horn blow stop	hört auf, in ein Partyhorn zu blasen
+birthday horn carry	trägt ein Partyhorn
+birthday horn grasp	nimmt ein Partyhorn
+birthday horn grasp iktransjig	nimmt ein Partyhorn
+birthday noisemaker carry	trägt einen Krachmacher
+birthday noisemaker grasp	nimmt einen Krachmacher
+birthday noisemaker grasp iktransjig	nimmt einen Krachmacher
+birthday noisemaker spin	wirbelt einen Krachmacher herum
+birthday noisemaker stop	hört auf, einen Krachmacher herumzuwirbeln
 birthdaycake all	feiert mit einer Geburtstagstorte
 birthdaycake blowout sit	pustet im Sitzen die Geburtstagskerzen aus
 birthdaycake blowout stand	pustet die Geburtstagskerzen aus
@@ -1034,6 +1046,7 @@ buffet restock pro	füllt gekonnt das Büfett auf
 bull get off	steigt vom mechanischen Bullen
 bull get on	steigt auf den mechanischen Bullen
 bull hi ccw	reitet den Bullen, dreht sich schnell
+bull hi cw	reitet den Bullen, dreht sich schnell
 bull hi fall l	fällt vom schnellen Bullen
 bull hi fall r	fällt vom schnellen Bullen
 bull hi med trans	reitet den Bullen, wird langsamer
@@ -2061,6 +2074,7 @@ chewtoy duck stop	hört auf, auf einer Spielzeugente zu kauen
 chewtoy duck swish	kaut auf einer Spielzeugente, peitscht mit dem Schwanz
 chewtoy duck wag	kaut auf einer Spielzeugente, wedelt mit dem Schwanz
 chewtoy lick	leckt an einem Kauspielzeug
+chewtoy play	kaut auf einem Kauspielzeug
 chewtoy start	beginnt, auf einem Kauspielzeug zu kauen
 chewtoy stop	hört auf, auf einem Kauspielzeug zu kauen
 chewtoy swish	kaut auf einem Kauspielzeug, peitscht mit dem Schwanz
@@ -2337,6 +2351,7 @@ clown weep big	weint laut
 clown weep small	weint leise
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	legt ein Stück Kohle auf den Boden
 coffee cup coffeetable get	nimmt eine Kaffeetasse vom Couchtisch
 coffee cup coffeetable put	stellt eine Kaffeetasse auf den Couchtisch
 coffee cup counter get	nimmt eine Kaffeetasse von der Arbeitsplatte
@@ -2495,6 +2510,88 @@ computer type send	tippt, drückt auf Senden
 computer whew	lehnt sich erleichtert vom Computer zurück
 consider	überlegt
 contained pet clean pen	reinigt den Käfig eines Haustiers
+contained pet dog chew bone	kaut auf einem Knochen
+contained pet dog chew bone start	beginnt, auf einem Knochen zu kauen
+contained pet dog chew bone stop	hört auf, auf einem Knochen zu kauen
+contained pet dog eat chew	kaut Futter
+contained pet dog eat sloppy	frisst schmatzend
+contained pet dog eat start	beginnt zu fressen
+contained pet dog eat stop	hört auf zu fressen
+contained pet dog fill dish react	reagiert darauf, dass der Futternapf gefüllt wird
+contained pet dog hold carry pose	wird gehalten
+contained pet dog hold get in living chair n	wird gehalten, während sich jemand hinsetzt
+contained pet dog hold get out living chair n	wird gehalten, während jemand aufsteht
+contained pet dog hold pick up	wird hochgehoben
+contained pet dog hold pick up in hand	wird hochgehoben
+contained pet dog hold put down	wird abgesetzt
+contained pet dog hold put down in hand	wird abgesetzt
+contained pet dog hold sitted breathe	sitzt auf jemandes Schoß
+contained pet dog hold sitted pet dog	wird auf jemandes Schoß gestreichelt
+contained pet dog idle down bark	liegt, bellt
+contained pet dog idle down bark start	liegt, beginnt zu bellen
+contained pet dog idle down bark stop	liegt, hört auf zu bellen
+contained pet dog idle down breathe	liegt
+contained pet dog idle down breathe pant	liegt, hechelt
+contained pet dog idle down breathe pant start	liegt, beginnt zu hecheln
+contained pet dog idle down breathe pant stop	liegt, hört auf zu hecheln
+contained pet dog idle down scratch	liegt, kratzt sich
+contained pet dog idle down whine	liegt, winselt
+contained pet dog idle down whine start	liegt, beginnt zu winseln
+contained pet dog idle down whine stop	liegt, hört auf zu winseln
+contained pet dog idle down yawn	liegt, gähnt
+contained pet dog idle sit bark	sitzt, bellt
+contained pet dog idle sit bark start	sitzt, beginnt zu bellen
+contained pet dog idle sit bark stop	sitzt, hört auf zu bellen
+contained pet dog idle sit breathe	sitzt
+contained pet dog idle sit breathe pant	sitzt, hechelt
+contained pet dog idle sit breathe pant start	sitzt, beginnt zu hecheln
+contained pet dog idle sit breathe pant stop	sitzt, hört auf zu hecheln
+contained pet dog idle sit howl	sitzt, heult
+contained pet dog idle sit sniff around	sitzt, schnüffelt herum
+contained pet dog idle sit whine	sitzt, winselt
+contained pet dog idle sit whine start	sitzt, beginnt zu winseln
+contained pet dog idle sit whine stop	sitzt, hört auf zu winseln
+contained pet dog idle sit yawn	sitzt, gähnt
+contained pet dog idle stand bark	steht, bellt
+contained pet dog idle stand bark start	steht, beginnt zu bellen
+contained pet dog idle stand bark stop	steht, hört auf zu bellen
+contained pet dog idle stand breathe	steht
+contained pet dog idle stand breathe pant	steht, hechelt
+contained pet dog idle stand breathe pant start	steht, beginnt zu hecheln
+contained pet dog idle stand breathe pant stop	steht, hört auf zu hecheln
+contained pet dog idle stand howl	steht, heult
+contained pet dog idle stand sniff around	steht, schnüffelt herum
+contained pet dog idle stand stretch	steht, streckt sich
+contained pet dog idle stand whine	steht, winselt
+contained pet dog idle stand whine start	steht, beginnt zu winseln
+contained pet dog idle stand whine stop	steht, hört auf zu winseln
+contained pet dog pet bed get in	steigt ins Tierbett
+contained pet dog pet bed get out	steigt aus dem Tierbett
+contained pet dog pet bed sleep	schläft im Tierbett
+contained pet dog play with hold	wird gehalten
+contained pet dog play with pet	wird gestreichelt
+contained pet dog play with reject	will nicht spielen
+contained pet dog play with shake	spielt, wird sanft geschaukelt
+contained pet dog play with snuggle	wird geknuddelt
+contained pet dog play with start	beginnt zu spielen
+contained pet dog play with start in hand	beginnt zu spielen
+contained pet dog play with stop	hört auf zu spielen
+contained pet dog play with stop in hand	hört auf zu spielen
+contained pet dog play with tickle	wird gekitzelt
+contained pet dog poo	macht ein Häufchen
+contained pet dog react to stalk	reagiert darauf, belauert zu werden
+contained pet dog react to stalk start	reagiert darauf, belauert zu werden
+contained pet dog react to stalk stop	reagiert darauf, belauert zu werden
+contained pet dog receive treat	nimmt ein Leckerli mit dem Maul
+contained pet dog route to bone	läuft zu einem Knochen
+contained pet dog route to opposite slot	geht
+contained pet dog route to slot	geht
+contained pet dog trans down sit	setzt sich aus dem Liegen auf
+contained pet dog trans down stand	steht aus dem Liegen auf
+contained pet dog trans sit down	legt sich aus dem Sitzen hin
+contained pet dog trans sit stand	steht aus dem Sitzen auf
+contained pet dog trans stand down	legt sich aus dem Stehen hin
+contained pet dog trans stand sit	setzt sich aus dem Stehen hin
 contained pet fill dish	füllt den Napf eines Käfigtiers
 contained pet give treat	gibt einem Käfigtier ein Leckerli
 contained pet hold carry pose	hält ein Kleintier
@@ -2932,6 +3029,8 @@ df beach swim start	beginnt, den Swim zu tanzen
 df beach swim stop	hört auf, den Swim zu tanzen
 df country heel outin l	tanzt Country, Ferse raus und rein
 df country heel outin r	tanzt Country, Ferse raus und rein
+df country heeltoe x l	tanzt Country, Ferse und Spitze
+df country heeltoe x r	tanzt Country, Ferse und Spitze
 df country lasso circle	tanzt Country, schwingt ein Lasso
 df country scoot l	tanzt Country, rutscht nach links
 df country scoot r	tanzt Country, rutscht nach rechts
@@ -3200,13 +3299,18 @@ dj booth take request dj	nimmt am DJ-Pult einen Musikwunsch an
 dj booth take request requester	wünscht sich beim DJ ein Lied
 dj grab record	greift nach einer Platte
 dj headphones off	nimmt die DJ-Kopfhörer ab
+dj headphones on	setzt die DJ-Kopfhörer auf
 dj idle	wartet an den Plattentellern
+dj idle l	wartet an den Plattentellern
+dj idle r	wartet an den Plattentellern
 dj place record l	legt eine Platte auf den linken Plattenteller
 dj place record r	legt eine Platte auf den rechten Plattenteller
+dj scratch l	scratcht links eine Platte
 dj scratch l loopnorm	scratcht links eine Platte
 dj scratch l loopwild	scratcht links wild eine Platte
 dj scratch l start	beginnt, links eine Platte zu scratchen
 dj scratch l stop	hört auf, links eine Platte zu scratchen
+dj scratch r	scratcht rechts eine Platte
 dj scratch r loopnorm	scratcht rechts eine Platte
 dj scratch r loopwild	scratcht rechts wild eine Platte
 dj scratch r start	beginnt, rechts eine Platte zu scratchen
@@ -3281,19 +3385,51 @@ douse collapse	bricht nach einer Wasserdusche zusammen
 douse slump	sackt nach einer Wasserdusche zusammen
 down pose	liegt
 dr ijgf	-
+dragon burn	speit Feuer
+dragon burn fx	-
+dragon eat	isst
+dragon feed	füttert den Drachen
+dragon fly	fliegt
+dragon groom accept	pflegt den Drachen, er lässt es zu
+dragon groom reject	pflegt den Drachen, er wehrt sich
+dragon hop	hüpft
+dragon hop start	hüpft
 dragon legend listen react	hört einer Drachenlegende zu, reagiert
 dragon legend tell	erzählt eine Drachenlegende
 dragon legend tell generic	erzählt eine Drachenlegende
 dragon legend tell interrupt	erzählt eine Drachenlegende, wird unterbrochen
 dragon legend tell start	beginnt, eine Drachenlegende zu erzählen
 dragon legend tell stop	beendet eine Drachenlegende
+dragon lookaround	sieht sich um
+dragon pet getbit	streichelt den Drachen, wird gebissen
+dragon pet handonback	lässt die Hand auf dem Drachenrücken ruhen
+dragon pet pathead	tätschelt dem Drachen den Kopf
+dragon pet scratchchin	krault den Drachen am Kinn
+dragon pet start	beginnt, den Drachen zu streicheln
+dragon pet stop	hört auf, den Drachen zu streicheln
+dragon pet strokeback	streicht dem Drachen über den Rücken
+dragon scare	erschreckt jemanden
 dragon scare react	wird von einem Drachen erschreckt
+dragon stand still	steht
+dragon tickle accept	kitzelt den Drachen, er lässt es zu
+dragon tickle reject	kitzelt den Drachen, er wehrt sich
+dragon turn	dreht sich um
+dragon turn ccw	dreht sich nach links
+dragon turn cw	dreht sich nach rechts
+dragon walk	geht
+dragon walk start	geht
+dragonnest getin	steigt ins Nest
+dragonnest getout	steigt aus dem Nest
+dragonnest hatch	schlüpft aus dem Ei
 dragonnest music	spielt dem Drachennest Musik vor
 dragonnest music off	schaltet die Musik am Drachennest aus
 dragonnest music on	schaltet die Musik am Drachennest ein
 dragonnest rock	schaukelt das Drachennest
 dragonnest rock end	hört auf, das Drachennest zu schaukeln
 dragonnest rock start	beginnt, das Drachennest zu schaukeln
+dragonnest sleep	schläft im Nest
+dragonnest sleep start	schläft im Nest ein
+dragonnest sleep stop	wacht im Nest auf
 dragonnest turn	dreht das Drachenei
 dresser armoire close	schließt den Kleiderschrank
 dresser armoire clothes put	legt Kleidung in den Kleiderschrank
@@ -3378,6 +3514,7 @@ dryclean receiver	nimmt Reinigungswäsche entgegen
 dryclean rest	ruht sich mit Reinigungswäsche aus
 dryclean start	beginnt mit der Reinigungswäsche
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	trägt eine Kehrschaufel
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	malt, neigt den Kopf
 easel sell	verkauft ein Gemälde
 easel startpaint	beginnt zu malen
 easel stoppaint	hört auf zu malen
+eat	isst
 eatloop stand	isst im Stehen
 eclair rarmcarry	trägt ein Eclair
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	wird aus der Tanzkugel geschleudert
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	rutscht auf dem Laufsteg aus
 fashion runwayright walkdown m good	läuft selbstbewusst den Laufsteg hinunter
 fashion runwayright walkdown m slipscramble	rutscht auf dem Laufsteg aus, rappelt sich auf
 fat pose	-
+father time hourglass check	schaut auf die Sanduhr
+father time hourglass get attention	macht mit der Sanduhr auf sich aufmerksam
+father time hourglass get attention start	beginnt, mit der Sanduhr auf sich aufmerksam zu machen
+father time hourglass get attention stop	hört auf, mit der Sanduhr auf sich aufmerksam zu machen
+father time hourglass transform to toddler	verwandelt sich mit der Sanduhr in ein Kleinkind
 fb bbbbbe	-
 feed homophagus start	beginnt, die Kuhpflanze zu füttern
 feed homophagus stop	ist mit dem Füttern der Kuhpflanze fertig
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	hört auf, im Feuer zu stochern
 fireplace stove light start	zündet den Kaminofen an
 fireplace warm butt	wärmt sich am Kamin den Hintern
 fireplace warm hands	wärmt sich am Kamin die Hände
+firework cone light success fullbody	zündet einen Feuerwerkskegel an
+fireworks cone explode	reagiert auf einen explodierenden Feuerwerkskegel
+fireworks cone light success spine overlay	zündet einen Feuerwerkskegel an
+fireworks hanging explode	reagiert auf einen explodierenden hängenden Feuerwerkskörper
+fireworks hanging light success fullbody	zündet einen hängenden Feuerwerkskörper an
+fireworks hanging light success spine overlay	zündet einen hängenden Feuerwerkskörper an
 fish eat chew	isst Fisch, kaut
 fish eat sloppy	isst schlampig Fisch
 fish eat start	beginnt, Fisch zu essen
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	beginnt, einen Hotdog zu machen
 foodtray server getorder	nimmt eine Bestellung auf
 foodtray server greeting	begrüßt einen Kunden
 foosball p	spielt Tischfußball
+foosball p a	spielt Tischfußball
+foosball p b	spielt Tischfußball
 foosball p defeat	verliert beim Tischfußball
 foosball p defeat a	verliert beim Tischfußball
 foosball p defeat b	verliert beim Tischfußball
@@ -4227,6 +4379,8 @@ foosball p stop	hört auf, Tischfußball zu spielen
 foosball p stop a	hört auf, Tischfußball zu spielen
 foosball p stop b	hört auf, Tischfußball zu spielen
 foosball p str	spielt Tischfußball
+foosball p to a	spielt Tischfußball
+foosball p to b	spielt Tischfußball
 foosball p victory	gewinnt beim Tischfußball
 foosball p victory a	gewinnt beim Tischfußball
 foosball p victory b	gewinnt beim Tischfußball
@@ -5178,6 +5332,7 @@ hula turn	dreht sich beim Hula-Tanz um
 hula turn left	dreht sich beim Hula-Tanz nach links
 hula turn right	dreht sich beim Hula-Tanz nach rechts
 human statue scare sim	erschrickt vor einer lebenden Statue
+human statue trans pose to	wechselt als lebende Statue die Pose
 hungry	reibt sich den hungrigen Bauch
 hungry start	bekommt Hunger
 hydroponic harvest	erntet eine Hydrokulturpflanze
@@ -5510,6 +5665,7 @@ idle neutral left look left	wartet, schaut nach links
 idle neutral left look shldr left	wartet, schaut über die linke Schulter
 idle neutral left roll shoulder	wartet, kreist eine Schulter
 idle neutral left roll shoulder bail	wartet, kreist eine Schulter, bricht ab
+idle neutral left scratch shldr with chin	wartet, kratzt sich mit dem Kinn die Schulter
 idle neutral left start	beginnt zu warten, Gewicht auf dem linken Fuß
 idle neutral lhips breathe a	wartet, Hände in den Hüften
 idle neutral lhips breathe a bail	wartet, Hände in den Hüften, bricht ab
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	miaut
 kynk	-
 l glwm	-
 lamp shade conga line	tanzt Polonaise mit einem Lampenschirm auf dem Kopf
@@ -6505,6 +6662,11 @@ mailbox get love letter	holt einen Liebesbrief aus dem Briefkasten
 mailbox getbills	holt Rechnungen aus dem Briefkasten
 mailbox postcard place	steckt eine Postkarte in den Briefkasten
 mailbox put	steckt Post in den Briefkasten
+make noise make noise	schlägt mit einem Löffel auf einen Topf
+make noise make noise bang ground	haut Töpfe auf den Boden
+make noise make noise bang pots	schlägt Töpfe aneinander
+make noise make noise start	beginnt, auf einen Topf zu schlagen
+make noise make noise stop	hört auf, auf einen Topf zu schlagen
 make over chair get makee	bekommt ein Umstyling
 make over chair get makee start	setzt sich zum Umstyling hin
 make over chair get makee stop bad	ist unzufrieden mit dem Umstyling
@@ -6589,6 +6751,7 @@ male walk were wolf	geht als Werwolf
 male walk young adult	geht lässig
 male walk zombie	schlurft wie ein Zombie
 market basket carry	trägt einen Einkaufskorb
+market basket deliveree pose	hält einen Einkaufskorb
 market basket grasp	hält einen Einkaufskorb
 market basket grasp iktransjig	hält einen Einkaufskorb
 marryee	heiratet
@@ -6758,6 +6921,7 @@ memory lost job sob story	jammert über die verlorene Stelle
 memory lost job why me	fragt nach dem Jobverlust „Warum ich?“
 memory money cavort	feiert das Geld, tollt fröhlich herum
 memory report card get attention	bekommt Aufmerksamkeit für ein Zeugnis
+memory report card pose	hält ein Zeugnis
 memory report card read long	liest ausführlich ein Zeugnis
 memory report card read short	überfliegt ein Zeugnis
 memory report card read start stop	liest kurz in einem Zeugnis
@@ -7184,6 +7348,8 @@ need help look around stop	hört auf, sich nach Hilfe umzusehen
 neutral face pose	-
 neutral pose sit	sitzt still
 neutral pose stand	steht still
+new year toddler appear	erscheint als Neujahrsbaby
+new year toddler tip hat	lüftet den Hut
 news paper bag newspaper carry	trägt eine Zeitung aus der Zustelltasche
 news paper bag newspaper get	nimmt eine Zeitung aus der Zustelltasche
 newspaper carry	trägt eine Zeitung
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	beginnt, mit sich selbst zu reden
 npc obsess fan idle talkself stop	hört auf, mit sich selbst zu reden
 npc obsess fan idle talkself whatlifeislike	murmelt darüber, wie das Leben so ist
 npc restaurant host seat	führt jemanden zu einem Tisch
+npc santa ho	lacht ho ho ho
 npc sideshow idle	wartet an der Jahrmarktsbude
 npc sideshow levitation begin trick	beginnt einen Schwebetrick
 npc sideshow levitation high	führt einen Schwebetrick vor, hoch
@@ -7633,6 +7800,7 @@ pastrycart server getorder	nimmt am Gebäckwagen eine Bestellung auf
 pastrycart server greeting	begrüßt am Gebäckwagen einen Kunden
 pde cnpnxxc e	-
 pee at high	pinkelt etwas an, Bein hoch erhoben
+pee at low	pinkelt an etwas, Bein nur leicht gehoben
 pee at start	hebt das Bein, um etwas anzupinkeln
 pee at stop	pinkelt etwas zu Ende an
 pee at wave	pinkelt etwas an, schwenkt das Bein
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	nimmt einen Parfümflakon
 perlogne display counter perlogne get	nimmt Parfüm aus der Vitrine
 perlogne pull out	holt einen Parfümflakon hervor
 perlogne put away	steckt einen Parfümflakon weg
+perlogne rack	-
 perlogne spray self	sprüht sich mit Parfüm ein
 pet bed house clean	putzt das Tierhaus
 pet bed house clean end	putzt das Tierhaus zu Ende
@@ -7718,9 +7887,20 @@ pet food dish fill	füllt den Futternapf
 pet mammal clean cage	reinigt den Tierkäfig
 pet mammal clean cage start	beginnt, den Tierkäfig zu reinigen
 pet mammal clean cage stop	reinigt den Tierkäfig zu Ende
+pet mammal death	stirbt
+pet mammal eat	isst
+pet mammal eat start	beginnt zu fressen
+pet mammal eat stop	hört auf zu fressen
+pet mammal exercise wheel	läuft im Laufrad
+pet mammal exercise wheel start	beginnt, im Laufrad zu laufen
+pet mammal exercise wheel stop	hört auf, im Laufrad zu laufen
 pet mammal fill food dish	füllt den Futternapf im Käfig
 pet mammal fill food dish start	beginnt, den Futternapf im Käfig zu füllen
 pet mammal fill food dish stop	füllt den Futternapf im Käfig zu Ende
+pet mammal idle breathe	steht
+pet mammal idle squeak	quiekt
+pet mammal locomotion	huscht umher
+pet mammal panic	gerät in Panik
 pet mammal play	spielt mit einem Kleintier
 pet mammal play snuggle	kuschelt mit einem Kleintier
 pet mammal play start	holt ein Kleintier zum Spielen heraus
@@ -8530,6 +8710,15 @@ popn lock student start	beginnt eine Popping-Stunde
 popn lock student stop	beendet eine Popping-Stunde
 popn lock teacher start	beginnt, Popping zu unterrichten
 popn lock teacher stop	beendet den Popping-Unterricht
+poppers carry	trägt eine Party-Bombe
+poppers grasp	nimmt eine Party-Bombe
+poppers grasp iktransjig	nimmt eine Party-Bombe
+poppers pop in front	zündet eine Party-Bombe nach vorn
+poppers pop in front from carry	zündet eine Party-Bombe nach vorn
+poppers pop over head	zündet eine Party-Bombe über dem Kopf
+poppers pop over head from carry	zündet eine Party-Bombe über dem Kopf
+poppers pop side	zündet eine Party-Bombe zur Seite
+poppers pop side from carry	zündet eine Party-Bombe zur Seite
 port	-
 portrait pose hold in arms	posiert für ein Porträt, hält ein Kleinkind
 portrait pose hold left arm	posiert für ein Porträt, hält ein Baby im linken Arm
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	posiert für ein Porträt, hält zwei Babys
 portrait pose hold two babies left	wird für ein Porträt gehalten, links
 portrait pose hold two babies right	wird für ein Porträt gehalten, rechts
 portrait pose slot	posiert für ein Porträt
+pose	-
 pose dead	liegt tot da
 pose neutral sleep	schläft
 pose neutral stand	steht still
@@ -9474,6 +9664,7 @@ recliner nap start	macht es sich für ein Nickerchen im Liegesessel bequem
 recliner nap stop	wacht aus einem Nickerchen im Liegesessel auf
 refuse strong	lehnt entschieden ab
 refuse subtle	lehnt höflich ab
+reindeer pet	streichelt ein Rentier
 reject object disagree	lehnt ab, ist anderer Meinung
 reject object mental	lehnt ab, hat keine Lust
 reject object tired	lehnt ab, zu müde
@@ -9723,6 +9914,11 @@ sandwich eat trans table	nimmt am Tisch ein Sandwich
 sandwich ln eat bite half	beißt in ein Sandwich
 sandwich ln eat bite whole	beißt kräftig in ein Sandwich
 sandwich ln eat stop	isst ein Sandwich auf
+santa cookie eat finger anim	isst einen Scherzkeks
+santa cookie eat table finger anim	isst am Tisch einen Scherzkeks
+santa cookie eat table lfingers anim start	isst am Tisch einen Scherzkeks
+santa cookie eat table rfingers anim half	isst am Tisch einen Scherzkeks
+santa cookie eat table rfingers anim start	isst am Tisch einen Scherzkeks
 sated	ist satt und zufrieden
 satedstart	lehnt sich satt zurück
 sauna sit idle	sitzt in der Sauna
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	Servo dreht den Kopf im Kreis
 servo power off	Servo schaltet sich ab
 servo power off pose	Servo ist ausgeschaltet
 servo power on	Servo fährt hoch
+servo repair repairee	wird repariert
+servo repair repairee start	wird repariert
+servo repair repairee stop	ist fertig repariert
 servo repair repairer	repariert den Servo
 servo repair repairer start	beginnt, den Servo zu reparieren
 servo repair repairer stop	repariert den Servo zu Ende
@@ -10087,6 +10286,7 @@ sit bark start	sitzt, beginnt zu bellen
 sit bark stop	sitzt, hört auf zu bellen
 sit bark thrice	sitzt, bellt dreimal
 sit bark twice	sitzt, bellt zweimal
+sit beg	macht Männchen und bettelt
 sit beg start	macht Männchen, um zu betteln
 sit beg stop	hört auf zu betteln
 sit behind	setzt sich von hinter dem Stuhl hin
@@ -10199,6 +10399,7 @@ sit tailswish slow	sitzt, schlägt langsam mit dem Schwanz
 sit tailswish start	sitzt, beginnt mit dem Schwanz zu schlagen
 sit tailswish stop	sitzt, hört auf, mit dem Schwanz zu schlagen
 sit to crawl	geht vom Sitzen ins Krabbeln über
+sit wag	sitzt, wedelt mit dem Schwanz
 sit wag fast	sitzt, wedelt schnell mit dem Schwanz
 sit wag head tail side	sitzt, wiegt Kopf und Schwanz hin und her
 sit wag pump front legs	sitzt, wedelt, wippt mit den Vorderbeinen
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	liest schwungvoll in einer Kristallkuge
 soc make match maker start	beginnt, ein Paar zu verkuppeln
 soc market basket deliver to child hold pose	hält einem Kind einen Marktkorb hin
 soc market basket delivere hold pose	hält einen überreichten Marktkorb
+soc market basket hold pose	hält einen Einkaufskorb
 soc marriage marriagee exchange rings	tauscht die Eheringe
 soc marriage marriagee start	beginnt das Eheversprechen
 soc marriage marriager exchange rings	tauscht die Eheringe
@@ -11596,10 +11798,15 @@ soc mean insult	beleidigt jemanden
 soc mean kickee	wird getreten
 soc mean kicker	tritt jemanden
 soc mean kissmydingbat	macht eine unhöfliche Geste
+soc mistle toe kiss accept kissee	wird unter dem Mistelzweig geküsst, erwidert
+soc mistle toe kiss accept kisser	küsst jemanden unter dem Mistelzweig, angenommen
+soc mistle toe kiss reject kissee	wird unter dem Mistelzweig geküsst, wehrt ab
+soc mistle toe kiss reject kisser	küsst jemanden unter dem Mistelzweig, abgewiesen
 soc motivate speech motivatee accept	hört eine motivierende Rede, begeistert
 soc motivate speech motivatee reject	hört eine motivierende Rede, unberührt
 soc motivate speech motivater accept	hält eine motivierende Rede, kommt an
 soc motivate speech motivater reject	hält eine motivierende Rede, abgewiesen
+soc nag	nörgelt an jemandem herum
 soc nag start	beginnt, an jemandem herumzunörgeln
 soc nag stop	hört auf, an jemandem herumzunörgeln
 soc neat preen other preenee brush left	wird zurechtgemacht, links abgebürstet
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	spritzt sich den Schlamm ab
 spa mudbath single stand idle	steht im Schlammbad
 spa mudbath single standup	steht im Schlammbad auf
 spaceship return sim	wird von einem Raumschiff abgesetzt
+sparklers carry	trägt eine Wunderkerze
+sparklers grasp	nimmt eine Wunderkerze
+sparklers grasp iktransjig	nimmt eine Wunderkerze
+sparklers wave big	schwenkt eine Wunderkerze in großen Bögen
+sparklers wave circles	malt mit einer Wunderkerze Kreise
+sparklers wave dance	tanzt mit einer Wunderkerze
+sparklers wave small	schwenkt sanft eine Wunderkerze
+sparklers wave stare	starrt eine Wunderkerze an
+sparklers wave start	beginnt, eine Wunderkerze zu schwenken
+sparklers wave start from carry	beginnt, eine Wunderkerze zu schwenken
+sparklers wave stop	hört auf, eine Wunderkerze zu schwenken
+sparklers wave sway	wiegt sich mit einer Wunderkerze
 spectral cat appear	materialisiert sich aus dem Nichts
 spectral cat disappear	löst sich in Luft auf
 spellbook closed	hält ein geschlossenes Zauberbuch
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	legt sich zum gemeinsamen Sternegucken hin
 stargaze couples hugger	guckt Sterne, eng aneinandergekuschelt
 stargaze couples hugger breathe	guckt Sterne, eng aneinandergekuschelt
 stargaze couples hugger start	legt sich zum gemeinsamen Sternegucken hin
+start	-
 starteat stand	beginnt, im Stehen zu essen
 starve	verhungert
 static charge	knistert vor statischer Ladung
@@ -13719,6 +13939,7 @@ telescope look stop	hört auf, durchs Teleskop zu schauen
 telescope start look	beginnt, durchs Teleskop zu schauen
 telltravel ee	hört eine Reisegeschichte
 telltravel er	erzählt eine Reisegeschichte
+temp pose	-
 template pilo clothe carry	trägt einen Wäschestapel
 tent get in	kriecht ins Zelt
 tent get out	kriecht aus dem Zelt
@@ -14137,6 +14358,7 @@ trans static charge locomotion	geht, statisch aufgeladen
 trans static shock locomotion	geht, bekommt einen elektrischen Schlag
 trans upperbody sitting	bewegt im Sitzen den Oberkörper
 trans upperbody standing	bewegt im Stehen den Oberkörper
+transfer r l	nimmt etwas von der rechten in die linke Hand
 transform from wolfman	verwandelt sich vom Werwolf zurück
 transform to witch	verwandelt sich in eine Hexe
 transform to witch evil	verwandelt sich in eine böse Hexe
@@ -14958,11 +15180,13 @@ weather control device prolong season	verlängert mit der Wettermaschine die Jah
 weather control device turn off	schaltet die Wettermaschine aus
 weather control device turn on	schaltet die Wettermaschine ein
 wedding cake cut counter	schneidet die Hochzeitstorte auf der Arbeitsplatte an
+wedding cake cut counter plate pose	schneidet die Hochzeitstorte auf der Arbeitsplatte an
 wedding cake cut table	schneidet die Hochzeitstorte auf dem Tisch an
 wedding cake feed fork feedee	bekommt Hochzeitstorte gefüttert
 wedding cake feed fork feeder	füttert jemanden mit Hochzeitstorte
 wedding cake smash face smashee	bekommt Hochzeitstorte ins Gesicht gedrückt
 wedding cake smash face smasher	drückt jemandem Hochzeitstorte ins Gesicht
+weddingcake cut table plate pose	schneidet die Hochzeitstorte auf dem Tisch an
 weeds pull out	jätet Unkraut
 window look down left end	hört auf, aus dem Fenster nach unten zu schauen
 window look down left pose	schaut aus dem Fenster nach unten

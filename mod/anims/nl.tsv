@@ -46,6 +46,7 @@ activity table get out	staat op van de speeltafel
 activity table react	reageert aan de speeltafel
 adaga	-
 adult shove	duwt iemand
+adult temper tantrum	krijgt een driftbui
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	vecht, trapt hoog
 attack win start	wint een gevecht
 attack win stop	staat op na een gewonnen gevecht
 attraction scope room	speurt de kamer af naar iemand aantrekkelijks
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	repareert de sproeier
 auto sprinkler repair start	begint de sproeier te repareren
@@ -786,6 +788,16 @@ birds love playwith nuzzle	snuffelt liefkozend aan de dwergpapegaaien
 birds love playwith right	speelt met de dwergpapegaaien, leunt naar rechts
 birds love playwith start	begint met de dwergpapegaaien te spelen
 birds love playwith stop	is klaar met spelen met de dwergpapegaaien
+birthday horn blow	blaast op een feesthoorn
+birthday horn blow stop	is klaar met blazen op een feesthoorn
+birthday horn carry	draagt een feesthoorn
+birthday horn grasp	pakt een feesthoorn op
+birthday horn grasp iktransjig	pakt een feesthoorn op
+birthday noisemaker carry	draagt een lawaaimaker
+birthday noisemaker grasp	pakt een lawaaimaker op
+birthday noisemaker grasp iktransjig	pakt een lawaaimaker op
+birthday noisemaker spin	draait een lawaaimaker rond
+birthday noisemaker stop	is klaar met het ronddraaien van een lawaaimaker
 birthdaycake all	viert feest met een verjaardagstaart
 birthdaycake blowout sit	blaast de verjaardagskaarsjes uit, zittend
 birthdaycake blowout stand	blaast de verjaardagskaarsjes uit
@@ -1034,6 +1046,7 @@ buffet restock pro	vult het buffet vakkundig aan
 bull get off	stapt van de mechanische stier
 bull get on	stapt op de mechanische stier
 bull hi ccw	rijdt op de stier, draait snel rond
+bull hi cw	rijdt op de stier, draait snel rond
 bull hi fall l	valt van de snelle stier
 bull hi fall r	valt van de snelle stier
 bull hi med trans	rijdt op de stier, die vertraagt
@@ -2061,6 +2074,7 @@ chewtoy duck stop	is klaar met op een speelgoedeend kauwen
 chewtoy duck swish	kauwt op een speelgoedeend, zwiept met de staart
 chewtoy duck wag	kauwt op een speelgoedeend, kwispelt
 chewtoy lick	likt aan een kauwspeeltje
+chewtoy play	kauwt op een kauwspeeltje
 chewtoy start	begint op een kauwspeeltje te kauwen
 chewtoy stop	is klaar met op een kauwspeeltje kauwen
 chewtoy swish	kauwt op een kauwspeeltje, zwiept met de staart
@@ -2337,6 +2351,7 @@ clown weep big	huilt luid
 clown weep small	huilt zachtjes
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	legt een stuk kool op de grond
 coffee cup coffeetable get	pakt een koffiekopje van een salontafel
 coffee cup coffeetable put	zet een koffiekopje op een salontafel
 coffee cup counter get	pakt een koffiekopje van een aanrecht
@@ -2495,6 +2510,88 @@ computer type send	typt, drukt op verzenden
 computer whew	leunt opgelucht achterover van de computer
 consider	denkt na
 contained pet clean pen	maakt een dierenkooi schoon
+contained pet dog chew bone	kauwt op een bot
+contained pet dog chew bone start	begint op een bot te kauwen
+contained pet dog chew bone stop	is klaar met op een bot kauwen
+contained pet dog eat chew	kauwt op eten
+contained pet dog eat sloppy	eet slordig
+contained pet dog eat start	begint te eten
+contained pet dog eat stop	is klaar met eten
+contained pet dog fill dish react	reageert op het vullen van de voerbak
+contained pet dog hold carry pose	wordt vastgehouden
+contained pet dog hold get in living chair n	wordt vastgehouden terwijl iemand gaat zitten
+contained pet dog hold get out living chair n	wordt vastgehouden terwijl iemand opstaat
+contained pet dog hold pick up	wordt opgetild
+contained pet dog hold pick up in hand	wordt opgetild
+contained pet dog hold put down	wordt neergezet
+contained pet dog hold put down in hand	wordt neergezet
+contained pet dog hold sitted breathe	zit bij iemand op schoot
+contained pet dog hold sitted pet dog	wordt op schoot geaaid
+contained pet dog idle down bark	ligt, blaft
+contained pet dog idle down bark start	ligt, begint te blaffen
+contained pet dog idle down bark stop	ligt, stopt met blaffen
+contained pet dog idle down breathe	ligt
+contained pet dog idle down breathe pant	ligt, hijgt
+contained pet dog idle down breathe pant start	ligt, begint te hijgen
+contained pet dog idle down breathe pant stop	ligt, stopt met hijgen
+contained pet dog idle down scratch	ligt, krabt zich
+contained pet dog idle down whine	ligt, jankt
+contained pet dog idle down whine start	ligt, begint te janken
+contained pet dog idle down whine stop	ligt, stopt met janken
+contained pet dog idle down yawn	ligt, gaapt
+contained pet dog idle sit bark	zit, blaft
+contained pet dog idle sit bark start	zit, begint te blaffen
+contained pet dog idle sit bark stop	zit, stopt met blaffen
+contained pet dog idle sit breathe	zit
+contained pet dog idle sit breathe pant	zit, hijgt
+contained pet dog idle sit breathe pant start	zit, begint te hijgen
+contained pet dog idle sit breathe pant stop	zit, stopt met hijgen
+contained pet dog idle sit howl	zit, huilt
+contained pet dog idle sit sniff around	zit, snuffelt rond
+contained pet dog idle sit whine	zit, jankt
+contained pet dog idle sit whine start	zit, begint te janken
+contained pet dog idle sit whine stop	zit, stopt met janken
+contained pet dog idle sit yawn	zit, gaapt
+contained pet dog idle stand bark	staat, blaft
+contained pet dog idle stand bark start	staat, begint te blaffen
+contained pet dog idle stand bark stop	staat, stopt met blaffen
+contained pet dog idle stand breathe	staat
+contained pet dog idle stand breathe pant	staat, hijgt
+contained pet dog idle stand breathe pant start	staat, begint te hijgen
+contained pet dog idle stand breathe pant stop	staat, stopt met hijgen
+contained pet dog idle stand howl	staat, huilt
+contained pet dog idle stand sniff around	staat, snuffelt rond
+contained pet dog idle stand stretch	staat, rekt zich uit
+contained pet dog idle stand whine	staat, jankt
+contained pet dog idle stand whine start	staat, begint te janken
+contained pet dog idle stand whine stop	staat, stopt met janken
+contained pet dog pet bed get in	stapt in de dierenmand
+contained pet dog pet bed get out	stapt uit de dierenmand
+contained pet dog pet bed sleep	slaapt in de dierenmand
+contained pet dog play with hold	wordt vastgehouden
+contained pet dog play with pet	wordt geaaid
+contained pet dog play with reject	wil niet spelen
+contained pet dog play with shake	speelt, wordt zachtjes geschud
+contained pet dog play with snuggle	wordt geknuffeld
+contained pet dog play with start	begint te spelen
+contained pet dog play with start in hand	begint te spelen
+contained pet dog play with stop	is klaar met spelen
+contained pet dog play with stop in hand	is klaar met spelen
+contained pet dog play with tickle	wordt gekieteld
+contained pet dog poo	poept
+contained pet dog react to stalk	reageert op een besluiper
+contained pet dog react to stalk start	reageert op een besluiper
+contained pet dog react to stalk stop	reageert op een besluiper
+contained pet dog receive treat	neemt een snoepje aan met de bek
+contained pet dog route to bone	loopt naar een bot
+contained pet dog route to opposite slot	loopt
+contained pet dog route to slot	loopt
+contained pet dog trans down sit	komt overeind uit lighouding tot zit
+contained pet dog trans down stand	staat op uit lighouding
+contained pet dog trans sit down	gaat liggen uit zithouding
+contained pet dog trans sit stand	staat op uit zithouding
+contained pet dog trans stand down	gaat liggen vanuit stand
+contained pet dog trans stand sit	gaat zitten vanuit stand
 contained pet fill dish	vult het bakje van een kooidier
 contained pet give treat	geeft een kooidier een snoepje
 contained pet hold carry pose	houdt een klein huisdier vast
@@ -2932,6 +3029,8 @@ df beach swim start	begint de swim te dansen
 df beach swim stop	is klaar met de swim dansen
 df country heel outin l	danst country, hak uit en in
 df country heel outin r	danst country, hak uit en in
+df country heeltoe x l	danst country, hak en teen
+df country heeltoe x r	danst country, hak en teen
 df country lasso circle	danst country, zwaait een lasso
 df country scoot l	danst country, schuift naar links
 df country scoot r	danst country, schuift naar rechts
@@ -3200,13 +3299,18 @@ dj booth take request dj	neemt een verzoeknummer aan in de dj-booth
 dj booth take request requester	vraagt de dj om een nummer
 dj grab record	pakt een plaat
 dj headphones off	zet de dj-koptelefoon af
+dj headphones on	zet de dj-koptelefoon op
 dj idle	wacht bij de draaitafels
+dj idle l	wacht bij de draaitafels
+dj idle r	wacht bij de draaitafels
 dj place record l	legt een plaat op de linkerdraaitafel
 dj place record r	legt een plaat op de rechterdraaitafel
+dj scratch l	scratcht een plaat links
 dj scratch l loopnorm	scratcht een plaat links
 dj scratch l loopwild	scratcht wild een plaat links
 dj scratch l start	begint links een plaat te scratchen
 dj scratch l stop	is klaar met scratchen links
+dj scratch r	scratcht een plaat rechts
 dj scratch r loopnorm	scratcht een plaat rechts
 dj scratch r loopwild	scratcht wild een plaat rechts
 dj scratch r start	begint rechts een plaat te scratchen
@@ -3281,19 +3385,51 @@ douse collapse	zakt in elkaar na een plens water
 douse slump	zakt onderuit na een plens water
 down pose	ligt
 dr ijgf	-
+dragon burn	spuwt vuur
+dragon burn fx	-
+dragon eat	eet
+dragon feed	voert de draak
+dragon fly	vliegt
+dragon groom accept	verzorgt de draak, met succes
+dragon groom reject	verzorgt de draak, geweigerd
+dragon hop	hipt
+dragon hop start	hipt
 dragon legend listen react	luistert naar een drakenlegende, reageert
 dragon legend tell	vertelt een drakenlegende
 dragon legend tell generic	vertelt een drakenlegende
 dragon legend tell interrupt	vertelt een drakenlegende, wordt onderbroken
 dragon legend tell start	begint een drakenlegende te vertellen
 dragon legend tell stop	rondt een drakenlegende af
+dragon lookaround	kijkt rond
+dragon pet getbit	aait de draak, wordt gebeten
+dragon pet handonback	houdt een hand op de rug van de draak
+dragon pet pathead	klopt de draak op zijn kop
+dragon pet scratchchin	krabt de draak onder zijn kin
+dragon pet start	begint de draak te aaien
+dragon pet stop	is klaar met de draak aaien
+dragon pet strokeback	streelt de rug van de draak
+dragon scare	maakt iemand bang
 dragon scare react	schrikt van een draak
+dragon stand still	staat
+dragon tickle accept	kietelt de draak, met succes
+dragon tickle reject	kietelt de draak, geweigerd
+dragon turn	draait zich om
+dragon turn ccw	draait naar links
+dragon turn cw	draait naar rechts
+dragon walk	loopt
+dragon walk start	loopt
+dragonnest getin	stapt in het nest
+dragonnest getout	stapt uit het nest
+dragonnest hatch	kruipt uit het ei
 dragonnest music	speelt muziek voor het drakennest
 dragonnest music off	zet de muziek van het drakennest uit
 dragonnest music on	zet de muziek van het drakennest aan
 dragonnest rock	wiegt het drakennest
 dragonnest rock end	is klaar met het drakennest wiegen
 dragonnest rock start	begint het drakennest te wiegen
+dragonnest sleep	slaapt in het nest
+dragonnest sleep start	valt in slaap in het nest
+dragonnest sleep stop	wordt wakker in het nest
 dragonnest turn	draait het drakenei om
 dresser armoire close	sluit de kleerkast
 dresser armoire clothes put	legt kleding in de kleerkast
@@ -3378,6 +3514,7 @@ dryclean receiver	neemt stomerijkleding aan
 dryclean rest	rust met stomerijkleding
 dryclean start	begint met stomerijkleding
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	draagt een blik
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	schildert, houdt het hoofd schuin
 easel sell	verkoopt een schilderij
 easel startpaint	begint te schilderen
 easel stoppaint	is klaar met schilderen
+eat	eet
 eatloop stand	eet, staand
 eclair rarmcarry	draagt een eclair
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	wordt uit de dansbol gegooid
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	glijdt uit op de catwalk, he
 fashion runwayright walkdown m good	loopt zelfverzekerd de catwalk af
 fashion runwayright walkdown m slipscramble	glijdt uit op de catwalk, krabbelt op
 fat pose	-
+father time hourglass check	kijkt op de zandloper
+father time hourglass get attention	trekt de aandacht met de zandloper
+father time hourglass get attention start	begint de aandacht te trekken met de zandloper
+father time hourglass get attention stop	stopt met aandacht trekken met de zandloper
+father time hourglass transform to toddler	verandert met de zandloper in een peuter
 fb bbbbbe	-
 feed homophagus start	begint de koeplant te voeren
 feed homophagus stop	is klaar met de koeplant voeren
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	is klaar met poken in het vuur
 fireplace stove light start	steekt de houtkachel aan
 fireplace warm butt	warmt het achterwerk aan de open haard
 fireplace warm hands	warmt de handen aan de open haard
+firework cone light success fullbody	steekt een vuurwerkkegel aan
+fireworks cone explode	reageert op een ontploffende vuurwerkkegel
+fireworks cone light success spine overlay	steekt een vuurwerkkegel aan
+fireworks hanging explode	reageert op ontploffend hangend vuurwerk
+fireworks hanging light success fullbody	steekt hangend vuurwerk aan
+fireworks hanging light success spine overlay	steekt hangend vuurwerk aan
 fish eat chew	eet vis, kauwt
 fish eat sloppy	eet slordig vis
 fish eat start	begint vis te eten
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	begint een hotdog te maken
 foodtray server getorder	neemt een bestelling op
 foodtray server greeting	begroet een klant
 foosball p	speelt tafelvoetbal
+foosball p a	speelt tafelvoetbal
+foosball p b	speelt tafelvoetbal
 foosball p defeat	verliest bij tafelvoetbal
 foosball p defeat a	verliest bij tafelvoetbal
 foosball p defeat b	verliest bij tafelvoetbal
@@ -4227,6 +4379,8 @@ foosball p stop	is klaar met tafelvoetbal
 foosball p stop a	is klaar met tafelvoetbal
 foosball p stop b	is klaar met tafelvoetbal
 foosball p str	speelt tafelvoetbal
+foosball p to a	speelt tafelvoetbal
+foosball p to b	speelt tafelvoetbal
 foosball p victory	wint bij tafelvoetbal
 foosball p victory a	wint bij tafelvoetbal
 foosball p victory b	wint bij tafelvoetbal
@@ -5178,6 +5332,7 @@ hula turn	draait zich om tijdens de hula
 hula turn left	draait naar links tijdens de hula
 hula turn right	draait naar rechts tijdens de hula
 human statue scare sim	schrikt van een levend standbeeld
+human statue trans pose to	verandert van pose als levend standbeeld
 hungry	wrijft over een hongerige buik
 hungry start	begint honger te krijgen
 hydroponic harvest	oogst een hydrocultuurplant
@@ -5510,6 +5665,7 @@ idle neutral left look left	wacht, kijkt naar links
 idle neutral left look shldr left	wacht, kijkt over de linkerschouder
 idle neutral left roll shoulder	wacht, rolt met een schouder
 idle neutral left roll shoulder bail	wacht, rolt met een schouder, breekt af
+idle neutral left scratch shldr with chin	wacht, krabt met de kin aan een schouder
 idle neutral left start	begint te wachten, gewicht op de linkervoet
 idle neutral lhips breathe a	wacht, handen in de zij
 idle neutral lhips breathe a bail	wacht, handen in de zij, breekt af
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	miauwt
 kynk	-
 l glwm	-
 lamp shade conga line	danst de conga met een lampenkap op het hoofd
@@ -6505,6 +6662,11 @@ mailbox get love letter	haalt een liefdesbrief uit de brievenbus
 mailbox getbills	haalt rekeningen uit de brievenbus
 mailbox postcard place	stopt een ansichtkaart in de brievenbus
 mailbox put	stopt post in de brievenbus
+make noise make noise	slaat met een lepel op een pan
+make noise make noise bang ground	slaat met pannen op de vloer
+make noise make noise bang pots	slaat pannen tegen elkaar
+make noise make noise start	begint op een pan te slaan
+make noise make noise stop	is klaar met op een pan slaan
 make over chair get makee	krijgt een make-over
 make over chair get makee start	gaat zitten voor een make-over
 make over chair get makee stop bad	is ontevreden over een make-over
@@ -6589,6 +6751,7 @@ male walk were wolf	loopt als weerwolf
 male walk young adult	loopt nonchalant
 male walk zombie	sloft als een zombie
 market basket carry	draagt een boodschappenmand
+market basket deliveree pose	houdt een boodschappenmand vast
 market basket grasp	houdt een boodschappenmand vast
 market basket grasp iktransjig	houdt een boodschappenmand vast
 marryee	trouwt
@@ -6758,6 +6921,7 @@ memory lost job sob story	vertelt een zielig verhaal over een verloren baan
 memory lost job why me	vraagt waarom ik na het verlies van een baan
 memory money cavort	viert geld, springt vrolijk rond
 memory report card get attention	krijgt aandacht voor een rapport
+memory report card pose	houdt een rapport vast
 memory report card read long	leest uitgebreid een rapport
 memory report card read short	kijkt een rapport vluchtig door
 memory report card read start stop	begint en stopt met een rapport lezen
@@ -7184,6 +7348,8 @@ need help look around stop	stopt met rondkijken naar hulp
 neutral face pose	-
 neutral pose sit	zit stil
 neutral pose stand	staat stil
+new year toddler appear	verschijnt als nieuwjaarskleuter
+new year toddler tip hat	tikt de hoed aan
 news paper bag newspaper carry	draagt een krant uit de bezorgtas
 news paper bag newspaper get	pakt een krant uit de bezorgtas
 newspaper carry	draagt een krant
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	begint in zichzelf te praten
 npc obsess fan idle talkself stop	stopt met in zichzelf praten
 npc obsess fan idle talkself whatlifeislike	mompelt over hoe het leven is
 npc restaurant host seat	brengt iemand naar een tafel
+npc santa ho	lacht ho ho ho
 npc sideshow idle	wacht bij de kermisattractie
 npc sideshow levitation begin trick	begint een zweeftruc
 npc sideshow levitation high	voert een zweeftruc uit, hoog
@@ -7633,6 +7800,7 @@ pastrycart server getorder	neemt een bestelling op bij de gebakkar
 pastrycart server greeting	begroet een klant bij de gebakkar
 pde cnpnxxc e	-
 pee at high	plast ergens tegen, poot hoog opgetild
+pee at low	plast ergens tegenaan, poot laag opgetild
 pee at start	tilt een poot op om ergens tegen te plassen
 pee at stop	is klaar met ergens tegen plassen
 pee at wave	plast ergens tegen, poot zwaait
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	pakt een parfumflesje op
 perlogne display counter perlogne get	pakt parfum uit de toonbank
 perlogne pull out	haalt een parfumflesje tevoorschijn
 perlogne put away	bergt een parfumflesje op
+perlogne rack	-
 perlogne spray self	spuit zichzelf in met parfum
 pet bed house clean	maakt het dierenhuisje schoon
 pet bed house clean end	is klaar met het dierenhuisje schoonmaken
@@ -7718,9 +7887,20 @@ pet food dish fill	vult de voerbak
 pet mammal clean cage	maakt de dierenkooi schoon
 pet mammal clean cage start	begint de dierenkooi schoon te maken
 pet mammal clean cage stop	is klaar met de dierenkooi schoonmaken
+pet mammal death	sterft
+pet mammal eat	eet
+pet mammal eat start	begint te eten
+pet mammal eat stop	is klaar met eten
+pet mammal exercise wheel	rent in het loopwiel
+pet mammal exercise wheel start	begint in het loopwiel te rennen
+pet mammal exercise wheel stop	is klaar met rennen in het loopwiel
 pet mammal fill food dish	vult het voerbakje in de kooi
 pet mammal fill food dish start	begint het voerbakje in de kooi te vullen
 pet mammal fill food dish stop	is klaar met het voerbakje in de kooi vullen
+pet mammal idle breathe	staat
+pet mammal idle squeak	piept
+pet mammal locomotion	trippelt rond
+pet mammal panic	raakt in paniek
 pet mammal play	speelt met een klein huisdier
 pet mammal play snuggle	knuffelt een klein huisdier
 pet mammal play start	haalt een klein huisdier eruit om te spelen
@@ -8530,6 +8710,15 @@ popn lock student start	begint een popping-en-lockingles
 popn lock student stop	rondt een popping-en-lockingles af
 popn lock teacher start	begint popping en locking te onderwijzen
 popn lock teacher stop	is klaar met popping en locking onderwijzen
+poppers carry	draagt een feestknaller
+poppers grasp	pakt een feestknaller op
+poppers grasp iktransjig	pakt een feestknaller op
+poppers pop in front	trekt een feestknaller naar voren af
+poppers pop in front from carry	trekt een feestknaller naar voren af
+poppers pop over head	trekt een feestknaller boven het hoofd af
+poppers pop over head from carry	trekt een feestknaller boven het hoofd af
+poppers pop side	trekt een feestknaller opzij af
+poppers pop side from carry	trekt een feestknaller opzij af
 port	-
 portrait pose hold in arms	poseert voor een portret, houdt een peuter vast
 portrait pose hold left arm	poseert voor een portret, baby in de linkerarm
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	poseert voor een portret, houdt twee baby's vast
 portrait pose hold two babies left	wordt vastgehouden voor een portret, links
 portrait pose hold two babies right	wordt vastgehouden voor een portret, rechts
 portrait pose slot	poseert voor een portret
+pose	-
 pose dead	ligt dood
 pose neutral sleep	slaapt
 pose neutral stand	staat stil
@@ -9474,6 +9664,7 @@ recliner nap start	nestelt zich in de relaxstoel voor een dutje
 recliner nap stop	wordt wakker na een dutje in de relaxstoel
 refuse strong	weigert vastberaden
 refuse subtle	weigert beleefd
+reindeer pet	aait een rendier
 reject object disagree	weigert, is het er niet mee eens
 reject object mental	weigert, heeft geen zin
 reject object tired	weigert, te moe
@@ -9723,6 +9914,11 @@ sandwich eat trans table	pakt een broodje op aan tafel
 sandwich ln eat bite half	neemt een hap van een broodje
 sandwich ln eat bite whole	neemt een grote hap van een broodje
 sandwich ln eat stop	eet een broodje op
+santa cookie eat finger anim	eet een kerstkoekje
+santa cookie eat table finger anim	eet een kerstkoekje aan tafel
+santa cookie eat table lfingers anim start	eet een kerstkoekje aan tafel
+santa cookie eat table rfingers anim half	eet een kerstkoekje aan tafel
+santa cookie eat table rfingers anim start	eet een kerstkoekje aan tafel
 sated	zit vol en is tevreden
 satedstart	leunt achterover, zit vol
 sauna sit idle	zit in de sauna
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	Servo-robot draait het hoofd rond
 servo power off	Servo-robot schakelt uit
 servo power off pose	Servo-robot staat uit
 servo power on	Servo-robot schakelt in
+servo repair repairee	wordt gerepareerd
+servo repair repairee start	wordt gerepareerd
+servo repair repairee stop	is klaar met gerepareerd worden
 servo repair repairer	repareert de Servo-robot
 servo repair repairer start	begint de Servo-robot te repareren
 servo repair repairer stop	is klaar met de Servo-robot repareren
@@ -10087,6 +10286,7 @@ sit bark start	zit, begint te blaffen
 sit bark stop	zit, stopt met blaffen
 sit bark thrice	zit, blaft drie keer
 sit bark twice	zit, blaft twee keer
+sit beg	zit op en bedelt
 sit beg start	gaat rechtop zitten om te bedelen
 sit beg stop	stopt met bedelen
 sit behind	gaat zitten van achter de stoel
@@ -10199,6 +10399,7 @@ sit tailswish slow	zit, zwiept langzaam met de staart
 sit tailswish start	zit, begint met de staart te zwiepen
 sit tailswish stop	zit, stopt met zwiepen met de staart
 sit to crawl	gaat van zitten over op kruipen
+sit wag	zit, kwispelt
 sit wag fast	zit, kwispelt snel
 sit wag head tail side	zit, kwispelt met kop en staart heen en weer
 sit wag pump front legs	zit, kwispelt, wipt met de voorpoten
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	leest met veel vertoon een glazen bol
 soc make match maker start	begint een koppeling
 soc market basket deliver to child hold pose	houdt een marktmand voor een kind
 soc market basket delivere hold pose	houdt een aangegeven marktmand vast
+soc market basket hold pose	houdt een boodschappenmand vast
 soc marriage marriagee exchange rings	wisselt trouwringen uit
 soc marriage marriagee start	begint aan de huwelijksgeloften
 soc marriage marriager exchange rings	wisselt trouwringen uit
@@ -11596,10 +11798,15 @@ soc mean insult	beledigt iemand
 soc mean kickee	wordt geschopt
 soc mean kicker	schopt iemand
 soc mean kissmydingbat	maakt een grof gebaar
+soc mistle toe kiss accept kissee	wordt gezoend onder de maretak, gaat erop in
+soc mistle toe kiss accept kisser	zoent iemand onder de maretak, met succes
+soc mistle toe kiss reject kissee	wordt gezoend onder de maretak, weigert
+soc mistle toe kiss reject kisser	zoent iemand onder de maretak, afgewezen
 soc motivate speech motivatee accept	hoort een motiverende speech, geïnspireerd
 soc motivate speech motivatee reject	hoort een motiverende speech, onbewogen
 soc motivate speech motivater accept	geeft een motiverende speech, met succes
 soc motivate speech motivater reject	geeft een motiverende speech, afgewezen
+soc nag	zeurt iemand aan het hoofd
 soc nag start	begint iemand te zeuren
 soc nag stop	stopt met zeuren
 soc neat preen other preenee brush left	wordt verzorgd, links afgeborsteld
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	spuit de modder van zichzelf af
 spa mudbath single stand idle	staat in een modderbad
 spa mudbath single standup	staat op in een modderbad
 spaceship return sim	wordt afgezet door een ruimteschip
+sparklers carry	draagt een sterretje
+sparklers grasp	pakt een sterretje op
+sparklers grasp iktransjig	pakt een sterretje op
+sparklers wave big	zwaait met grote gebaren met een sterretje
+sparklers wave circles	maakt cirkels met een sterretje
+sparklers wave dance	danst met een sterretje
+sparklers wave small	zwaait zachtjes met een sterretje
+sparklers wave stare	staart naar een sterretje
+sparklers wave start	begint met een sterretje te zwaaien
+sparklers wave start from carry	begint met een sterretje te zwaaien
+sparklers wave stop	is klaar met zwaaien met een sterretje
+sparklers wave sway	wiegt heen en weer met een sterretje
 spectral cat appear	verschijnt uit het niets
 spectral cat disappear	lost op in het niets
 spellbook closed	houdt een gesloten toverboek vast
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	gaat liggen om samen sterren te kijken
 stargaze couples hugger	kijkt naar de sterren, dicht tegen elkaar
 stargaze couples hugger breathe	kijkt naar de sterren, dicht tegen elkaar
 stargaze couples hugger start	gaat liggen om samen sterren te kijken
+start	-
 starteat stand	begint staand te eten
 starve	verhongert
 static charge	knettert van statische elektriciteit
@@ -13719,6 +13939,7 @@ telescope look stop	stopt met kijken door de telescoop
 telescope start look	begint door de telescoop te kijken
 telltravel ee	luistert naar een reisverhaal
 telltravel er	vertelt een reisverhaal
+temp pose	-
 template pilo clothe carry	draagt een stapel kleren
 tent get in	kruipt de tent in
 tent get out	kruipt de tent uit
@@ -14137,6 +14358,7 @@ trans static charge locomotion	loopt, statisch geladen
 trans static shock locomotion	loopt, krijgt een statische schok
 trans upperbody sitting	verschuift het bovenlichaam, zittend
 trans upperbody standing	verschuift het bovenlichaam, staand
+transfer r l	neemt iets over van de rechter- in de linkerhand
 transform from wolfman	verandert terug van een weerwolf
 transform to witch	verandert in een heks
 transform to witch evil	verandert in een boze heks
@@ -14958,11 +15180,13 @@ weather control device prolong season	verlengt het seizoen met de weermachine
 weather control device turn off	zet de weermachine uit
 weather control device turn on	zet de weermachine aan
 wedding cake cut counter	snijdt de bruidstaart aan op het aanrecht
+wedding cake cut counter plate pose	snijdt de bruidstaart aan op het aanrecht
 wedding cake cut table	snijdt de bruidstaart aan op de tafel
 wedding cake feed fork feedee	krijgt bruidstaart gevoerd
 wedding cake feed fork feeder	voert iemand bruidstaart
 wedding cake smash face smashee	krijgt bruidstaart in het gezicht gedrukt
 wedding cake smash face smasher	drukt iemand bruidstaart in het gezicht
+weddingcake cut table plate pose	snijdt de bruidstaart aan op de tafel
 weeds pull out	trekt onkruid uit
 window look down left end	stopt met omlaag kijken uit het raam
 window look down left pose	kijkt omlaag uit het raam

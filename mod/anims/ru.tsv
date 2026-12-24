@@ -46,6 +46,7 @@ activity table get out	встаёт из-за игрового столика
 activity table react	реагирует за игровым столиком
 adaga	-
 adult shove	толкает кого-то
+adult temper tantrum	закатывает истерику
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	дерётся, бьёт ногой высоко
 attack win start	побеждает в драке
 attack win stop	встаёт после победы в драке
 attraction scope room	ищет взглядом привлекательных в комнате
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	чинит разбрызгиватель
 auto sprinkler repair start	начинает чинить разбрызгиватель
@@ -786,6 +788,16 @@ birds love playwith nuzzle	ласкается к неразлучникам
 birds love playwith right	играет с неразлучниками, наклоняется вправо
 birds love playwith start	начинает играть с неразлучниками
 birds love playwith stop	заканчивает играть с неразлучниками
+birthday horn blow	дует в праздничный рожок
+birthday horn blow stop	заканчивает дуть в праздничный рожок
+birthday horn carry	несёт праздничный рожок
+birthday horn grasp	берёт праздничный рожок
+birthday horn grasp iktransjig	берёт праздничный рожок
+birthday noisemaker carry	несёт праздничную трещотку
+birthday noisemaker grasp	берёт праздничную трещотку
+birthday noisemaker grasp iktransjig	берёт праздничную трещотку
+birthday noisemaker spin	крутит праздничную трещотку
+birthday noisemaker stop	заканчивает крутить праздничную трещотку
 birthdaycake all	празднует с праздничным тортом
 birthdaycake blowout sit	задувает свечи на праздничном торте сидя
 birthdaycake blowout stand	задувает свечи на праздничном торте
@@ -1034,6 +1046,7 @@ buffet restock pro	ловко пополняет буфет
 bull get off	слезает с механического быка
 bull get on	садится на механического быка
 bull hi ccw	скачет на быке, быстро крутится
+bull hi cw	скачет на быке, быстро крутится
 bull hi fall l	падает с быстрого быка
 bull hi fall r	падает с быстрого быка
 bull hi med trans	скачет на быке, бык замедляется
@@ -2061,6 +2074,7 @@ chewtoy duck stop	перестаёт грызть игрушечную утку
 chewtoy duck swish	грызёт игрушечную утку, помахивает хвостом
 chewtoy duck wag	грызёт игрушечную утку, виляет хвостом
 chewtoy lick	лижет игрушку для грызения
+chewtoy play	грызёт игрушку
 chewtoy start	начинает грызть игрушку
 chewtoy stop	перестаёт грызть игрушку
 chewtoy swish	грызёт игрушку, помахивает хвостом
@@ -2337,6 +2351,7 @@ clown weep big	громко рыдает
 clown weep small	тихо плачет
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	кладёт кусок угля на землю
 coffee cup coffeetable get	берёт чашку кофе с журнального столика
 coffee cup coffeetable put	ставит чашку кофе на журнальный столик
 coffee cup counter get	берёт чашку кофе со стойки
@@ -2495,6 +2510,88 @@ computer type send	печатает, нажимает «отправить»
 computer whew	с облегчением откидывается от компьютера
 consider	размышляет
 contained pet clean pen	чистит клетку питомца
+contained pet dog chew bone	грызёт кость
+contained pet dog chew bone start	начинает грызть кость
+contained pet dog chew bone stop	перестаёт грызть кость
+contained pet dog eat chew	жуёт еду
+contained pet dog eat sloppy	неряшливо ест
+contained pet dog eat start	начинает есть
+contained pet dog eat stop	заканчивает есть
+contained pet dog fill dish react	реагирует на то, как наполняют миску
+contained pet dog hold carry pose	его держат на руках
+contained pet dog hold get in living chair n	его держит кто-то, кто садится
+contained pet dog hold get out living chair n	его держит кто-то, кто встаёт
+contained pet dog hold pick up	его берут на руки
+contained pet dog hold pick up in hand	его берут на руки
+contained pet dog hold put down	его ставят на пол
+contained pet dog hold put down in hand	его ставят на пол
+contained pet dog hold sitted breathe	сидит у кого-то на коленях
+contained pet dog hold sitted pet dog	его гладят на коленях
+contained pet dog idle down bark	лежит, лает
+contained pet dog idle down bark start	лежит, начинает лаять
+contained pet dog idle down bark stop	лежит, перестаёт лаять
+contained pet dog idle down breathe	лежит
+contained pet dog idle down breathe pant	лежит, тяжело дышит
+contained pet dog idle down breathe pant start	лежит, начинает тяжело дышать
+contained pet dog idle down breathe pant stop	лежит, перестаёт тяжело дышать
+contained pet dog idle down scratch	лежит, чешется
+contained pet dog idle down whine	лежит, скулит
+contained pet dog idle down whine start	лежит, начинает скулить
+contained pet dog idle down whine stop	лежит, перестаёт скулить
+contained pet dog idle down yawn	лежит, зевает
+contained pet dog idle sit bark	сидит, лает
+contained pet dog idle sit bark start	сидит, начинает лаять
+contained pet dog idle sit bark stop	сидит, перестаёт лаять
+contained pet dog idle sit breathe	сидит
+contained pet dog idle sit breathe pant	сидит, тяжело дышит
+contained pet dog idle sit breathe pant start	сидит, начинает тяжело дышать
+contained pet dog idle sit breathe pant stop	сидит, перестаёт тяжело дышать
+contained pet dog idle sit howl	сидит, воет
+contained pet dog idle sit sniff around	сидит, принюхивается вокруг
+contained pet dog idle sit whine	сидит, скулит
+contained pet dog idle sit whine start	сидит, начинает скулить
+contained pet dog idle sit whine stop	сидит, перестаёт скулить
+contained pet dog idle sit yawn	сидит, зевает
+contained pet dog idle stand bark	стоит, лает
+contained pet dog idle stand bark start	стоит, начинает лаять
+contained pet dog idle stand bark stop	стоит, перестаёт лаять
+contained pet dog idle stand breathe	стоит
+contained pet dog idle stand breathe pant	стоит, тяжело дышит
+contained pet dog idle stand breathe pant start	стоит, начинает тяжело дышать
+contained pet dog idle stand breathe pant stop	стоит, перестаёт тяжело дышать
+contained pet dog idle stand howl	стоит, воет
+contained pet dog idle stand sniff around	стоит, принюхивается вокруг
+contained pet dog idle stand stretch	стоит, потягивается
+contained pet dog idle stand whine	стоит, скулит
+contained pet dog idle stand whine start	стоит, начинает скулить
+contained pet dog idle stand whine stop	стоит, перестаёт скулить
+contained pet dog pet bed get in	забирается на лежанку
+contained pet dog pet bed get out	сходит с лежанки
+contained pet dog pet bed sleep	спит на лежанке
+contained pet dog play with hold	его держат на руках
+contained pet dog play with pet	его гладят
+contained pet dog play with reject	отказывается играть
+contained pet dog play with shake	играет, его легонько покачивают
+contained pet dog play with snuggle	с ним нежничают
+contained pet dog play with start	начинает играть
+contained pet dog play with start in hand	начинает играть
+contained pet dog play with stop	заканчивает играть
+contained pet dog play with stop in hand	заканчивает играть
+contained pet dog play with tickle	его щекочут
+contained pet dog poo	какает
+contained pet dog react to stalk	реагирует на то, что за ним крадутся
+contained pet dog react to stalk start	реагирует на то, что за ним крадутся
+contained pet dog react to stalk stop	реагирует на то, что за ним крадутся
+contained pet dog receive treat	берёт лакомство ртом
+contained pet dog route to bone	идёт к кости
+contained pet dog route to opposite slot	идёт
+contained pet dog route to slot	идёт
+contained pet dog trans down sit	садится из положения лёжа
+contained pet dog trans down stand	встаёт из положения лёжа
+contained pet dog trans sit down	ложится из положения сидя
+contained pet dog trans sit stand	встаёт из положения сидя
+contained pet dog trans stand down	ложится из положения стоя
+contained pet dog trans stand sit	садится из положения стоя
 contained pet fill dish	наполняет миску питомца в клетке
 contained pet give treat	даёт лакомство питомцу в клетке
 contained pet hold carry pose	держит маленького питомца
@@ -2932,6 +3029,8 @@ df beach swim start	начинает танцевать «пловца»
 df beach swim stop	заканчивает танцевать «пловца»
 df country heel outin l	танцует кантри, выставляет пятку и возвращает
 df country heel outin r	танцует кантри, выставляет пятку и возвращает
+df country heeltoe x l	танцует кантри, пятка и носок
+df country heeltoe x r	танцует кантри, пятка и носок
 df country lasso circle	танцует кантри, крутит лассо
 df country scoot l	танцует кантри, скользит влево
 df country scoot r	танцует кантри, скользит вправо
@@ -3200,13 +3299,18 @@ dj booth take request dj	принимает заказ песни за дидж�
 dj booth take request requester	заказывает песню у диджея
 dj grab record	хватает пластинку
 dj headphones off	снимает диджейские наушники
+dj headphones on	надевает диджейские наушники
 dj idle	ждёт у проигрывателей
+dj idle l	ждёт у проигрывателей
+dj idle r	ждёт у проигрывателей
 dj place record l	ставит пластинку на левый проигрыватель
 dj place record r	ставит пластинку на правый проигрыватель
+dj scratch l	скретчит пластинку слева
 dj scratch l loopnorm	скретчит пластинку слева
 dj scratch l loopwild	бешено скретчит пластинку слева
 dj scratch l start	начинает скретчить пластинку слева
 dj scratch l stop	заканчивает скретчить пластинку слева
+dj scratch r	скретчит пластинку справа
 dj scratch r loopnorm	скретчит пластинку справа
 dj scratch r loopwild	бешено скретчит пластинку справа
 dj scratch r start	начинает скретчить пластинку справа
@@ -3281,19 +3385,51 @@ douse collapse	падает, когда его окатили водой
 douse slump	сникает, когда его окатили водой
 down pose	лежит
 dr ijgf	-
+dragon burn	изрыгает огонь
+dragon burn fx	-
+dragon eat	ест
+dragon feed	кормит дракона
+dragon fly	летает
+dragon groom accept	чистит дракона, тот не против
+dragon groom reject	чистит дракона, тот противится
+dragon hop	подпрыгивает
+dragon hop start	подпрыгивает
 dragon legend listen react	слушает легенду о драконе, реагирует
 dragon legend tell	рассказывает легенду о драконе
 dragon legend tell generic	рассказывает легенду о драконе
 dragon legend tell interrupt	рассказывает легенду о драконе, его прерывают
 dragon legend tell start	начинает рассказывать легенду о драконе
 dragon legend tell stop	заканчивает легенду о драконе
+dragon lookaround	осматривается
+dragon pet getbit	гладит дракона, тот кусается
+dragon pet handonback	держит руку на спине дракона
+dragon pet pathead	похлопывает дракона по голове
+dragon pet scratchchin	чешет дракону подбородок
+dragon pet start	начинает гладить дракона
+dragon pet stop	заканчивает гладить дракона
+dragon pet strokeback	гладит дракона по спине
+dragon scare	пугает кого-то
 dragon scare react	его пугает дракон
+dragon stand still	стоит
+dragon tickle accept	щекочет дракона, тот не против
+dragon tickle reject	щекочет дракона, тот противится
+dragon turn	разворачивается
+dragon turn ccw	поворачивается налево
+dragon turn cw	поворачивается направо
+dragon walk	идёт
+dragon walk start	идёт
+dragonnest getin	забирается в гнездо
+dragonnest getout	выбирается из гнезда
+dragonnest hatch	вылупляется из яйца
 dragonnest music	играет музыку драконьему гнезду
 dragonnest music off	выключает музыку у драконьего гнезда
 dragonnest music on	включает музыку у драконьего гнезда
 dragonnest rock	качает драконье гнездо
 dragonnest rock end	заканчивает качать драконье гнездо
 dragonnest rock start	начинает качать драконье гнездо
+dragonnest sleep	спит в гнезде
+dragonnest sleep start	засыпает в гнезде
+dragonnest sleep stop	просыпается в гнезде
 dragonnest turn	переворачивает драконье яйцо
 dresser armoire close	закрывает шкаф
 dresser armoire clothes put	кладёт одежду в шкаф
@@ -3378,6 +3514,7 @@ dryclean receiver	получает вещи из химчистки
 dryclean rest	отдыхает с вещами из химчистки
 dryclean start	берётся за вещи из химчистки
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	несёт совок
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	рисует, наклонив голову
 easel sell	продаёт картину
 easel startpaint	начинает рисовать
 easel stoppaint	заканчивает рисовать
+eat	ест
 eatloop stand	ест стоя
 eclair rarmcarry	несёт эклер
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	его выбрасывает из танцевальной сферы
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	поскальзываетс
 fashion runwayright walkdown m good	уверенно идёт по подиуму
 fashion runwayright walkdown m slipscramble	поскальзывается на подиуме, поднимается
 fat pose	-
+father time hourglass check	смотрит на песочные часы
+father time hourglass get attention	привлекает внимание песочными часами
+father time hourglass get attention start	начинает привлекать внимание песочными часами
+father time hourglass get attention stop	перестаёт привлекать внимание песочными часами
+father time hourglass transform to toddler	превращается в малыша с помощью песочных часов
 fb bbbbbe	-
 feed homophagus start	начинает кормить коровоцвет
 feed homophagus stop	заканчивает кормить коровоцвет
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	заканчивает ворошить огонь
 fireplace stove light start	разжигает печку
 fireplace warm butt	греет спину у камина
 fireplace warm hands	греет руки у камина
+firework cone light success fullbody	зажигает конус фейерверка
+fireworks cone explode	реагирует на взрыв конуса фейерверка
+fireworks cone light success spine overlay	зажигает конус фейерверка
+fireworks hanging explode	реагирует на взрыв подвесного фейерверка
+fireworks hanging light success fullbody	зажигает подвесной фейерверк
+fireworks hanging light success spine overlay	зажигает подвесной фейерверк
 fish eat chew	ест рыбу, жуёт
 fish eat sloppy	неряшливо ест рыбу
 fish eat start	начинает есть рыбу
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	начинает готовить хот-дог
 foodtray server getorder	принимает заказ
 foodtray server greeting	приветствует покупателя
 foosball p	играет в настольный футбол
+foosball p a	играет в настольный футбол
+foosball p b	играет в настольный футбол
 foosball p defeat	проигрывает в настольный футбол
 foosball p defeat a	проигрывает в настольный футбол
 foosball p defeat b	проигрывает в настольный футбол
@@ -4227,6 +4379,8 @@ foosball p stop	заканчивает играть в настольный фу
 foosball p stop a	заканчивает играть в настольный футбол
 foosball p stop b	заканчивает играть в настольный футбол
 foosball p str	играет в настольный футбол
+foosball p to a	играет в настольный футбол
+foosball p to b	играет в настольный футбол
 foosball p victory	выигрывает в настольный футбол
 foosball p victory a	выигрывает в настольный футбол
 foosball p victory b	выигрывает в настольный футбол
@@ -5178,6 +5332,7 @@ hula turn	поворачивается, танцуя хулу
 hula turn left	поворачивается влево, танцуя хулу
 hula turn right	поворачивается вправо, танцуя хулу
 human statue scare sim	пугается живой статуи
+human statue trans pose to	меняет позу, изображая живую статую
 hungry	потирает голодный живот
 hungry start	начинает чувствовать голод
 hydroponic harvest	собирает урожай с гидропонного растения
@@ -5510,6 +5665,7 @@ idle neutral left look left	ждёт, смотрит влево
 idle neutral left look shldr left	ждёт, оглядывается через левое плечо
 idle neutral left roll shoulder	ждёт, разминает плечо
 idle neutral left roll shoulder bail	ждёт, разминает плечо, прерывается
+idle neutral left scratch shldr with chin	ждёт, чешет плечо подбородком
 idle neutral left start	начинает ждать, перенеся вес на левую ногу
 idle neutral lhips breathe a	ждёт, уперев руки в бока
 idle neutral lhips breathe a bail	ждёт, уперев руки в бока, прерывается
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	мяукает
 kynk	-
 l glwm	-
 lamp shade conga line	танцует конгу с абажуром на голове
@@ -6505,6 +6662,11 @@ mailbox get love letter	достаёт из почтового ящика люб
 mailbox getbills	достаёт счета из почтового ящика
 mailbox postcard place	кладёт открытку в почтовый ящик
 mailbox put	кладёт почту в почтовый ящик
+make noise make noise	стучит ложкой по кастрюле
+make noise make noise bang ground	стучит кастрюлями по полу
+make noise make noise bang pots	стучит кастрюлями друг о друга
+make noise make noise start	начинает стучать по кастрюле
+make noise make noise stop	заканчивает стучать по кастрюле
 make over chair get makee	ему делают преображение
 make over chair get makee start	садится для преображения
 make over chair get makee stop bad	недоволен преображением
@@ -6589,6 +6751,7 @@ male walk were wolf	идёт в облике оборотня
 male walk young adult	идёт непринуждённо
 male walk zombie	ковыляет, как зомби
 market basket carry	несёт корзину с продуктами
+market basket deliveree pose	держит корзину с продуктами
 market basket grasp	держит корзину с продуктами
 market basket grasp iktransjig	держит корзину с продуктами
 marryee	вступает в брак
@@ -6758,6 +6921,7 @@ memory lost job sob story	жалуется на потерю работы
 memory lost job why me	вопрошает «почему я?», потеряв работу
 memory money cavort	радостно скачет, празднуя деньги
 memory report card get attention	привлекает внимание к табелю успеваемости
+memory report card pose	держит табель успеваемости
 memory report card read long	подробно читает табель успеваемости
 memory report card read short	мельком просматривает табель успеваемости
 memory report card read start stop	начинает или заканчивает читать табель успеваемости
@@ -7184,6 +7348,8 @@ need help look around stop	перестаёт оглядываться в пои
 neutral face pose	-
 neutral pose sit	сидит неподвижно
 neutral pose stand	стоит неподвижно
+new year toddler appear	появляется в образе новогоднего малыша
+new year toddler tip hat	приподнимает шляпу
 news paper bag newspaper carry	несёт газету из сумки разносчика
 news paper bag newspaper get	достаёт газету из сумки разносчика
 newspaper carry	несёт газету
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	начинает разговаривать �
 npc obsess fan idle talkself stop	перестаёт разговаривать сам с собой
 npc obsess fan idle talkself whatlifeislike	бормочет о том, какова жизнь
 npc restaurant host seat	провожает кого-то к столику
+npc santa ho	смеётся «хо-хо-хо»
 npc sideshow idle	ждёт у балагана
 npc sideshow levitation begin trick	начинает фокус с левитацией
 npc sideshow levitation high	показывает фокус с левитацией, высоко
@@ -7633,6 +7800,7 @@ pastrycart server getorder	принимает заказ у тележки с в
 pastrycart server greeting	приветствует покупателя у тележки с выпечкой
 pde cnpnxxc e	-
 pee at high	метит что-то, высоко задрав лапу
+pee at low	писает на что-то, невысоко подняв лапу
 pee at start	задирает лапу, чтобы пометить что-то
 pee at stop	заканчивает метить что-то
 pee at wave	метит что-то, помахивая лапой
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	берёт флакон духов
 perlogne display counter perlogne get	берёт духи с витрины
 perlogne pull out	достаёт флакон духов
 perlogne put away	убирает флакон духов
+perlogne rack	-
 perlogne spray self	брызгается духами
 pet bed house clean	чистит домик для питомца
 pet bed house clean end	заканчивает чистить домик для питомца
@@ -7718,9 +7887,20 @@ pet food dish fill	наполняет миску для корма
 pet mammal clean cage	чистит клетку питомца
 pet mammal clean cage start	начинает чистить клетку питомца
 pet mammal clean cage stop	заканчивает чистить клетку питомца
+pet mammal death	умирает
+pet mammal eat	ест
+pet mammal eat start	начинает есть
+pet mammal eat stop	заканчивает есть
+pet mammal exercise wheel	бегает в колесе
+pet mammal exercise wheel start	начинает бегать в колесе
+pet mammal exercise wheel stop	заканчивает бегать в колесе
 pet mammal fill food dish	наполняет кормушку в клетке
 pet mammal fill food dish start	начинает наполнять кормушку в клетке
 pet mammal fill food dish stop	заканчивает наполнять кормушку в клетке
+pet mammal idle breathe	стоит
+pet mammal idle squeak	пищит
+pet mammal locomotion	семенит туда-сюда
+pet mammal panic	паникует
 pet mammal play	играет с маленьким питомцем
 pet mammal play snuggle	прижимает к себе маленького питомца
 pet mammal play start	достаёт маленького питомца поиграть
@@ -8530,6 +8710,15 @@ popn lock student start	начинает урок поппинга
 popn lock student stop	заканчивает урок поппинга
 popn lock teacher start	начинает учить поппингу
 popn lock teacher stop	заканчивает учить поппингу
+poppers carry	несёт хлопушку
+poppers grasp	берёт хлопушку
+poppers grasp iktransjig	берёт хлопушку
+poppers pop in front	хлопает хлопушкой перед собой
+poppers pop in front from carry	хлопает хлопушкой перед собой
+poppers pop over head	хлопает хлопушкой над головой
+poppers pop over head from carry	хлопает хлопушкой над головой
+poppers pop side	хлопает хлопушкой в сторону
+poppers pop side from carry	хлопает хлопушкой в сторону
 port	-
 portrait pose hold in arms	позирует для портрета, держит малыша на руках
 portrait pose hold left arm	позирует для портрета, держит младенца на левой руке
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	позирует для портрета, держ
 portrait pose hold two babies left	его держат для портрета, слева
 portrait pose hold two babies right	его держат для портрета, справа
 portrait pose slot	позирует для портрета
+pose	-
 pose dead	лежит мёртвый
 pose neutral sleep	спит
 pose neutral stand	стоит неподвижно
@@ -9474,6 +9664,7 @@ recliner nap start	устраивается вздремнуть в кресле
 recliner nap stop	просыпается в кресле-качалке
 refuse strong	решительно отказывается
 refuse subtle	вежливо отказывается
+reindeer pet	гладит северного оленя
 reject object disagree	отказывается, не соглашается
 reject object mental	отказывается, нет настроения
 reject object tired	отказывается, слишком устал
@@ -9723,6 +9914,11 @@ sandwich eat trans table	берёт бутерброд за столом
 sandwich ln eat bite half	откусывает от бутерброда
 sandwich ln eat bite whole	откусывает большой кусок бутерброда
 sandwich ln eat stop	доедает бутерброд
+santa cookie eat finger anim	ест печенье Санты
+santa cookie eat table finger anim	ест печенье Санты за столом
+santa cookie eat table lfingers anim start	ест печенье Санты за столом
+santa cookie eat table rfingers anim half	ест печенье Санты за столом
+santa cookie eat table rfingers anim start	ест печенье Санты за столом
 sated	сыт и доволен
 satedstart	откидывается назад, наевшись
 sauna sit idle	сидит в сауне
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	робот Йесмаста крутит г�
 servo power off	робот Йесмаста выключается
 servo power off pose	робот Йесмаста выключен
 servo power on	робот Йесмаста включается
+servo repair repairee	его чинят
+servo repair repairee start	его чинят
+servo repair repairee stop	его заканчивают чинить
 servo repair repairer	чинит робота Йесмасту
 servo repair repairer start	начинает чинить робота Йесмасту
 servo repair repairer stop	заканчивает чинить робота Йесмасту
@@ -10087,6 +10286,7 @@ sit bark start	сидит, начинает лаять
 sit bark stop	сидит, перестаёт лаять
 sit bark thrice	сидит, лает три раза
 sit bark twice	сидит, лает дважды
+sit beg	служит, выпрашивая
 sit beg start	садится на задние лапы, чтобы попрошайничать
 sit beg stop	перестаёт попрошайничать
 sit behind	садится на стул сзади
@@ -10199,6 +10399,7 @@ sit tailswish slow	сидит, медленно помахивает хвост�
 sit tailswish start	сидит, начинает помахивать хвостом
 sit tailswish stop	сидит, перестаёт помахивать хвостом
 sit to crawl	с сидения переходит на четвереньки
+sit wag	сидит, виляет хвостом
 sit wag fast	сидит, быстро виляет хвостом
 sit wag head tail side	сидит, мотает головой и виляет хвостом
 sit wag pump front legs	сидит, виляет хвостом, переступает передними лапами
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	эффектно гадает на хр
 soc make match maker start	начинает сватать
 soc market basket deliver to child hold pose	протягивает ребёнку рыночную корзинку
 soc market basket delivere hold pose	держит переданную рыночную корзинку
+soc market basket hold pose	держит корзину с продуктами
 soc marriage marriagee exchange rings	обменивается обручальными кольцами
 soc marriage marriagee start	начинает произносить свадебные клятвы
 soc marriage marriager exchange rings	обменивается обручальными кольцами
@@ -11596,10 +11798,15 @@ soc mean insult	оскорбляет кого-то
 soc mean kickee	его пинают
 soc mean kicker	пинает кого-то
 soc mean kissmydingbat	делает грубый жест
+soc mistle toe kiss accept kissee	его целуют под омелой, соглашается
+soc mistle toe kiss accept kisser	целует кого-то под омелой, согласие получено
+soc mistle toe kiss reject kissee	его целуют под омелой, отказывается
+soc mistle toe kiss reject kisser	целует кого-то под омелой, отказ
 soc motivate speech motivatee accept	слушает мотивирующую речь, вдохновляется
 soc motivate speech motivatee reject	слушает мотивирующую речь, равнодушен
 soc motivate speech motivater accept	произносит мотивирующую речь, принято
 soc motivate speech motivater reject	произносит мотивирующую речь, отказ
+soc nag	пилит кого-то
 soc nag start	начинает пилить кого-то
 soc nag stop	перестаёт пилить кого-то
 soc neat preen other preenee brush left	его приводят в порядок, чистят слева
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	смывает с себя грязь из шл
 spa mudbath single stand idle	стоит в грязевой ванне
 spa mudbath single standup	встаёт в грязевой ванне
 spaceship return sim	его высаживает космический корабль
+sparklers carry	несёт бенгальский огонь
+sparklers grasp	берёт бенгальский огонь
+sparklers grasp iktransjig	берёт бенгальский огонь
+sparklers wave big	широко размахивает бенгальским огнём
+sparklers wave circles	рисует круги бенгальским огнём
+sparklers wave dance	танцует с бенгальским огнём
+sparklers wave small	легонько помахивает бенгальским огнём
+sparklers wave stare	пристально смотрит на бенгальский огонь
+sparklers wave start	начинает размахивать бенгальским огнём
+sparklers wave start from carry	начинает размахивать бенгальским огнём
+sparklers wave stop	заканчивает размахивать бенгальским огнём
+sparklers wave sway	покачивается с бенгальским огнём
 spectral cat appear	возникает из ниоткуда
 spectral cat disappear	растворяется в воздухе
 spellbook closed	держит закрытую книгу заклинаний
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	ложится, чтобы вместе смотр
 stargaze couples hugger	смотрит на звёзды в обнимку
 stargaze couples hugger breathe	смотрит на звёзды в обнимку
 stargaze couples hugger start	ложится, чтобы вместе смотреть на звёзды
+start	-
 starteat stand	начинает есть стоя
 starve	умирает от голода
 static charge	потрескивает от статического заряда
@@ -13719,6 +13939,7 @@ telescope look stop	перестаёт смотреть в телескоп
 telescope start look	начинает смотреть в телескоп
 telltravel ee	слушает рассказ о путешествии
 telltravel er	рассказывает о путешествии
+temp pose	-
 template pilo clothe carry	несёт кучу одежды
 tent get in	залезает в палатку
 tent get out	вылезает из палатки
@@ -14137,6 +14358,7 @@ trans static charge locomotion	идёт, заряженный статическ
 trans static shock locomotion	идёт, его бьёт статическим разрядом
 trans upperbody sitting	меняет позу верхней части тела сидя
 trans upperbody standing	меняет позу верхней части тела стоя
+transfer r l	перекладывает что-то из правой руки в левую
 transform from wolfman	превращается обратно из оборотня
 transform to witch	превращается в ведьму
 transform to witch evil	превращается в злую ведьму
@@ -14958,11 +15180,13 @@ weather control device prolong season	продлевает время года �
 weather control device turn off	выключает генератор погоды
 weather control device turn on	включает генератор погоды
 wedding cake cut counter	режет свадебный торт на столешнице
+wedding cake cut counter plate pose	режет свадебный торт на столешнице
 wedding cake cut table	режет свадебный торт на столе
 wedding cake feed fork feedee	его кормят свадебным тортом
 wedding cake feed fork feeder	кормит кого-то свадебным тортом
 wedding cake smash face smashee	ему размазывают свадебный торт по лицу
 wedding cake smash face smasher	размазывает свадебный торт кому-то по лицу
+weddingcake cut table plate pose	режет свадебный торт на столе
 weeds pull out	выдёргивает сорняки
 window look down left end	перестаёт смотреть вниз из окна
 window look down left pose	смотрит вниз из окна

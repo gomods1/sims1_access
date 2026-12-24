@@ -46,6 +46,7 @@ activity table get out	从活动桌旁起身
 activity table react	在活动桌旁做出反应
 adaga	-
 adult shove	推搡别人
+adult temper tantrum	大发脾气
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	打架，高踢腿
 attack win start	打架赢了
 attack win stop	打架赢后站起来
 attraction scope room	在房间里四处寻找有魅力的人
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	修理洒水器
 auto sprinkler repair start	开始修理洒水器
@@ -786,6 +788,16 @@ birds love playwith nuzzle	用脸蹭爱情鸟
 birds love playwith right	和爱情鸟玩，向右倾
 birds love playwith start	开始和爱情鸟玩
 birds love playwith stop	和爱情鸟玩完毕
+birthday horn blow	吹派对喇叭
+birthday horn blow stop	吹派对喇叭完毕
+birthday horn carry	拿着派对喇叭
+birthday horn grasp	拿起派对喇叭
+birthday horn grasp iktransjig	拿起派对喇叭
+birthday noisemaker carry	拿着派对噪音器
+birthday noisemaker grasp	拿起派对噪音器
+birthday noisemaker grasp iktransjig	拿起派对噪音器
+birthday noisemaker spin	转动派对噪音器
+birthday noisemaker stop	转动派对噪音器完毕
 birthdaycake all	用生日蛋糕庆祝
 birthdaycake blowout sit	坐着吹生日蜡烛
 birthdaycake blowout stand	吹生日蜡烛
@@ -1034,6 +1046,7 @@ buffet restock pro	熟练地给自助餐台补货
 bull get off	从机械牛上下来
 bull get on	骑上机械牛
 bull hi ccw	骑机械牛，飞快旋转
+bull hi cw	骑机械牛，飞快旋转
 bull hi fall l	从飞快的机械牛上摔下来
 bull hi fall r	从飞快的机械牛上摔下来
 bull hi med trans	骑机械牛，速度慢下来
@@ -2061,6 +2074,7 @@ chewtoy duck stop	啃玩具鸭完毕
 chewtoy duck swish	啃玩具鸭，甩尾巴
 chewtoy duck wag	啃玩具鸭，摇尾巴
 chewtoy lick	舔咬咬玩具
+chewtoy play	啃咬咬玩具
 chewtoy start	开始啃咬咬玩具
 chewtoy stop	啃咬咬玩具完毕
 chewtoy swish	啃咬咬玩具，甩尾巴
@@ -2337,6 +2351,7 @@ clown weep big	放声大哭
 clown weep small	低声啜泣
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	把煤块放在地上
 coffee cup coffeetable get	从咖啡桌上拿起咖啡杯
 coffee cup coffeetable put	把咖啡杯放到咖啡桌上
 coffee cup counter get	从台面上拿起咖啡杯
@@ -2495,6 +2510,88 @@ computer type send	打字，按下发送
 computer whew	从电脑前往后一靠，松了口气
 consider	思考
 contained pet clean pen	清理宠物笼
+contained pet dog chew bone	啃骨头
+contained pet dog chew bone start	开始啃骨头
+contained pet dog chew bone stop	啃骨头完毕
+contained pet dog eat chew	嚼食物
+contained pet dog eat sloppy	狼吞虎咽
+contained pet dog eat start	开始吃东西
+contained pet dog eat stop	吃完东西
+contained pet dog fill dish react	对食盆被装满做出反应
+contained pet dog hold carry pose	被人抱着
+contained pet dog hold get in living chair n	被正在坐下的人抱着
+contained pet dog hold get out living chair n	被正在站起来的人抱着
+contained pet dog hold pick up	被人抱起来
+contained pet dog hold pick up in hand	被人抱起来
+contained pet dog hold put down	被人放下
+contained pet dog hold put down in hand	被人放下
+contained pet dog hold sitted breathe	待在别人的腿上
+contained pet dog hold sitted pet dog	在别人的腿上被抚摸
+contained pet dog idle down bark	趴着吠叫
+contained pet dog idle down bark start	趴着开始吠叫
+contained pet dog idle down bark stop	趴着停止吠叫
+contained pet dog idle down breathe	趴着
+contained pet dog idle down breathe pant	趴着喘气
+contained pet dog idle down breathe pant start	趴着开始喘气
+contained pet dog idle down breathe pant stop	趴着停止喘气
+contained pet dog idle down scratch	趴着挠痒
+contained pet dog idle down whine	趴着呜咽
+contained pet dog idle down whine start	趴着开始呜咽
+contained pet dog idle down whine stop	趴着停止呜咽
+contained pet dog idle down yawn	趴着打哈欠
+contained pet dog idle sit bark	坐着吠叫
+contained pet dog idle sit bark start	坐着开始吠叫
+contained pet dog idle sit bark stop	坐着停止吠叫
+contained pet dog idle sit breathe	坐着
+contained pet dog idle sit breathe pant	坐着喘气
+contained pet dog idle sit breathe pant start	坐着开始喘气
+contained pet dog idle sit breathe pant stop	坐着停止喘气
+contained pet dog idle sit howl	坐着嚎叫
+contained pet dog idle sit sniff around	坐着四处嗅
+contained pet dog idle sit whine	坐着呜咽
+contained pet dog idle sit whine start	坐着开始呜咽
+contained pet dog idle sit whine stop	坐着停止呜咽
+contained pet dog idle sit yawn	坐着打哈欠
+contained pet dog idle stand bark	站着吠叫
+contained pet dog idle stand bark start	站着开始吠叫
+contained pet dog idle stand bark stop	站着停止吠叫
+contained pet dog idle stand breathe	站着
+contained pet dog idle stand breathe pant	站着喘气
+contained pet dog idle stand breathe pant start	站着开始喘气
+contained pet dog idle stand breathe pant stop	站着停止喘气
+contained pet dog idle stand howl	站着嚎叫
+contained pet dog idle stand sniff around	站着四处嗅
+contained pet dog idle stand stretch	站着伸懒腰
+contained pet dog idle stand whine	站着呜咽
+contained pet dog idle stand whine start	站着开始呜咽
+contained pet dog idle stand whine stop	站着停止呜咽
+contained pet dog pet bed get in	踏进宠物床
+contained pet dog pet bed get out	走出宠物床
+contained pet dog pet bed sleep	在宠物床上睡觉
+contained pet dog play with hold	被人抱着
+contained pet dog play with pet	被人抚摸
+contained pet dog play with reject	不肯玩
+contained pet dog play with shake	玩耍，被人轻轻摇晃
+contained pet dog play with snuggle	被人搂着亲昵
+contained pet dog play with start	开始玩
+contained pet dog play with start in hand	开始玩
+contained pet dog play with stop	玩耍完毕
+contained pet dog play with stop in hand	玩耍完毕
+contained pet dog play with tickle	被人挠痒痒
+contained pet dog poo	大便
+contained pet dog react to stalk	察觉被盯上，做出反应
+contained pet dog react to stalk start	察觉被盯上，做出反应
+contained pet dog react to stalk stop	察觉被盯上，做出反应
+contained pet dog receive treat	用嘴接过零食
+contained pet dog route to bone	走向骨头
+contained pet dog route to opposite slot	走路
+contained pet dog route to slot	走路
+contained pet dog trans down sit	从趴着坐起来
+contained pet dog trans down stand	从趴着站起来
+contained pet dog trans sit down	从坐着趴下
+contained pet dog trans sit stand	从坐着站起来
+contained pet dog trans stand down	从站着趴下
+contained pet dog trans stand sit	从站着坐下
 contained pet fill dish	给笼中宠物添食
 contained pet give treat	给笼中宠物喂零食
 contained pet hold carry pose	抱着小宠物
@@ -2932,6 +3029,8 @@ df beach swim start	开始跳游泳舞
 df beach swim stop	跳游泳舞完毕
 df country heel outin l	跳乡村舞，脚跟外撇内收
 df country heel outin r	跳乡村舞，脚跟外撇内收
+df country heeltoe x l	跳乡村舞，脚跟脚尖
+df country heeltoe x r	跳乡村舞，脚跟脚尖
 df country lasso circle	跳乡村舞，甩套索
 df country scoot l	跳乡村舞，向左滑步
 df country scoot r	跳乡村舞，向右滑步
@@ -3200,13 +3299,18 @@ dj booth take request dj	在DJ台接受点歌
 dj booth take request requester	向DJ点歌
 dj grab record	抓起一张唱片
 dj headphones off	摘下DJ耳机
+dj headphones on	戴上DJ耳机
 dj idle	在唱盘前等待
+dj idle l	在唱盘前等待
+dj idle r	在唱盘前等待
 dj place record l	把唱片放到左边的唱盘上
 dj place record r	把唱片放到右边的唱盘上
+dj scratch l	在左边搓碟
 dj scratch l loopnorm	在左边搓碟
 dj scratch l loopwild	在左边疯狂搓碟
 dj scratch l start	开始在左边搓碟
 dj scratch l stop	在左边搓碟完毕
+dj scratch r	在右边搓碟
 dj scratch r loopnorm	在右边搓碟
 dj scratch r loopwild	在右边疯狂搓碟
 dj scratch r start	开始在右边搓碟
@@ -3281,19 +3385,51 @@ douse collapse	被浇湿后瘫倒
 douse slump	被浇湿后垂头丧气
 down pose	趴下
 dr ijgf	-
+dragon burn	喷火
+dragon burn fx	-
+dragon eat	吃东西
+dragon feed	给龙喂食
+dragon fly	飞行
+dragon groom accept	给龙梳洗，它接受了
+dragon groom reject	给龙梳洗，它拒绝了
+dragon hop	蹦蹦跳跳
+dragon hop start	蹦蹦跳跳
 dragon legend listen react	听龙的传说，做出反应
 dragon legend tell	讲龙的传说
 dragon legend tell generic	讲龙的传说
 dragon legend tell interrupt	讲龙的传说，被打断了
 dragon legend tell start	开始讲龙的传说
 dragon legend tell stop	讲完龙的传说
+dragon lookaround	东张西望
+dragon pet getbit	抚摸龙，被咬了一口
+dragon pet handonback	把手放在龙的背上
+dragon pet pathead	轻拍龙的头
+dragon pet scratchchin	挠龙的下巴
+dragon pet start	开始抚摸龙
+dragon pet stop	抚摸龙完毕
+dragon pet strokeback	抚摸龙的背
+dragon scare	吓唬别人
 dragon scare react	被龙吓到
+dragon stand still	站着
+dragon tickle accept	挠龙的痒，它接受了
+dragon tickle reject	挠龙的痒，它拒绝了
+dragon turn	转身
+dragon turn ccw	向左转
+dragon turn cw	向右转
+dragon walk	走路
+dragon walk start	走路
+dragonnest getin	进到巢里
+dragonnest getout	从巢里出来
+dragonnest hatch	破壳而出
 dragonnest music	给龙巢放音乐
 dragonnest music off	关掉龙巢的音乐
 dragonnest music on	打开龙巢的音乐
 dragonnest rock	摇晃龙巢
 dragonnest rock end	摇晃龙巢完毕
 dragonnest rock start	开始摇晃龙巢
+dragonnest sleep	在巢里睡觉
+dragonnest sleep start	在巢里睡着
+dragonnest sleep stop	在巢里醒来
 dragonnest turn	翻转龙蛋
 dresser armoire close	关上衣柜
 dresser armoire clothes put	把衣服放进衣柜
@@ -3378,6 +3514,7 @@ dryclean receiver	接过干洗衣物
 dryclean rest	拿着干洗衣物休息
 dryclean start	开始处理干洗衣物
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	拿着簸箕
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	画画，歪着头
 easel sell	卖画
 easel startpaint	开始画画
 easel stoppaint	画画完毕
+eat	吃东西
 eatloop stand	站着吃东西
 eclair rarmcarry	拿着闪电泡芙
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	被舞蹈球甩出来
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	在T台上滑了一下，稳
 fashion runwayright walkdown m good	自信地沿着T台走下去
 fashion runwayright walkdown m slipscramble	在T台上滑倒，手忙脚乱地爬起来
 fat pose	-
+father time hourglass check	查看沙漏
+father time hourglass get attention	用沙漏吸引注意
+father time hourglass get attention start	开始用沙漏吸引注意
+father time hourglass get attention stop	用沙漏吸引注意完毕
+father time hourglass transform to toddler	用沙漏变成幼儿
 fb bbbbbe	-
 feed homophagus start	开始喂奶牛花
 feed homophagus stop	喂奶牛花完毕
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	拨弄炉火完毕
 fireplace stove light start	点燃火炉
 fireplace warm butt	在壁炉前烤屁股取暖
 fireplace warm hands	在壁炉前烤手取暖
+firework cone light success fullbody	点燃锥形烟花
+fireworks cone explode	对锥形烟花爆炸做出反应
+fireworks cone light success spine overlay	点燃锥形烟花
+fireworks hanging explode	对悬挂烟花爆炸做出反应
+fireworks hanging light success fullbody	点燃悬挂烟花
+fireworks hanging light success spine overlay	点燃悬挂烟花
 fish eat chew	吃鱼，咀嚼
 fish eat sloppy	狼吞虎咽地吃鱼
 fish eat start	开始吃鱼
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	开始做热狗
 foodtray server getorder	接受点餐
 foodtray server greeting	招呼顾客
 foosball p	玩桌上足球
+foosball p a	玩桌上足球
+foosball p b	玩桌上足球
 foosball p defeat	玩桌上足球，输了
 foosball p defeat a	玩桌上足球，输了
 foosball p defeat b	玩桌上足球，输了
@@ -4227,6 +4379,8 @@ foosball p stop	玩桌上足球完毕
 foosball p stop a	玩桌上足球完毕
 foosball p stop b	玩桌上足球完毕
 foosball p str	玩桌上足球
+foosball p to a	玩桌上足球
+foosball p to b	玩桌上足球
 foosball p victory	玩桌上足球，赢了
 foosball p victory a	玩桌上足球，赢了
 foosball p victory b	玩桌上足球，赢了
@@ -5178,6 +5332,7 @@ hula turn	跳着草裙舞转身
 hula turn left	跳着草裙舞向左转
 hula turn right	跳着草裙舞向右转
 human statue scare sim	被活人雕像吓了一跳
+human statue trans pose to	扮活人雕像，变换姿势
 hungry	揉着饿扁的肚子
 hungry start	开始觉得饿
 hydroponic harvest	收获水培植物
@@ -5510,6 +5665,7 @@ idle neutral left look left	等待中，向左看
 idle neutral left look shldr left	等待中，回头看左肩后
 idle neutral left roll shoulder	等待中，转动一侧肩膀
 idle neutral left roll shoulder bail	等待中，转动一侧肩膀，中断
+idle neutral left scratch shldr with chin	等待中，用下巴蹭肩膀
 idle neutral left start	开始等待，重心在左脚
 idle neutral lhips breathe a	等待中，双手叉腰
 idle neutral lhips breathe a bail	等待中，双手叉腰，中断
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	喵喵叫
 kynk	-
 l glwm	-
 lamp shade conga line	头顶灯罩跳康加舞
@@ -6505,6 +6662,11 @@ mailbox get love letter	从信箱里取出一封情书
 mailbox getbills	从信箱里取出账单
 mailbox postcard place	把明信片放进信箱
 mailbox put	把信放进信箱
+make noise make noise	用勺子敲锅
+make noise make noise bang ground	在地上敲锅
+make noise make noise bang pots	把锅互相敲打
+make noise make noise start	开始敲锅
+make noise make noise stop	敲锅完毕
 make over chair get makee	接受改造造型
 make over chair get makee start	坐下接受改造造型
 make over chair get makee stop bad	对改造造型不满意
@@ -6589,6 +6751,7 @@ male walk were wolf	以狼人形态走路
 male walk young adult	随意地走
 male walk zombie	像僵尸一样蹒跚
 market basket carry	提着购物篮
+market basket deliveree pose	握着购物篮
 market basket grasp	握着购物篮
 market basket grasp iktransjig	握着购物篮
 marryee	结婚
@@ -6758,6 +6921,7 @@ memory lost job sob story	诉说失业的伤心事
 memory lost job why me	失业后哀叹为什么是我
 memory money cavort	为钱庆祝，开心地蹦跳
 memory report card get attention	拿着成绩单引人注意
+memory report card pose	拿着成绩单
 memory report card read long	仔细地看成绩单
 memory report card read short	瞄一眼成绩单
 memory report card read start stop	开始或停止看成绩单
@@ -7184,6 +7348,8 @@ need help look around stop	停止四处张望寻求帮助
 neutral face pose	-
 neutral pose sit	静静坐着
 neutral pose stand	静静站着
+new year toddler appear	以新年幼儿的样子出现
+new year toddler tip hat	脱帽致意
 news paper bag newspaper carry	拿着报袋里的报纸
 news paper bag newspaper get	从报袋里拿出报纸
 newspaper carry	拿着报纸
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	开始自言自语
 npc obsess fan idle talkself stop	停止自言自语
 npc obsess fan idle talkself whatlifeislike	自言自语着生活是什么样
 npc restaurant host seat	领别人入座
+npc santa ho	呵呵呵地大笑
 npc sideshow idle	在杂耍表演台旁等待
 npc sideshow levitation begin trick	开始表演悬浮魔术
 npc sideshow levitation high	表演悬浮魔术，升得很高
@@ -7633,6 +7800,7 @@ pastrycart server getorder	在糕点车接单
 pastrycart server greeting	在糕点车招呼顾客
 pde cnpnxxc e	-
 pee at high	对着东西撒尿，高抬腿
+pee at low	对着东西撒尿，腿抬得低低的
 pee at start	抬腿准备对着东西撒尿
 pee at stop	对着东西撒完尿
 pee at wave	对着东西撒尿，腿在晃动
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	拿起香水瓶
 perlogne display counter perlogne get	从展示柜取香水
 perlogne pull out	拿出香水瓶
 perlogne put away	收起香水瓶
+perlogne rack	-
 perlogne spray self	给自己喷香水
 pet bed house clean	清洁宠物屋
 pet bed house clean end	清洁宠物屋完毕
@@ -7718,9 +7887,20 @@ pet food dish fill	给宠物食盆添食
 pet mammal clean cage	清洁宠物笼
 pet mammal clean cage start	开始清洁宠物笼
 pet mammal clean cage stop	清洁宠物笼完毕
+pet mammal death	死去
+pet mammal eat	吃东西
+pet mammal eat start	开始吃东西
+pet mammal eat stop	吃完东西
+pet mammal exercise wheel	在跑轮上奔跑
+pet mammal exercise wheel start	开始在跑轮上奔跑
+pet mammal exercise wheel stop	在跑轮上奔跑完毕
 pet mammal fill food dish	给笼子的食盘添食
 pet mammal fill food dish start	开始给笼子的食盘添食
 pet mammal fill food dish stop	给笼子的食盘添食完毕
+pet mammal idle breathe	站着
+pet mammal idle squeak	吱吱叫
+pet mammal locomotion	窜来窜去
+pet mammal panic	惊慌失措
 pet mammal play	和小宠物玩
 pet mammal play snuggle	搂着小宠物亲昵
 pet mammal play start	把小宠物拿出来玩
@@ -8530,6 +8710,15 @@ popn lock student start	开始上机械舞课
 popn lock student stop	机械舞课结束
 popn lock teacher start	开始教机械舞
 popn lock teacher stop	教机械舞完毕
+poppers carry	拿着派对礼炮
+poppers grasp	拿起派对礼炮
+poppers grasp iktransjig	拿起派对礼炮
+poppers pop in front	朝前方拉响派对礼炮
+poppers pop in front from carry	朝前方拉响派对礼炮
+poppers pop over head	在头顶拉响派对礼炮
+poppers pop over head from carry	在头顶拉响派对礼炮
+poppers pop side	朝旁边拉响派对礼炮
+poppers pop side from carry	朝旁边拉响派对礼炮
 port	-
 portrait pose hold in arms	摆姿势拍肖像，抱着幼儿
 portrait pose hold left arm	摆姿势拍肖像，左臂抱着婴儿
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	摆姿势拍肖像，抱着两个婴儿
 portrait pose hold two babies left	被抱着拍肖像，在左边
 portrait pose hold two babies right	被抱着拍肖像，在右边
 portrait pose slot	摆姿势拍肖像
+pose	-
 pose dead	死去躺着
 pose neutral sleep	睡觉
 pose neutral stand	静静站着
@@ -9474,6 +9664,7 @@ recliner nap start	躺进躺椅准备小睡
 recliner nap stop	在躺椅上小睡醒来
 refuse strong	坚决拒绝
 refuse subtle	礼貌地拒绝
+reindeer pet	抚摸驯鹿
 reject object disagree	拒绝，表示不同意
 reject object mental	拒绝，没心情
 reject object tired	拒绝，太累了
@@ -9723,6 +9914,11 @@ sandwich eat trans table	在桌旁拿起三明治
 sandwich ln eat bite half	咬一口三明治
 sandwich ln eat bite whole	大咬一口三明治
 sandwich ln eat stop	吃完三明治
+santa cookie eat finger anim	吃圣诞饼干
+santa cookie eat table finger anim	在桌旁吃圣诞饼干
+santa cookie eat table lfingers anim start	在桌旁吃圣诞饼干
+santa cookie eat table rfingers anim half	在桌旁吃圣诞饼干
+santa cookie eat table rfingers anim start	在桌旁吃圣诞饼干
 sated	吃饱了，心满意足
 satedstart	往后一靠，吃饱了
 sauna sit idle	坐在桑拿房里
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	侍服机器人脑袋乱转
 servo power off	侍服机器人关机
 servo power off pose	侍服机器人已关机
 servo power on	侍服机器人开机
+servo repair repairee	正在被修理
+servo repair repairee start	正在被修理
+servo repair repairee stop	修理完毕
 servo repair repairer	修理侍服机器人
 servo repair repairer start	开始修理侍服机器人
 servo repair repairer stop	修理侍服机器人完毕
@@ -10087,6 +10286,7 @@ sit bark start	坐着，开始汪汪叫
 sit bark stop	坐着，停止汪汪叫
 sit bark thrice	坐着，汪汪叫三声
 sit bark twice	坐着，汪汪叫两声
+sit beg	坐起来乞求
 sit beg start	坐起来乞讨
 sit beg stop	停止乞讨
 sit behind	从椅子后面坐下
@@ -10199,6 +10399,7 @@ sit tailswish slow	坐着，慢慢地甩尾巴
 sit tailswish start	坐着，开始甩尾巴
 sit tailswish stop	坐着，停止甩尾巴
 sit to crawl	从坐着改为爬行
+sit wag	坐着摇尾巴
 sit wag fast	坐着，飞快地摇尾巴
 sit wag head tail side	坐着，左右摆头摇尾巴
 sit wag pump front legs	坐着，摇尾巴，前腿一蹦一蹦
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	大张旗鼓地用水晶球占卜
 soc make match maker start	开始牵红线
 soc market basket deliver to child hold pose	把市场篮子递给孩子
 soc market basket delivere hold pose	拿着递过来的市场篮子
+soc market basket hold pose	握着购物篮
 soc marriage marriagee exchange rings	交换结婚戒指
 soc marriage marriagee start	开始宣读结婚誓言
 soc marriage marriager exchange rings	交换结婚戒指
@@ -11596,10 +11798,15 @@ soc mean insult	侮辱别人
 soc mean kickee	被人踢
 soc mean kicker	踢别人
 soc mean kissmydingbat	做粗鲁的手势
+soc mistle toe kiss accept kissee	在槲寄生下被亲吻，接受了
+soc mistle toe kiss accept kisser	在槲寄生下亲吻别人，对方接受了
+soc mistle toe kiss reject kissee	在槲寄生下被亲吻，拒绝了
+soc mistle toe kiss reject kisser	在槲寄生下亲吻别人，对方拒绝了
 soc motivate speech motivatee accept	听励志演讲，深受鼓舞
 soc motivate speech motivatee reject	听励志演讲，无动于衷
 soc motivate speech motivater accept	发表励志演讲，对方接受了
 soc motivate speech motivater reject	发表励志演讲，对方拒绝了
+soc nag	唠叨别人
 soc nag start	开始唠叨别人
 soc nag stop	唠叨完别人
 soc neat preen other preenee brush left	被人整理仪容，刷左边
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	冲掉身上的泥巴
 spa mudbath single stand idle	站在泥浴池里
 spa mudbath single standup	在泥浴池里站起来
 spaceship return sim	被宇宙飞船送回来
+sparklers carry	拿着仙女棒
+sparklers grasp	拿起仙女棒
+sparklers grasp iktransjig	拿起仙女棒
+sparklers wave big	大幅挥舞仙女棒
+sparklers wave circles	用仙女棒画圈
+sparklers wave dance	拿着仙女棒跳舞
+sparklers wave small	轻轻挥动仙女棒
+sparklers wave stare	盯着仙女棒
+sparklers wave start	开始挥舞仙女棒
+sparklers wave start from carry	开始挥舞仙女棒
+sparklers wave stop	挥舞仙女棒完毕
+sparklers wave sway	拿着仙女棒左右摇摆
 spectral cat appear	凭空出现
 spectral cat disappear	凭空消失
 spellbook closed	拿着合上的咒语书
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	躺下一起看星星
 stargaze couples hugger	依偎在一起看星星
 stargaze couples hugger breathe	依偎在一起看星星
 stargaze couples hugger start	躺下一起看星星
+start	-
 starteat stand	开始站着吃东西
 starve	饿得奄奄一息
 static charge	身上噼啪冒着静电
@@ -13719,6 +13939,7 @@ telescope look stop	不再用望远镜看
 telescope start look	开始用望远镜看
 telltravel ee	听别人讲旅行故事
 telltravel er	讲旅行故事
+temp pose	-
 template pilo clothe carry	抱着一堆衣服
 tent get in	钻进帐篷
 tent get out	从帐篷里出来
@@ -14137,6 +14358,7 @@ trans static charge locomotion	走路，身上带着静电
 trans static shock locomotion	走路，被静电电到
 trans upperbody sitting	坐着调整上半身
 trans upperbody standing	站着调整上半身
+transfer r l	把东西从右手换到左手
 transform from wolfman	从狼人变回原形
 transform to witch	变身成女巫
 transform to witch evil	变身成邪恶女巫
@@ -14958,11 +15180,13 @@ weather control device prolong season	用天气控制器延长季节
 weather control device turn off	关掉天气控制器
 weather control device turn on	打开天气控制器
 wedding cake cut counter	在台面上切结婚蛋糕
+wedding cake cut counter plate pose	在台面上切结婚蛋糕
 wedding cake cut table	在桌上切结婚蛋糕
 wedding cake feed fork feedee	被人喂结婚蛋糕
 wedding cake feed fork feeder	喂别人吃结婚蛋糕
 wedding cake smash face smashee	被人把结婚蛋糕糊在脸上
 wedding cake smash face smasher	把结婚蛋糕糊在别人脸上
+weddingcake cut table plate pose	在桌上切结婚蛋糕
 weeds pull out	拔杂草
 window look down left end	不再往窗外下方看
 window look down left pose	往窗外下方看

@@ -46,6 +46,7 @@ activity table get out	vstává od hracího stolku
 activity table react	reaguje u hracího stolku
 adaga	-
 adult shove	strká do někoho
+adult temper tantrum	vzteká se
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	pere se, kope vysoko
 attack win start	vyhrává rvačku
 attack win stop	vstává po vyhrané rvačce
 attraction scope room	hledá v místnosti někoho přitažlivého
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	opravuje zavlažovač
 auto sprinkler repair start	začíná opravovat zavlažovač
@@ -786,6 +788,16 @@ birds love playwith nuzzle	tulí se k papoušíkům
 birds love playwith right	hraje si s papoušíky, naklání se doprava
 birds love playwith start	začíná si hrát s papoušíky
 birds love playwith stop	dohrává si s papoušíky
+birthday horn blow	troubí na párty trumpetku
+birthday horn blow stop	dotroubí na párty trumpetku
+birthday horn carry	nese párty trumpetku
+birthday horn grasp	bere párty trumpetku
+birthday horn grasp iktransjig	bere párty trumpetku
+birthday noisemaker carry	nese párty řehtačku
+birthday noisemaker grasp	bere párty řehtačku
+birthday noisemaker grasp iktransjig	bere párty řehtačku
+birthday noisemaker spin	točí párty řehtačkou
+birthday noisemaker stop	přestává točit párty řehtačkou
 birthdaycake all	slaví s narozeninovým dortem
 birthdaycake blowout sit	sfoukává narozeninové svíčky, sedí
 birthdaycake blowout stand	sfoukává narozeninové svíčky
@@ -1034,6 +1046,7 @@ buffet restock pro	zkušeně doplňuje bufet
 bull get off	slézá z mechanického býka
 bull get on	nasedá na mechanického býka
 bull hi ccw	jede na býkovi, rychle se točí
+bull hi cw	jede na býkovi, rychle se točí
 bull hi fall l	padá z rychlého býka
 bull hi fall r	padá z rychlého býka
 bull hi med trans	jede na býkovi, zpomaluje
@@ -2061,6 +2074,7 @@ chewtoy duck stop	dožvýká hračku kachničku
 chewtoy duck swish	žvýká hračku kachničku, švihá ocasem
 chewtoy duck wag	žvýká hračku kachničku, vrtí ocasem
 chewtoy lick	olizuje kousací hračku
+chewtoy play	žvýká kousací hračku
 chewtoy start	začíná žvýkat kousací hračku
 chewtoy stop	dožvýká kousací hračku
 chewtoy swish	žvýká kousací hračku, švihá ocasem
@@ -2337,6 +2351,7 @@ clown weep big	hlasitě pláče
 clown weep small	tiše pláče
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	pokládá kus uhlí na zem
 coffee cup coffeetable get	bere šálek kávy z konferenčního stolku
 coffee cup coffeetable put	pokládá šálek kávy na konferenční stolek
 coffee cup counter get	bere šálek kávy z linky
@@ -2495,6 +2510,88 @@ computer type send	píše, mačká odeslat
 computer whew	opírá se od počítače, s úlevou
 consider	uvažuje
 contained pet clean pen	čistí klec zvířátka
+contained pet dog chew bone	ohlodává kost
+contained pet dog chew bone start	začíná ohlodávat kost
+contained pet dog chew bone stop	dohlodává kost
+contained pet dog eat chew	žvýká jídlo
+contained pet dog eat sloppy	jí nepořádně
+contained pet dog eat start	začíná jíst
+contained pet dog eat stop	dojídá
+contained pet dog fill dish react	reaguje na plnění misky
+contained pet dog hold carry pose	je držen v náručí
+contained pet dog hold get in living chair n	je držen někým, kdo si sedá
+contained pet dog hold get out living chair n	je držen někým, kdo vstává
+contained pet dog hold pick up	nechává se zvednout
+contained pet dog hold pick up in hand	nechává se zvednout
+contained pet dog hold put down	je pokládán
+contained pet dog hold put down in hand	je pokládán
+contained pet dog hold sitted breathe	sedí někomu na klíně
+contained pet dog hold sitted pet dog	nechává se hladit na klíně
+contained pet dog idle down bark	leží a štěká
+contained pet dog idle down bark start	leží a začíná štěkat
+contained pet dog idle down bark stop	leží a přestává štěkat
+contained pet dog idle down breathe	leží
+contained pet dog idle down breathe pant	leží a funí
+contained pet dog idle down breathe pant start	leží a začíná funět
+contained pet dog idle down breathe pant stop	leží a přestává funět
+contained pet dog idle down scratch	leží a drbe se
+contained pet dog idle down whine	leží a kňučí
+contained pet dog idle down whine start	leží a začíná kňučet
+contained pet dog idle down whine stop	leží a přestává kňučet
+contained pet dog idle down yawn	leží a zívá
+contained pet dog idle sit bark	sedí a štěká
+contained pet dog idle sit bark start	sedí a začíná štěkat
+contained pet dog idle sit bark stop	sedí a přestává štěkat
+contained pet dog idle sit breathe	sedí
+contained pet dog idle sit breathe pant	sedí a funí
+contained pet dog idle sit breathe pant start	sedí a začíná funět
+contained pet dog idle sit breathe pant stop	sedí a přestává funět
+contained pet dog idle sit howl	sedí a vyje
+contained pet dog idle sit sniff around	sedí a očichává okolí
+contained pet dog idle sit whine	sedí a kňučí
+contained pet dog idle sit whine start	sedí a začíná kňučet
+contained pet dog idle sit whine stop	sedí a přestává kňučet
+contained pet dog idle sit yawn	sedí a zívá
+contained pet dog idle stand bark	stojí a štěká
+contained pet dog idle stand bark start	stojí a začíná štěkat
+contained pet dog idle stand bark stop	stojí a přestává štěkat
+contained pet dog idle stand breathe	stojí
+contained pet dog idle stand breathe pant	stojí a funí
+contained pet dog idle stand breathe pant start	stojí a začíná funět
+contained pet dog idle stand breathe pant stop	stojí a přestává funět
+contained pet dog idle stand howl	stojí a vyje
+contained pet dog idle stand sniff around	stojí a očichává okolí
+contained pet dog idle stand stretch	stojí a protahuje se
+contained pet dog idle stand whine	stojí a kňučí
+contained pet dog idle stand whine start	stojí a začíná kňučet
+contained pet dog idle stand whine stop	stojí a přestává kňučet
+contained pet dog pet bed get in	vstupuje do pelechu
+contained pet dog pet bed get out	vystupuje z pelechu
+contained pet dog pet bed sleep	spí v pelechu
+contained pet dog play with hold	je držen v náručí
+contained pet dog play with pet	nechává se hladit
+contained pet dog play with reject	odmítá si hrát
+contained pet dog play with shake	hraje si, někdo jím jemně třese
+contained pet dog play with snuggle	nechává se mazlit
+contained pet dog play with start	začíná si hrát
+contained pet dog play with start in hand	začíná si hrát
+contained pet dog play with stop	dohrává si
+contained pet dog play with stop in hand	dohrává si
+contained pet dog play with tickle	nechává se lechtat
+contained pet dog poo	kaká
+contained pet dog react to stalk	reaguje na to, že ho někdo stopuje
+contained pet dog react to stalk start	reaguje na to, že ho někdo stopuje
+contained pet dog react to stalk stop	reaguje na to, že ho někdo stopuje
+contained pet dog receive treat	bere si pamlsek do tlamy
+contained pet dog route to bone	jde ke kosti
+contained pet dog route to opposite slot	jde
+contained pet dog route to slot	jde
+contained pet dog trans down sit	z lehu se posazuje
+contained pet dog trans down stand	z lehu vstává
+contained pet dog trans sit down	ze sedu si lehá
+contained pet dog trans sit stand	ze sedu vstává
+contained pet dog trans stand down	ze stoje si lehá
+contained pet dog trans stand sit	ze stoje si sedá
 contained pet fill dish	plní misku zvířátku v kleci
 contained pet give treat	dává zvířátku v kleci pamlsek
 contained pet hold carry pose	drží malé zvířátko
@@ -2932,6 +3029,8 @@ df beach swim start	začíná tančit swim
 df beach swim stop	dotančí swim
 df country heel outin l	tančí country, vytáčí patu ven a dovnitř
 df country heel outin r	tančí country, vytáčí patu ven a dovnitř
+df country heeltoe x l	tančí country, pata a špička
+df country heeltoe x r	tančí country, pata a špička
 df country lasso circle	tančí country, točí lasem
 df country scoot l	tančí country, posouvá se doleva
 df country scoot r	tančí country, posouvá se doprava
@@ -3200,13 +3299,18 @@ dj booth take request dj	přijímá přání písničky v DJském pultu
 dj booth take request requester	žádá DJe o písničku
 dj grab record	bere desku
 dj headphones off	sundává si DJská sluchátka
+dj headphones on	nasazuje si DJská sluchátka
 dj idle	čeká u gramofonů
+dj idle l	čeká u gramofonů
+dj idle r	čeká u gramofonů
 dj place record l	dává desku na levý gramofon
 dj place record r	dává desku na pravý gramofon
+dj scratch l	scratchuje desku vlevo
 dj scratch l loopnorm	scratchuje desku vlevo
 dj scratch l loopwild	divoce scratchuje desku vlevo
 dj scratch l start	začíná scratchovat desku vlevo
 dj scratch l stop	doscratchuje desku vlevo
+dj scratch r	scratchuje desku vpravo
 dj scratch r loopnorm	scratchuje desku vpravo
 dj scratch r loopwild	divoce scratchuje desku vpravo
 dj scratch r start	začíná scratchovat desku vpravo
@@ -3281,19 +3385,51 @@ douse collapse	hroutí se po polití
 douse slump	klesá po polití
 down pose	leží
 dr ijgf	-
+dragon burn	chrlí oheň
+dragon burn fx	-
+dragon eat	jí
+dragon feed	krmí draka
+dragon fly	letí
+dragon groom accept	pečuje o draka, s úspěchem
+dragon groom reject	pečuje o draka, bez úspěchu
+dragon hop	poskakuje
+dragon hop start	poskakuje
 dragon legend listen react	poslouchá legendu o drakovi, reaguje
 dragon legend tell	vypráví legendu o drakovi
 dragon legend tell generic	vypráví legendu o drakovi
 dragon legend tell interrupt	vypráví legendu o drakovi, je přerušen
 dragon legend tell start	začíná vyprávět legendu o drakovi
 dragon legend tell stop	dovypráví legendu o drakovi
+dragon lookaround	rozhlíží se
+dragon pet getbit	hladí draka, drak kouše
+dragon pet handonback	má ruku na drakových zádech
+dragon pet pathead	poplácává draka po hlavě
+dragon pet scratchchin	drbe draka pod bradou
+dragon pet start	začíná hladit draka
+dragon pet stop	přestává hladit draka
+dragon pet strokeback	hladí draka po zádech
+dragon scare	straší někoho
 dragon scare react	leká se draka
+dragon stand still	stojí
+dragon tickle accept	lechtá draka, s úspěchem
+dragon tickle reject	lechtá draka, bez úspěchu
+dragon turn	otáčí se
+dragon turn ccw	otáčí se doleva
+dragon turn cw	otáčí se doprava
+dragon walk	jde
+dragon walk start	jde
+dragonnest getin	vlézá do hnízda
+dragonnest getout	vylézá z hnízda
+dragonnest hatch	líhne se z vejce
 dragonnest music	pouští hudbu dračímu hnízdu
 dragonnest music off	vypíná hudbu u dračího hnízda
 dragonnest music on	zapíná hudbu u dračího hnízda
 dragonnest rock	houpe dračí hnízdo
 dragonnest rock end	dohoupává dračí hnízdo
 dragonnest rock start	začíná houpat dračí hnízdo
+dragonnest sleep	spí v hnízdě
+dragonnest sleep start	usíná v hnízdě
+dragonnest sleep stop	probouzí se v hnízdě
 dragonnest turn	otáčí dračí vejce
 dresser armoire close	zavírá šatní skříň
 dresser armoire clothes put	ukládá oblečení do šatní skříně
@@ -3378,6 +3514,7 @@ dryclean receiver	přebírá vyčištěné oblečení
 dryclean rest	odpočívá s vyčištěným oblečením
 dryclean start	začíná s vyčištěným oblečením
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	nese lopatku na smetí
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	maluje, naklání hlavu
 easel sell	prodává obraz
 easel startpaint	začíná malovat
 easel stoppaint	domalovává
+eat	jí
 eatloop stand	jí, stojí
 eclair rarmcarry	nese větrník
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	je vyhozen z taneční koule
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	uklouzne na molu, vzpamatov�
 fashion runwayright walkdown m good	sebevědomě prochází molem
 fashion runwayright walkdown m slipscramble	uklouzne na molu, hrabe se na nohy
 fat pose	-
+father time hourglass check	dívá se na přesýpací hodiny
+father time hourglass get attention	upoutává pozornost přesýpacími hodinami
+father time hourglass get attention start	začíná upoutávat pozornost přesýpacími hodinami
+father time hourglass get attention stop	přestává upoutávat pozornost přesýpacími hodinami
+father time hourglass transform to toddler	mění se s přesýpacími hodinami v batole
 fb bbbbbe	-
 feed homophagus start	začíná krmit kravskou rostlinu
 feed homophagus stop	dokrmuje kravskou rostlinu
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	doprohrabává oheň
 fireplace stove light start	zapaluje krbová kamna
 fireplace warm butt	ohřívá si zadek u krbu
 fireplace warm hands	ohřívá si ruce u krbu
+firework cone light success fullbody	zapaluje ohňostrojový kužel
+fireworks cone explode	reaguje na výbuch ohňostrojového kuželu
+fireworks cone light success spine overlay	zapaluje ohňostrojový kužel
+fireworks hanging explode	reaguje na výbuch zavěšeného ohňostroje
+fireworks hanging light success fullbody	zapaluje zavěšený ohňostroj
+fireworks hanging light success spine overlay	zapaluje zavěšený ohňostroj
 fish eat chew	jí rybu, žvýká
 fish eat sloppy	nepořádně jí rybu
 fish eat start	začíná jíst rybu
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	začíná připravovat párek v rohlíku
 foodtray server getorder	přijímá objednávku
 foodtray server greeting	zdraví zákazníka
 foosball p	hraje stolní fotbal
+foosball p a	hraje stolní fotbal
+foosball p b	hraje stolní fotbal
 foosball p defeat	prohrává ve stolním fotbale
 foosball p defeat a	prohrává ve stolním fotbale
 foosball p defeat b	prohrává ve stolním fotbale
@@ -4227,6 +4379,8 @@ foosball p stop	dohrává stolní fotbal
 foosball p stop a	dohrává stolní fotbal
 foosball p stop b	dohrává stolní fotbal
 foosball p str	hraje stolní fotbal
+foosball p to a	hraje stolní fotbal
+foosball p to b	hraje stolní fotbal
 foosball p victory	vyhrává ve stolním fotbale
 foosball p victory a	vyhrává ve stolním fotbale
 foosball p victory b	vyhrává ve stolním fotbale
@@ -5178,6 +5332,7 @@ hula turn	otáčí se při tanci hula
 hula turn left	otáčí se doleva při tanci hula
 hula turn right	otáčí se doprava při tanci hula
 human statue scare sim	lekne se živé sochy
+human statue trans pose to	mění pózu jako živá socha
 hungry	hladí si hladové břicho
 hungry start	začíná mít hlad
 hydroponic harvest	sklízí hydroponickou rostlinu
@@ -5510,6 +5665,7 @@ idle neutral left look left	čeká a dívá se doleva
 idle neutral left look shldr left	čeká a dívá se přes levé rameno
 idle neutral left roll shoulder	čeká a kroutí ramenem
 idle neutral left roll shoulder bail	čeká, kroutí ramenem a přestává
+idle neutral left scratch shldr with chin	čeká a drbe si bradou rameno
 idle neutral left start	začíná čekat s váhou na levé noze
 idle neutral lhips breathe a	čeká s rukama v bok
 idle neutral lhips breathe a bail	čeká s rukama v bok a přestává
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	mňouká
 kynk	-
 l glwm	-
 lamp shade conga line	tančí kongu se stínidlem na hlavě
@@ -6505,6 +6662,11 @@ mailbox get love letter	vybírá ze schránky milostný dopis
 mailbox getbills	vybírá účty ze schránky
 mailbox postcard place	vkládá pohlednici do schránky
 mailbox put	vkládá poštu do schránky
+make noise make noise	bouchá lžící do hrnce
+make noise make noise bang ground	bouchá hrnci o podlahu
+make noise make noise bang pots	bouchá hrnci o sebe
+make noise make noise start	začíná bouchat do hrnce
+make noise make noise stop	přestává bouchat do hrnce
 make over chair get makee	nechává se líčit a upravovat
 make over chair get makee start	usedá ke změně vzhledu
 make over chair get makee stop bad	mračí se nad změnou vzhledu
@@ -6589,6 +6751,7 @@ male walk were wolf	jde jako vlkodlak
 male walk young adult	jde ledabyle
 male walk zombie	šourá se jako zombie
 market basket carry	nese nákupní košík
+market basket deliveree pose	drží nákupní košík
 market basket grasp	drží nákupní košík
 market basket grasp iktransjig	drží nákupní košík
 marryee	uzavírá sňatek
@@ -6758,6 +6921,7 @@ memory lost job sob story	vypráví smutný příběh o ztrátě práce
 memory lost job why me	ptá se proč já po ztrátě práce
 memory money cavort	vesele dovádí kvůli penězům
 memory report card get attention	upoutává pozornost vysvědčením
+memory report card pose	drží vysvědčení
 memory report card read long	dlouze čte vysvědčení
 memory report card read short	letmo čte vysvědčení
 memory report card read start stop	začíná a přestává číst vysvědčení
@@ -7184,6 +7348,8 @@ need help look around stop	přestává se rozhlížet po pomoci
 neutral face pose	-
 neutral pose sit	sedí bez hnutí
 neutral pose stand	stojí bez hnutí
+new year toddler appear	objevuje se jako batole Nový rok
+new year toddler tip hat	smeká klobouk
 news paper bag newspaper carry	nese noviny z doručovací brašny
 news paper bag newspaper get	bere noviny z doručovací brašny
 newspaper carry	nese noviny
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	začíná mluvit sám se sebou
 npc obsess fan idle talkself stop	přestává mluvit sám se sebou
 npc obsess fan idle talkself whatlifeislike	mumlá si o tom, jaký je život
 npc restaurant host seat	usazuje někoho ke stolu
+npc santa ho	směje se ho ho ho
 npc sideshow idle	čeká u pouťové atrakce
 npc sideshow levitation begin trick	začíná trik s levitací
 npc sideshow levitation high	předvádí trik s levitací, vysoko
@@ -7633,6 +7800,7 @@ pastrycart server getorder	přijímá objednávku u vozíku s pečivem
 pastrycart server greeting	zdraví zákazníka u vozíku s pečivem
 pde cnpnxxc e	-
 pee at high	čůrá na něco, nohu vysoko zvednutou
+pee at low	čůrá na něco, nohu má nízko zvednutou
 pee at start	zvedá nohu, aby se na něco vyčůral
 pee at stop	dočůrává na něco
 pee at wave	čůrá na něco, mává nohou
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	zvedá flakon parfému
 perlogne display counter perlogne get	bere parfém z vitríny
 perlogne pull out	vytahuje flakon parfému
 perlogne put away	uklízí flakon parfému
+perlogne rack	-
 perlogne spray self	stříká na sebe parfém
 pet bed house clean	čistí boudu pro zvířata
 pet bed house clean end	dokončuje čištění boudy pro zvířata
@@ -7718,9 +7887,20 @@ pet food dish fill	plní misku na krmení
 pet mammal clean cage	čistí klec zvířátka
 pet mammal clean cage start	začíná čistit klec zvířátka
 pet mammal clean cage stop	dokončuje čištění klece zvířátka
+pet mammal death	umírá
+pet mammal eat	jí
+pet mammal eat start	začíná jíst
+pet mammal eat stop	dojídá
+pet mammal exercise wheel	běhá v kolečku
+pet mammal exercise wheel start	začíná běhat v kolečku
+pet mammal exercise wheel stop	přestává běhat v kolečku
 pet mammal fill food dish	plní misku s krmením v kleci
 pet mammal fill food dish start	začíná plnit misku s krmením v kleci
 pet mammal fill food dish stop	dokončuje plnění misky s krmením v kleci
+pet mammal idle breathe	stojí
+pet mammal idle squeak	píská
+pet mammal locomotion	pobíhá kolem
+pet mammal panic	panikaří
 pet mammal play	hraje si se zvířátkem
 pet mammal play snuggle	mazlí se se zvířátkem
 pet mammal play start	vytahuje zvířátko na hraní
@@ -8530,6 +8710,15 @@ popn lock student start	začíná lekci poppingu
 popn lock student stop	dokončuje lekci poppingu
 popn lock teacher start	začíná učit popping
 popn lock teacher stop	dokončuje výuku poppingu
+poppers carry	nese párty bumbox
+poppers grasp	bere párty bumbox
+poppers grasp iktransjig	bere párty bumbox
+poppers pop in front	bouchá párty bumboxem před sebe
+poppers pop in front from carry	bouchá párty bumboxem před sebe
+poppers pop over head	bouchá párty bumboxem nad hlavou
+poppers pop over head from carry	bouchá párty bumboxem nad hlavou
+poppers pop side	bouchá párty bumboxem do strany
+poppers pop side from carry	bouchá párty bumboxem do strany
 port	-
 portrait pose hold in arms	pózuje na portrét, drží batole
 portrait pose hold left arm	pózuje na portrét, drží miminko v levé ruce
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	pózuje na portrét, drží dvě miminka
 portrait pose hold two babies left	je držen na portrét, vlevo
 portrait pose hold two babies right	je držen na portrét, vpravo
 portrait pose slot	pózuje na portrét
+pose	-
 pose dead	leží mrtvý
 pose neutral sleep	spí
 pose neutral stand	stojí bez hnutí
@@ -9474,6 +9664,7 @@ recliner nap start	uvelebuje se v polohovacím křesle k dřímotě
 recliner nap stop	probouzí se z dřímoty v polohovacím křesle
 refuse strong	rázně odmítá
 refuse subtle	zdvořile odmítá
+reindeer pet	hladí soba
 reject object disagree	odmítá, nesouhlasí
 reject object mental	odmítá, nemá náladu
 reject object tired	odmítá, je příliš unavený
@@ -9723,6 +9914,11 @@ sandwich eat trans table	bere sendvič u stolu
 sandwich ln eat bite half	kouše do sendviče
 sandwich ln eat bite whole	zakusuje se do sendviče
 sandwich ln eat stop	dojídá sendvič
+santa cookie eat finger anim	jí vánoční cukroví
+santa cookie eat table finger anim	jí vánoční cukroví u stolu
+santa cookie eat table lfingers anim start	jí vánoční cukroví u stolu
+santa cookie eat table rfingers anim half	jí vánoční cukroví u stolu
+santa cookie eat table rfingers anim start	jí vánoční cukroví u stolu
 sated	je sytý a spokojený
 satedstart	opírá se, přejedený
 sauna sit idle	sedí v sauně
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	robotu Servo se točí hlava
 servo power off	robot Servo se vypíná
 servo power off pose	robot Servo je vypnutý
 servo power on	robot Servo se zapíná
+servo repair repairee	nechává se opravovat
+servo repair repairee start	nechává se opravovat
+servo repair repairee stop	oprava právě končí
 servo repair repairer	opravuje robota Serva
 servo repair repairer start	začíná opravovat robota Serva
 servo repair repairer stop	dokončuje opravu robota Serva
@@ -10087,6 +10286,7 @@ sit bark start	sedí a začíná štěkat
 sit bark stop	sedí a přestává štěkat
 sit bark thrice	sedí a třikrát štěkne
 sit bark twice	sedí a dvakrát štěkne
+sit beg	panáčkuje a prosí
 sit beg start	sedá si na zadní a žebrá
 sit beg stop	přestává žebrat
 sit behind	sedá si na židli zezadu
@@ -10199,6 +10399,7 @@ sit tailswish slow	sedí a pomalu švihá ocasem
 sit tailswish start	sedí a začíná švihat ocasem
 sit tailswish stop	sedí a přestává švihat ocasem
 sit to crawl	ze sedu přechází do lezení
+sit wag	sedí, vrtí ocasem
 sit wag fast	sedí a rychle vrtí ocasem
 sit wag head tail side	sedí, vrtí hlavou a ocasem ze strany na stranu
 sit wag pump front legs	sedí, vrtí ocasem, poskakuje předními tlapkami
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	okázale věští z křišťálové kou
 soc make match maker start	začíná dohazovat
 soc market basket deliver to child hold pose	podává dítěti košík z trhu
 soc market basket delivere hold pose	drží předaný košík z trhu
+soc market basket hold pose	drží nákupní košík
 soc marriage marriagee exchange rings	vyměňuje si snubní prsteny
 soc marriage marriagee start	začíná svatební slib
 soc marriage marriager exchange rings	vyměňuje si snubní prsteny
@@ -11596,10 +11798,15 @@ soc mean insult	uráží někoho
 soc mean kickee	dostává kopanec
 soc mean kicker	kope někoho
 soc mean kissmydingbat	dělá sprosté gesto
+soc mistle toe kiss accept kissee	je líbán pod jmelím, přijímá to
+soc mistle toe kiss accept kisser	líbá někoho pod jmelím, s úspěchem
+soc mistle toe kiss reject kissee	je líbán pod jmelím, odmítá to
+soc mistle toe kiss reject kisser	líbá někoho pod jmelím, bez úspěchu
 soc motivate speech motivatee accept	poslouchá motivační proslov, s nadšením
 soc motivate speech motivatee reject	poslouchá motivační proslov, bez účinku
 soc motivate speech motivater accept	pronáší motivační proslov, s úspěchem
 soc motivate speech motivater reject	pronáší motivační proslov, bez úspěchu
+soc nag	otravuje někoho výčitkami
 soc nag start	začíná někoho otravovat výčitkami
 soc nag stop	přestává někoho otravovat výčitkami
 soc neat preen other preenee brush left	nechává se upravovat, kartáčem zleva
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	oplachuje ze sebe bahno
 spa mudbath single stand idle	stojí v bahenní lázni
 spa mudbath single standup	vstává v bahenní lázni
 spaceship return sim	vystupuje z vesmírné lodi, která ho vrací
+sparklers carry	nese prskavku
+sparklers grasp	bere prskavku
+sparklers grasp iktransjig	bere prskavku
+sparklers wave big	mává prskavkou velkými tahy
+sparklers wave circles	kreslí prskavkou kruhy
+sparklers wave dance	tančí s prskavkou
+sparklers wave small	jemně mává prskavkou
+sparklers wave stare	zírá na prskavku
+sparklers wave start	začíná mávat prskavkou
+sparklers wave start from carry	začíná mávat prskavkou
+sparklers wave stop	přestává mávat prskavkou
+sparklers wave sway	pohupuje se s prskavkou
 spectral cat appear	zhmotňuje se ze vzduchu
 spectral cat disappear	rozplývá se ve vzduchu
 spellbook closed	drží zavřenou knihu kouzel
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	lehá si ke společnému pozorování hvězd
 stargaze couples hugger	pozoruje hvězdy, přitulený k někomu
 stargaze couples hugger breathe	pozoruje hvězdy, přitulený k někomu
 stargaze couples hugger start	lehá si ke společnému pozorování hvězd
+start	-
 starteat stand	začíná jíst vestoje
 starve	hladoví
 static charge	jiskří statickou elektřinou
@@ -13719,6 +13939,7 @@ telescope look stop	přestává se dívat dalekohledem
 telescope start look	začíná se dívat dalekohledem
 telltravel ee	poslouchá vyprávění z cest
 telltravel er	vypráví o cestování
+temp pose	-
 template pilo clothe carry	nese hromadu oblečení
 tent get in	vlézá do stanu
 tent get out	vylézá ze stanu
@@ -14137,6 +14358,7 @@ trans static charge locomotion	chodí, nabitý statickou elektřinou
 trans static shock locomotion	chodí, dostává ránu statickou elektřinou
 trans upperbody sitting	vsedě pohybuje horní částí těla
 trans upperbody standing	vestoje pohybuje horní částí těla
+transfer r l	přendává něco z pravé ruky do levé
 transform from wolfman	mění se zpět z vlkodlaka
 transform to witch	mění se v čarodějnici
 transform to witch evil	mění se ve zlou čarodějnici
@@ -14958,11 +15180,13 @@ weather control device prolong season	prodlužuje roční období strojem na po�
 weather control device turn off	vypíná stroj na počasí
 weather control device turn on	zapíná stroj na počasí
 wedding cake cut counter	krájí svatební dort na pultu
+wedding cake cut counter plate pose	krájí svatební dort na pultu
 wedding cake cut table	krájí svatební dort na stole
 wedding cake feed fork feedee	nechává se krmit svatebním dortem
 wedding cake feed fork feeder	krmí někoho svatebním dortem
 wedding cake smash face smashee	dostává svatební dort do obličeje
 wedding cake smash face smasher	rozmazává někomu svatební dort po obličeji
+weddingcake cut table plate pose	krájí svatební dort na stole
 weeds pull out	vytrhává plevel
 window look down left end	přestává se dívat z okna dolů
 window look down left pose	dívá se z okna dolů

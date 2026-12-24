@@ -46,6 +46,7 @@ activity table get out	feláll a játszóasztaltól
 activity table react	reagál a játszóasztalnál
 adaga	-
 adult shove	meglök valakit
+adult temper tantrum	hisztirohamot kap
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	verekszik, magasra rúg
 attack win start	megnyer egy verekedést
 attack win stop	feláll egy megnyert verekedés után
 attraction scope room	vonzó valakit keres a szobában
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	megjavítja a locsolót
 auto sprinkler repair start	nekilát megjavítani a locsolót
@@ -786,6 +788,16 @@ birds love playwith nuzzle	odadörgölőzik a törpepapagájokhoz
 birds love playwith right	játszik a törpepapagájokkal, jobbra hajol
 birds love playwith start	játszani kezd a törpepapagájokkal
 birds love playwith stop	befejezi a játékot a törpepapagájokkal
+birthday horn blow	partitrombitát fúj
+birthday horn blow stop	abbahagyja a partitrombita fújását
+birthday horn carry	partitrombitát visz
+birthday horn grasp	felvesz egy partitrombitát
+birthday horn grasp iktransjig	felvesz egy partitrombitát
+birthday noisemaker carry	partikereplőt visz
+birthday noisemaker grasp	felvesz egy partikereplőt
+birthday noisemaker grasp iktransjig	felvesz egy partikereplőt
+birthday noisemaker spin	partikereplőt pörget
+birthday noisemaker stop	abbahagyja a partikereplő pörgetését
 birthdaycake all	ünnepel egy születésnapi tortával
 birthdaycake blowout sit	elfújja a születésnapi gyertyákat, ül
 birthdaycake blowout stand	elfújja a születésnapi gyertyákat
@@ -1034,6 +1046,7 @@ buffet restock pro	profin feltölti a büféasztalt
 bull get off	leszáll a mechanikus bikáról
 bull get on	felül a mechanikus bikára
 bull hi ccw	a bikán lovagol, gyorsan pörög
+bull hi cw	a bikán lovagol, gyorsan pörög
 bull hi fall l	leesik a gyors bikáról
 bull hi fall r	leesik a gyors bikáról
 bull hi med trans	a bikán lovagol, lassul
@@ -2061,6 +2074,7 @@ chewtoy duck stop	abbahagyja a játékkacsa rágását
 chewtoy duck swish	játékkacsát rág, csapkod a farkával
 chewtoy duck wag	játékkacsát rág, csóválja a farkát
 chewtoy lick	nyalogat egy rágójátékot
+chewtoy play	rágójátékot rág
 chewtoy start	rágójátékot kezd rágni
 chewtoy stop	abbahagyja a rágójáték rágását
 chewtoy swish	rágójátékot rág, csapkod a farkával
@@ -2337,6 +2351,7 @@ clown weep big	hangosan zokog
 clown weep small	csendesen sír
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	letesz egy széndarabot a földre
 coffee cup coffeetable get	felvesz egy kávéscsészét a dohányzóasztalról
 coffee cup coffeetable put	letesz egy kávéscsészét a dohányzóasztalra
 coffee cup counter get	felvesz egy kávéscsészét a pultról
@@ -2495,6 +2510,88 @@ computer type send	gépel, megnyomja a küldést
 computer whew	megkönnyebbülten hátradől a számítógép elől
 consider	gondolkodik
 contained pet clean pen	kitakarítja egy kisállat ketrecét
+contained pet dog chew bone	csontot rág
+contained pet dog chew bone start	csontot kezd rágni
+contained pet dog chew bone stop	abbahagyja a csont rágását
+contained pet dog eat chew	rágja az ételt
+contained pet dog eat sloppy	mohón eszik
+contained pet dog eat start	enni kezd
+contained pet dog eat stop	befejezi az evést
+contained pet dog fill dish react	reagál a tálka megtöltésére
+contained pet dog hold carry pose	kézben tartják
+contained pet dog hold get in living chair n	valaki leül vele a kezében
+contained pet dog hold get out living chair n	valaki feláll vele a kezében
+contained pet dog hold pick up	felveszik
+contained pet dog hold pick up in hand	felveszik
+contained pet dog hold put down	leteszik
+contained pet dog hold put down in hand	leteszik
+contained pet dog hold sitted breathe	valaki ölében ül
+contained pet dog hold sitted pet dog	valaki az ölében simogatja
+contained pet dog idle down bark	fekve ugat
+contained pet dog idle down bark start	fekve ugatni kezd
+contained pet dog idle down bark stop	fekve abbahagyja az ugatást
+contained pet dog idle down breathe	fekszik
+contained pet dog idle down breathe pant	fekve liheg
+contained pet dog idle down breathe pant start	fekve lihegni kezd
+contained pet dog idle down breathe pant stop	fekve abbahagyja a lihegést
+contained pet dog idle down scratch	fekve vakarózik
+contained pet dog idle down whine	fekve nyüszít
+contained pet dog idle down whine start	fekve nyüszíteni kezd
+contained pet dog idle down whine stop	fekve abbahagyja a nyüszítést
+contained pet dog idle down yawn	fekve ásít
+contained pet dog idle sit bark	ülve ugat
+contained pet dog idle sit bark start	ülve ugatni kezd
+contained pet dog idle sit bark stop	ülve abbahagyja az ugatást
+contained pet dog idle sit breathe	ül
+contained pet dog idle sit breathe pant	ülve liheg
+contained pet dog idle sit breathe pant start	ülve lihegni kezd
+contained pet dog idle sit breathe pant stop	ülve abbahagyja a lihegést
+contained pet dog idle sit howl	ülve vonyít
+contained pet dog idle sit sniff around	ülve körbeszimatol
+contained pet dog idle sit whine	ülve nyüszít
+contained pet dog idle sit whine start	ülve nyüszíteni kezd
+contained pet dog idle sit whine stop	ülve abbahagyja a nyüszítést
+contained pet dog idle sit yawn	ülve ásít
+contained pet dog idle stand bark	állva ugat
+contained pet dog idle stand bark start	állva ugatni kezd
+contained pet dog idle stand bark stop	állva abbahagyja az ugatást
+contained pet dog idle stand breathe	áll
+contained pet dog idle stand breathe pant	állva liheg
+contained pet dog idle stand breathe pant start	állva lihegni kezd
+contained pet dog idle stand breathe pant stop	állva abbahagyja a lihegést
+contained pet dog idle stand howl	állva vonyít
+contained pet dog idle stand sniff around	állva körbeszimatol
+contained pet dog idle stand stretch	állva nyújtózkodik
+contained pet dog idle stand whine	állva nyüszít
+contained pet dog idle stand whine start	állva nyüszíteni kezd
+contained pet dog idle stand whine stop	állva abbahagyja a nyüszítést
+contained pet dog pet bed get in	belép az állatfekhelybe
+contained pet dog pet bed get out	kilép az állatfekhelyből
+contained pet dog pet bed sleep	alszik az állatfekhelyben
+contained pet dog play with hold	kézben tartják
+contained pet dog play with pet	simogatják
+contained pet dog play with reject	nem akar játszani
+contained pet dog play with shake	játszik, finoman rázogatják
+contained pet dog play with snuggle	babusgatják
+contained pet dog play with start	játszani kezd
+contained pet dog play with start in hand	játszani kezd
+contained pet dog play with stop	befejezi a játékot
+contained pet dog play with stop in hand	befejezi a játékot
+contained pet dog play with tickle	csiklandozzák
+contained pet dog poo	kakil
+contained pet dog react to stalk	reagál rá, hogy lesben állnak rá
+contained pet dog react to stalk start	reagál rá, hogy lesben állnak rá
+contained pet dog react to stalk stop	reagál rá, hogy lesben állnak rá
+contained pet dog receive treat	szájjal elveszi a jutalomfalatot
+contained pet dog route to bone	egy csonthoz megy
+contained pet dog route to opposite slot	sétál
+contained pet dog route to slot	sétál
+contained pet dog trans down sit	fekvésből felül
+contained pet dog trans down stand	fekvésből feláll
+contained pet dog trans sit down	ülésből lefekszik
+contained pet dog trans sit stand	ülésből feláll
+contained pet dog trans stand down	állásból lefekszik
+contained pet dog trans stand sit	állásból leül
 contained pet fill dish	megtölti egy ketreces kisállat tálkáját
 contained pet give treat	jutalomfalatot ad egy ketreces kisállatnak
 contained pet hold carry pose	egy kisállatot tart
@@ -2932,6 +3029,8 @@ df beach swim start	úszótáncba kezd
 df beach swim stop	befejezi az úszótáncot
 df country heel outin l	countryt táncol, sarkát ki-be fordítja
 df country heel outin r	countryt táncol, sarkát ki-be fordítja
+df country heeltoe x l	countryt táncol, sarok és lábujj
+df country heeltoe x r	countryt táncol, sarok és lábujj
 df country lasso circle	countryt táncol, lasszót forgat
 df country scoot l	countryt táncol, balra csúszik
 df country scoot r	countryt táncol, jobbra csúszik
@@ -3200,13 +3299,18 @@ dj booth take request dj	zenekérést fogad a DJ-pultnál
 dj booth take request requester	zenét kér a DJ-től
 dj grab record	felkap egy lemezt
 dj headphones off	leveszi a DJ-fejhallgatót
+dj headphones on	felveszi a DJ-fejhallgatót
 dj idle	vár a lemezjátszóknál
+dj idle l	vár a lemezjátszóknál
+dj idle r	vár a lemezjátszóknál
 dj place record l	lemezt tesz a bal lemezjátszóra
 dj place record r	lemezt tesz a jobb lemezjátszóra
+dj scratch l	scratchel a bal oldali lemezen
 dj scratch l loopnorm	scratchel a bal oldali lemezen
 dj scratch l loopwild	vadul scratchel a bal oldali lemezen
 dj scratch l start	scratchelni kezd a bal oldali lemezen
 dj scratch l stop	abbahagyja a scratchelést a bal oldali lemezen
+dj scratch r	scratchel a jobb oldali lemezen
 dj scratch r loopnorm	scratchel a jobb oldali lemezen
 dj scratch r loopwild	vadul scratchel a jobb oldali lemezen
 dj scratch r start	scratchelni kezd a jobb oldali lemezen
@@ -3281,19 +3385,51 @@ douse collapse	összeesik, miután leöntötték
 douse slump	összeroskad, miután leöntötték
 down pose	fekszik
 dr ijgf	-
+dragon burn	tüzet okád
+dragon burn fx	-
+dragon eat	eszik
+dragon feed	eteti a sárkányt
+dragon fly	repül
+dragon groom accept	ápolja a sárkányt, az hagyja
+dragon groom reject	ápolná a sárkányt, de az nem hagyja
+dragon hop	ugrál
+dragon hop start	ugrál
 dragon legend listen react	egy sárkánylegendát hallgat, reagál
 dragon legend tell	sárkánylegendát mesél
 dragon legend tell generic	sárkánylegendát mesél
 dragon legend tell interrupt	sárkánylegendát mesél, félbeszakítják
 dragon legend tell start	sárkánylegendába kezd
 dragon legend tell stop	befejez egy sárkánylegendát
+dragon lookaround	körülnéz
+dragon pet getbit	simogatja a sárkányt, megharapja
+dragon pet handonback	a sárkány hátán pihenteti a kezét
+dragon pet pathead	megpaskolja a sárkány fejét
+dragon pet scratchchin	megvakarja a sárkány állát
+dragon pet start	simogatni kezdi a sárkányt
+dragon pet stop	abbahagyja a sárkány simogatását
+dragon pet strokeback	megsimogatja a sárkány hátát
+dragon scare	megijeszt valakit
 dragon scare react	megijeszti egy sárkány
+dragon stand still	áll
+dragon tickle accept	csiklandozza a sárkányt, az hagyja
+dragon tickle reject	csiklandozná a sárkányt, de az nem hagyja
+dragon turn	megfordul
+dragon turn ccw	balra fordul
+dragon turn cw	jobbra fordul
+dragon walk	sétál
+dragon walk start	sétál
+dragonnest getin	bemegy a fészekbe
+dragonnest getout	kijön a fészekből
+dragonnest hatch	kikel a tojásból
 dragonnest music	zenél a sárkányfészeknek
 dragonnest music off	kikapcsolja a sárkányfészek zenéjét
 dragonnest music on	bekapcsolja a sárkányfészek zenéjét
 dragonnest rock	ringatja a sárkányfészket
 dragonnest rock end	befejezi a sárkányfészek ringatását
 dragonnest rock start	ringatni kezdi a sárkányfészket
+dragonnest sleep	a fészekben alszik
+dragonnest sleep start	elalszik a fészekben
+dragonnest sleep stop	felébred a fészekben
 dragonnest turn	megfordítja a sárkánytojást
 dresser armoire close	becsukja a ruhásszekrényt
 dresser armoire clothes put	ruhát tesz a ruhásszekrénybe
@@ -3378,6 +3514,7 @@ dryclean receiver	átveszi a vegytisztított ruhát
 dryclean rest	pihen a vegytisztított ruhával
 dryclean start	nekilát a vegytisztított ruhának
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	lapátot visz
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	fest, oldalra billenti a fejét
 easel sell	elad egy festményt
 easel startpaint	festeni kezd
 easel stoppaint	befejezi a festést
+eat	eszik
 eatloop stand	eszik, áll
 eclair rarmcarry	ekler fánkot visz
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	kidobja a táncgömb
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	megcsúszik a kifutón, viss
 fashion runwayright walkdown m good	magabiztosan vonul lefelé a kifutón
 fashion runwayright walkdown m slipscramble	megcsúszik a kifutón, feltápászkodik
 fat pose	-
+father time hourglass check	megnézi a homokórát
+father time hourglass get attention	a homokórával hívja fel magára a figyelmet
+father time hourglass get attention start	a homokórával kezdi felhívni magára a figyelmet
+father time hourglass get attention stop	abbahagyja a figyelemfelkeltést a homokórával
+father time hourglass transform to toddler	a homokórával totyogóvá változik
 fb bbbbbe	-
 feed homophagus start	nekilát megetetni a tehénvirágot
 feed homophagus stop	befejezi a tehénvirág etetését
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	befejezi a tűz piszkálását
 fireplace stove light start	begyújt a kályhába
 fireplace warm butt	a fenekét melegíti a kandallónál
 fireplace warm hands	a kezét melegíti a kandallónál
+firework cone light success fullbody	meggyújt egy tűzijátékkúpot
+fireworks cone explode	reagál egy tűzijátékkúp felrobbanására
+fireworks cone light success spine overlay	meggyújt egy tűzijátékkúpot
+fireworks hanging explode	reagál egy felfüggesztett tűzijáték felrobbanására
+fireworks hanging light success fullbody	meggyújt egy felfüggesztett tűzijátékot
+fireworks hanging light success spine overlay	meggyújt egy felfüggesztett tűzijátékot
 fish eat chew	halat eszik, rágja
 fish eat sloppy	hanyagul eszi a halat
 fish eat start	halat kezd enni
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	hot dogot kezd készíteni
 foodtray server getorder	felveszi a rendelést
 foodtray server greeting	üdvözöl egy vásárlót
 foosball p	csocsózik
+foosball p a	csocsózik
+foosball p b	csocsózik
 foosball p defeat	veszít a csocsóban
 foosball p defeat a	veszít a csocsóban
 foosball p defeat b	veszít a csocsóban
@@ -4227,6 +4379,8 @@ foosball p stop	befejezi a csocsózást
 foosball p stop a	befejezi a csocsózást
 foosball p stop b	befejezi a csocsózást
 foosball p str	csocsózik
+foosball p to a	csocsózik
+foosball p to b	csocsózik
 foosball p victory	nyer a csocsóban
 foosball p victory a	nyer a csocsóban
 foosball p victory b	nyer a csocsóban
@@ -5178,6 +5332,7 @@ hula turn	hulatánc közben megfordul
 hula turn left	hulatánc közben balra fordul
 hula turn right	hulatánc közben jobbra fordul
 human statue scare sim	megijeszti egy élő szobor
+human statue trans pose to	élő szoborként pózt vált
 hungry	éhesen dörzsöli a hasát
 hungry start	kezd megéhezni
 hydroponic harvest	betakarítja a hidropóniás növényt
@@ -5510,6 +5665,7 @@ idle neutral left look left	vár, balra néz
 idle neutral left look shldr left	vár, a bal válla fölött hátranéz
 idle neutral left roll shoulder	vár, körözik a vállával
 idle neutral left roll shoulder bail	vár, körözik a vállával, félbehagyja
+idle neutral left scratch shldr with chin	vár, az állával vakarja a vállát
 idle neutral left start	várni kezd, a bal lábára nehezedik
 idle neutral lhips breathe a	vár, csípőre tett kézzel
 idle neutral lhips breathe a bail	vár, csípőre tett kézzel, félbehagyja
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	nyávog
 kynk	-
 l glwm	-
 lamp shade conga line	lámpaernyővel a fején kongázik
@@ -6505,6 +6662,11 @@ mailbox get love letter	szerelmes levelet vesz ki a postaládából
 mailbox getbills	számlákat vesz ki a postaládából
 mailbox postcard place	képeslapot tesz a postaládába
 mailbox put	levelet tesz a postaládába
+make noise make noise	kanállal püföl egy lábast
+make noise make noise bang ground	lábasokkal püföli a padlót
+make noise make noise bang pots	összeütögeti a lábasokat
+make noise make noise start	püfölni kezd egy lábast
+make noise make noise stop	abbahagyja a lábas püfölését
 make over chair get makee	átalakítják a külsejét
 make over chair get makee start	leül egy külső átalakításhoz
 make over chair get makee stop bad	elégedetlen az új külsejével
@@ -6589,6 +6751,7 @@ male walk were wolf	vérfarkasként jár
 male walk young adult	lazán sétál
 male walk zombie	zombiként csoszog
 market basket carry	piaci kosarat visz
+market basket deliveree pose	piaci kosarat tart
 market basket grasp	piaci kosarat tart
 market basket grasp iktransjig	piaci kosarat tart
 marryee	összeházasodik
@@ -6758,6 +6921,7 @@ memory lost job sob story	siránkozik az elvesztett állásáról
 memory lost job why me	az állása elvesztése után azt kérdi: miért én
 memory money cavort	pénznek örülve vidáman ugrándozik
 memory report card get attention	figyelmet kap a bizonyítványáért
+memory report card pose	bizonyítványt tart
 memory report card read long	hosszan olvassa a bizonyítványt
 memory report card read short	átfutja a bizonyítványt
 memory report card read start stop	olvasni kezdi vagy abbahagyja a bizonyítványt
@@ -7184,6 +7348,8 @@ need help look around stop	abbahagyja a segítségkeresést
 neutral face pose	-
 neutral pose sit	mozdulatlanul ül
 neutral pose stand	mozdulatlanul áll
+new year toddler appear	az újév szülötteként megjelenik
+new year toddler tip hat	megemeli a kalapját
 news paper bag newspaper carry	újságot visz a kihordótáskából
 news paper bag newspaper get	kivesz egy újságot a kihordótáskából
 newspaper carry	újságot visz
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	magában kezd beszélni
 npc obsess fan idle talkself stop	abbahagyja a magában beszélést
 npc obsess fan idle talkself whatlifeislike	arról motyog, milyen az élet
 npc restaurant host seat	asztalhoz kísér valakit
+npc santa ho	nevet, hohohó
 npc sideshow idle	vár a vásári mutatványnál
 npc sideshow levitation begin trick	lebegtetős trükkbe kezd
 npc sideshow levitation high	lebegtetős trükköt mutat be, magasan
@@ -7633,6 +7800,7 @@ pastrycart server getorder	felveszi a rendelést a süteményeskocsinál
 pastrycart server greeting	köszönt egy vevőt a süteményeskocsinál
 pde cnpnxxc e	-
 pee at high	lepisil valamit, magasra emelt lábbal
+pee at low	lepisil valamit, alig emeli a lábát
 pee at start	felemeli a lábát, hogy lepisiljen valamit
 pee at stop	befejezi valaminek a lepisilését
 pee at wave	lepisil valamit, lóbálja a lábát
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	felvesz egy parfümösüveget
 perlogne display counter perlogne get	parfümöt vesz le a vitrinpultról
 perlogne pull out	elővesz egy parfümösüveget
 perlogne put away	elteszi a parfümösüveget
+perlogne rack	-
 perlogne spray self	parfümmel fújja be magát
 pet bed house clean	kitakarítja a kisállatházat
 pet bed house clean end	befejezi a kisállatház takarítását
@@ -7718,9 +7887,20 @@ pet food dish fill	megtölti az etetőtálat
 pet mammal clean cage	kitakarítja a ketrecet
 pet mammal clean cage start	takarítani kezdi a ketrecet
 pet mammal clean cage stop	befejezi a ketrec takarítását
+pet mammal death	meghal
+pet mammal eat	eszik
+pet mammal eat start	enni kezd
+pet mammal eat stop	befejezi az evést
+pet mammal exercise wheel	fut a mókuskerékben
+pet mammal exercise wheel start	futni kezd a mókuskerékben
+pet mammal exercise wheel stop	abbahagyja a futást a mókuskerékben
 pet mammal fill food dish	megtölti a ketrec etetőtálkáját
 pet mammal fill food dish start	tölteni kezdi a ketrec etetőtálkáját
 pet mammal fill food dish stop	befejezi a ketrec etetőtálkájának töltését
+pet mammal idle breathe	áll
+pet mammal idle squeak	cincog
+pet mammal locomotion	szaladgál
+pet mammal panic	pánikba esik
 pet mammal play	egy kisállattal játszik
 pet mammal play snuggle	egy kisállatot dédelget
 pet mammal play start	kiveszi a kisállatot játszani
@@ -8530,6 +8710,15 @@ popn lock student start	pop and lock órába kezd
 popn lock student stop	befejez egy pop and lock órát
 popn lock teacher start	pop and lockot kezd tanítani
 popn lock teacher stop	befejezi a pop and lock tanítását
+poppers carry	partipetárdát visz
+poppers grasp	felvesz egy partipetárdát
+poppers grasp iktransjig	felvesz egy partipetárdát
+poppers pop in front	előre elpukkant egy partipetárdát
+poppers pop in front from carry	előre elpukkant egy partipetárdát
+poppers pop over head	a feje fölött pukkant el egy partipetárdát
+poppers pop over head from carry	a feje fölött pukkant el egy partipetárdát
+poppers pop side	oldalra pukkant el egy partipetárdát
+poppers pop side from carry	oldalra pukkant el egy partipetárdát
 port	-
 portrait pose hold in arms	portréhoz pózol, egy kisgyereket tart
 portrait pose hold left arm	portréhoz pózol, a bal karjában babát tart
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	portréhoz pózol, két babát tart
 portrait pose hold two babies left	a portréhoz tartják, bal oldalon
 portrait pose hold two babies right	a portréhoz tartják, jobb oldalon
 portrait pose slot	portréhoz pózol
+pose	-
 pose dead	holtan fekszik
 pose neutral sleep	alszik
 pose neutral stand	mozdulatlanul áll
@@ -9474,6 +9664,7 @@ recliner nap start	elhelyezkedik a támlás fotelben egy szundításhoz
 recliner nap stop	felébred a szundításból a támlás fotelben
 refuse strong	határozottan elutasítja
 refuse subtle	udvariasan elutasítja
+reindeer pet	simogat egy rénszarvast
 reject object disagree	elutasítja, nem ért egyet
 reject object mental	elutasítja, nincs kedve hozzá
 reject object tired	elutasítja, túl fáradt
@@ -9723,6 +9914,11 @@ sandwich eat trans table	felvesz egy szendvicset az asztalnál
 sandwich ln eat bite half	harap egy szendvicsből
 sandwich ln eat bite whole	nagyot harap egy szendvicsből
 sandwich ln eat stop	megeszi a szendvicset
+santa cookie eat finger anim	Mikulássütit eszik
+santa cookie eat table finger anim	Mikulássütit eszik az asztalnál
+santa cookie eat table lfingers anim start	Mikulássütit eszik az asztalnál
+santa cookie eat table rfingers anim half	Mikulássütit eszik az asztalnál
+santa cookie eat table rfingers anim start	Mikulássütit eszik az asztalnál
 sated	jóllakott és elégedett
 satedstart	jóllakottan hátradől
 sauna sit idle	ül a szaunában
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	a Szervó robot forgatja a fejét
 servo power off	a Szervó robot kikapcsol
 servo power off pose	a Szervó robot ki van kapcsolva
 servo power on	a Szervó robot bekapcsol
+servo repair repairee	éppen megjavítják
+servo repair repairee start	éppen megjavítják
+servo repair repairee stop	befejezik a javítását
 servo repair repairer	javítja a Szervó robotot
 servo repair repairer start	javítani kezdi a Szervó robotot
 servo repair repairer stop	befejezi a Szervó robot javítását
@@ -10087,6 +10286,7 @@ sit bark start	ül, ugatni kezd
 sit bark stop	ül, abbahagyja az ugatást
 sit bark thrice	ül, háromszor ugat
 sit bark twice	ül, kétszer ugat
+sit beg	két lábra ülve kunyerál
 sit beg start	felül két lábra kunyerálni
 sit beg stop	abbahagyja a kunyerálást
 sit behind	a szék mögül leül
@@ -10199,6 +10399,7 @@ sit tailswish slow	ül, lassan csapkod a farkával
 sit tailswish start	ül, csapkodni kezd a farkával
 sit tailswish stop	ül, abbahagyja a farkcsapkodást
 sit to crawl	ülésből mászásba vált
+sit wag	ül, csóválja a farkát
 sit wag fast	ül, gyorsan csóválja a farkát
 sit wag head tail side	ül, a fejét és a farkát ide-oda csóválja
 sit wag pump front legs	ül, csóválja a farkát, toporog a mellső lábaival
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	látványosan jósol kristálygömbből
 soc make match maker start	párt kezd keresni valakinek
 soc market basket deliver to child hold pose	piaci kosarat nyújt egy gyereknek
 soc market basket delivere hold pose	tartja az átadott piaci kosarat
+soc market basket hold pose	piaci kosarat tart
 soc marriage marriagee exchange rings	jegygyűrűt cserél
 soc marriage marriagee start	belekezd a házassági fogadalomba
 soc marriage marriager exchange rings	jegygyűrűt cserél
@@ -11596,10 +11798,15 @@ soc mean insult	megsért valakit
 soc mean kickee	megrúgják
 soc mean kicker	megrúg valakit
 soc mean kissmydingbat	durva gesztust mutat
+soc mistle toe kiss accept kissee	megcsókolják a fagyöngy alatt, elfogadja
+soc mistle toe kiss accept kisser	megcsókol valakit a fagyöngy alatt, elfogadják
+soc mistle toe kiss reject kissee	megcsókolják a fagyöngy alatt, elutasítja
+soc mistle toe kiss reject kisser	megcsókol valakit a fagyöngy alatt, elutasítják
 soc motivate speech motivatee accept	lelkesítő beszédet hallgat, fellelkesül
 soc motivate speech motivatee reject	lelkesítő beszédet hallgat, nem hatja meg
 soc motivate speech motivater accept	lelkesítő beszédet tart, elfogadják
 soc motivate speech motivater reject	lelkesítő beszédet tart, elutasítják
+soc nag	nyaggat valakit
 soc nag start	nyaggatni kezd valakit
 soc nag stop	abbahagyja valaki nyaggatását
 soc neat preen other preenee brush left	rendbe teszik, bal oldalt lekefélik
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	lemossa magáról az iszapot
 spa mudbath single stand idle	áll az iszapfürdőben
 spa mudbath single standup	feláll az iszapfürdőben
 spaceship return sim	kirakja egy űrhajó
+sparklers carry	csillagszórót visz
+sparklers grasp	felvesz egy csillagszórót
+sparklers grasp iktransjig	felvesz egy csillagszórót
+sparklers wave big	nagy ívben lengeti a csillagszórót
+sparklers wave circles	köröket rajzol a csillagszóróval
+sparklers wave dance	csillagszóróval táncol
+sparklers wave small	finoman lengeti a csillagszórót
+sparklers wave stare	a csillagszórót bámulja
+sparklers wave start	lengetni kezdi a csillagszórót
+sparklers wave start from carry	lengetni kezdi a csillagszórót
+sparklers wave stop	abbahagyja a csillagszóró lengetését
+sparklers wave sway	csillagszóróval ringatózik
 spectral cat appear	a semmiből előbukkan
 spectral cat disappear	eltűnik a semmiben
 spellbook closed	egy csukott varázskönyvet tart
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	lefekszik, hogy együtt nézzék a csillagokat
 stargaze couples hugger	csillagokat néz, összebújva valakivel
 stargaze couples hugger breathe	csillagokat néz, összebújva valakivel
 stargaze couples hugger start	lefekszik, hogy együtt nézzék a csillagokat
+start	-
 starteat stand	állva enni kezd
 starve	éhezik
 static charge	serceg a sztatikus töltéstől
@@ -13719,6 +13939,7 @@ telescope look stop	abbahagyja a távcsövezést
 telescope start look	belenézni kezd a távcsőbe
 telltravel ee	egy úti élménybeszámolót hallgat
 telltravel er	úti élményeiről mesél
+temp pose	-
 template pilo clothe carry	egy halom ruhát visz
 tent get in	bemászik a sátorba
 tent get out	kimászik a sátorból
@@ -14137,6 +14358,7 @@ trans static charge locomotion	sétál, sztatikusan feltöltődve
 trans static shock locomotion	sétál, sztatikus áramütést kap
 trans upperbody sitting	ülve mozdít a felsőtestén
 trans upperbody standing	állva mozdít a felsőtestén
+transfer r l	átvesz valamit a jobb kezéből a balba
 transform from wolfman	visszaváltozik vérfarkasból
 transform to witch	boszorkánnyá változik
 transform to witch evil	gonosz boszorkánnyá változik
@@ -14958,11 +15180,13 @@ weather control device prolong season	meghosszabbítja az évszakot az időjár�
 weather control device turn off	kikapcsolja az időjárás-gépet
 weather control device turn on	bekapcsolja az időjárás-gépet
 wedding cake cut counter	felvágja a lakodalmi tortát a pulton
+wedding cake cut counter plate pose	felvágja a lakodalmi tortát a pulton
 wedding cake cut table	felvágja a lakodalmi tortát az asztalon
 wedding cake feed fork feedee	lakodalmi tortával etetik
 wedding cake feed fork feeder	lakodalmi tortával etet valakit
 wedding cake smash face smashee	az arcába nyomják a lakodalmi tortát
 wedding cake smash face smasher	valaki arcába nyomja a lakodalmi tortát
+weddingcake cut table plate pose	felvágja a lakodalmi tortát az asztalon
 weeds pull out	gyomlál
 window look down left end	abbahagyja a lenézést az ablakon
 window look down left pose	lenéz az ablakon

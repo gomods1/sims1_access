@@ -46,6 +46,7 @@ activity table get out	rejser sig fra aktivitetsbordet
 activity table react	reagerer ved aktivitetsbordet
 adaga	-
 adult shove	skubber til nogen
+adult temper tantrum	får et raserianfald
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	slås, sparker højt
 attack win start	vinder et slagsmål
 attack win stop	rejser sig efter at have vundet et slagsmål
 attraction scope room	ser sig om i rummet efter nogen tiltrækkende
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	reparerer sprinkleren
 auto sprinkler repair start	begynder at reparere sprinkleren
@@ -786,6 +788,16 @@ birds love playwith nuzzle	nusser dværgpapegøjerne
 birds love playwith right	leger med dværgpapegøjerne, læner sig til højre
 birds love playwith start	begynder at lege med dværgpapegøjerne
 birds love playwith stop	er færdig med at lege med dværgpapegøjerne
+birthday horn blow	blæser i et festhorn
+birthday horn blow stop	er færdig med at blæse i et festhorn
+birthday horn carry	bærer et festhorn
+birthday horn grasp	tager et festhorn op
+birthday horn grasp iktransjig	tager et festhorn op
+birthday noisemaker carry	bærer en støjmager
+birthday noisemaker grasp	tager en støjmager op
+birthday noisemaker grasp iktransjig	tager en støjmager op
+birthday noisemaker spin	snurrer en støjmager rundt
+birthday noisemaker stop	er færdig med at snurre en støjmager rundt
 birthdaycake all	fejrer med en fødselsdagskage
 birthdaycake blowout sit	puster fødselsdagslysene ud, sidder
 birthdaycake blowout stand	puster fødselsdagslysene ud
@@ -1034,6 +1046,7 @@ buffet restock pro	fylder mesterligt buffeten op
 bull get off	stiger af den mekaniske tyr
 bull get on	stiger op på den mekaniske tyr
 bull hi ccw	rider på tyren, drejer hurtigt rundt
+bull hi cw	rider på tyren, drejer hurtigt rundt
 bull hi fall l	falder af den hurtige tyr
 bull hi fall r	falder af den hurtige tyr
 bull hi med trans	rider på tyren, sætter farten ned
@@ -2061,6 +2074,7 @@ chewtoy duck stop	er færdig med at tygge på en legetøjsand
 chewtoy duck swish	tygger på en legetøjsand, svirper med halen
 chewtoy duck wag	tygger på en legetøjsand, logrer
 chewtoy lick	slikker på et tyggelegetøj
+chewtoy play	tygger på et tyggelegetøj
 chewtoy start	begynder at tygge på et tyggelegetøj
 chewtoy stop	er færdig med at tygge på et tyggelegetøj
 chewtoy swish	tygger på et tyggelegetøj, svirper med halen
@@ -2337,6 +2351,7 @@ clown weep big	græder højlydt
 clown weep small	græder stille
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	lægger et stykke kul på jorden
 coffee cup coffeetable get	tager en kaffekop fra sofabordet
 coffee cup coffeetable put	stiller en kaffekop på sofabordet
 coffee cup counter get	tager en kaffekop fra køkkenbordet
@@ -2495,6 +2510,88 @@ computer type send	skriver, trykker send
 computer whew	læner sig lettet tilbage fra computeren
 consider	overvejer
 contained pet clean pen	gør et kæledyrs bur rent
+contained pet dog chew bone	gnaver på et kødben
+contained pet dog chew bone start	begynder at gnave på et kødben
+contained pet dog chew bone stop	er færdig med at gnave på et kødben
+contained pet dog eat chew	tygger mad
+contained pet dog eat sloppy	spiser sjusket
+contained pet dog eat start	begynder at spise
+contained pet dog eat stop	spiser færdig
+contained pet dog fill dish react	reagerer på, at madskålen bliver fyldt
+contained pet dog hold carry pose	bliver holdt
+contained pet dog hold get in living chair n	bliver holdt, mens nogen sætter sig
+contained pet dog hold get out living chair n	bliver holdt, mens nogen rejser sig
+contained pet dog hold pick up	bliver løftet op
+contained pet dog hold pick up in hand	bliver løftet op
+contained pet dog hold put down	bliver sat ned
+contained pet dog hold put down in hand	bliver sat ned
+contained pet dog hold sitted breathe	sidder på skødet af nogen
+contained pet dog hold sitted pet dog	bliver klappet på skødet af nogen
+contained pet dog idle down bark	ligger og gør
+contained pet dog idle down bark start	ligger og begynder at gø
+contained pet dog idle down bark stop	ligger og holder op med at gø
+contained pet dog idle down breathe	ligger ned
+contained pet dog idle down breathe pant	ligger og pruster
+contained pet dog idle down breathe pant start	ligger og begynder at pruste
+contained pet dog idle down breathe pant stop	ligger og holder op med at pruste
+contained pet dog idle down scratch	ligger og klør sig
+contained pet dog idle down whine	ligger og klynker
+contained pet dog idle down whine start	ligger og begynder at klynke
+contained pet dog idle down whine stop	ligger og holder op med at klynke
+contained pet dog idle down yawn	ligger og gaber
+contained pet dog idle sit bark	sidder og gør
+contained pet dog idle sit bark start	sidder og begynder at gø
+contained pet dog idle sit bark stop	sidder og holder op med at gø
+contained pet dog idle sit breathe	sidder
+contained pet dog idle sit breathe pant	sidder og pruster
+contained pet dog idle sit breathe pant start	sidder og begynder at pruste
+contained pet dog idle sit breathe pant stop	sidder og holder op med at pruste
+contained pet dog idle sit howl	sidder og hyler
+contained pet dog idle sit sniff around	sidder og snuser rundt
+contained pet dog idle sit whine	sidder og klynker
+contained pet dog idle sit whine start	sidder og begynder at klynke
+contained pet dog idle sit whine stop	sidder og holder op med at klynke
+contained pet dog idle sit yawn	sidder og gaber
+contained pet dog idle stand bark	står og gør
+contained pet dog idle stand bark start	står og begynder at gø
+contained pet dog idle stand bark stop	står og holder op med at gø
+contained pet dog idle stand breathe	står
+contained pet dog idle stand breathe pant	står og pruster
+contained pet dog idle stand breathe pant start	står og begynder at pruste
+contained pet dog idle stand breathe pant stop	står og holder op med at pruste
+contained pet dog idle stand howl	står og hyler
+contained pet dog idle stand sniff around	står og snuser rundt
+contained pet dog idle stand stretch	står og strækker sig
+contained pet dog idle stand whine	står og klynker
+contained pet dog idle stand whine start	står og begynder at klynke
+contained pet dog idle stand whine stop	står og holder op med at klynke
+contained pet dog pet bed get in	træder op i kæledyrssengen
+contained pet dog pet bed get out	træder ud af kæledyrssengen
+contained pet dog pet bed sleep	sover i kæledyrssengen
+contained pet dog play with hold	bliver holdt
+contained pet dog play with pet	bliver klappet
+contained pet dog play with reject	vil ikke lege
+contained pet dog play with shake	leger, bliver rusket blidt
+contained pet dog play with snuggle	bliver nusset
+contained pet dog play with start	begynder at lege
+contained pet dog play with start in hand	begynder at lege
+contained pet dog play with stop	er færdig med at lege
+contained pet dog play with stop in hand	er færdig med at lege
+contained pet dog play with tickle	bliver kildet
+contained pet dog poo	laver lort
+contained pet dog react to stalk	reagerer på at blive luret på
+contained pet dog react to stalk start	reagerer på at blive luret på
+contained pet dog react to stalk stop	reagerer på at blive luret på
+contained pet dog receive treat	tager en godbid med munden
+contained pet dog route to bone	går hen til et kødben
+contained pet dog route to opposite slot	går
+contained pet dog route to slot	går
+contained pet dog trans down sit	sætter sig op fra liggende
+contained pet dog trans down stand	rejser sig fra liggende
+contained pet dog trans sit down	lægger sig ned fra siddende
+contained pet dog trans sit stand	rejser sig fra siddende
+contained pet dog trans stand down	lægger sig ned fra stående
+contained pet dog trans stand sit	sætter sig fra stående
 contained pet fill dish	fylder skålen i et kæledyrs bur
 contained pet give treat	giver et kæledyr i bur en godbid
 contained pet hold carry pose	holder et lille kæledyr
@@ -2932,6 +3029,8 @@ df beach swim start	begynder at danse the swim
 df beach swim stop	er færdig med at danse the swim
 df country heel outin l	danser countrydans, hælen ud og ind
 df country heel outin r	danser countrydans, hælen ud og ind
+df country heeltoe x l	danser countrydans, hæl og tå
+df country heeltoe x r	danser countrydans, hæl og tå
 df country lasso circle	danser countrydans, svinger en lasso
 df country scoot l	danser countrydans, glider til venstre
 df country scoot r	danser countrydans, glider til højre
@@ -3200,13 +3299,18 @@ dj booth take request dj	tager imod et sangønske i DJ-pulten
 dj booth take request requester	ønsker en sang hos DJ'en
 dj grab record	griber en plade
 dj headphones off	tager DJ-hovedtelefonerne af
+dj headphones on	tager DJ-hovedtelefonerne på
 dj idle	venter ved pladespillerne
+dj idle l	venter ved pladespillerne
+dj idle r	venter ved pladespillerne
 dj place record l	lægger en plade på den venstre pladespiller
 dj place record r	lægger en plade på den højre pladespiller
+dj scratch l	scratcher en plade til venstre
 dj scratch l loopnorm	scratcher en plade til venstre
 dj scratch l loopwild	scratcher vildt en plade til venstre
 dj scratch l start	begynder at scratche en plade til venstre
 dj scratch l stop	er færdig med at scratche en plade til venstre
+dj scratch r	scratcher en plade til højre
 dj scratch r loopnorm	scratcher en plade til højre
 dj scratch r loopwild	scratcher vildt en plade til højre
 dj scratch r start	begynder at scratche en plade til højre
@@ -3281,19 +3385,51 @@ douse collapse	falder sammen efter at være blevet overhældt
 douse slump	synker sammen efter at være blevet overhældt
 down pose	ligger ned
 dr ijgf	-
+dragon burn	spyr ild
+dragon burn fx	-
+dragon eat	spiser
+dragon feed	fodrer dragen
+dragon fly	flyver
+dragon groom accept	plejer dragen, bliver godt modtaget
+dragon groom reject	plejer dragen, bliver afvist
+dragon hop	hopper
+dragon hop start	hopper
 dragon legend listen react	lytter til en dragelegende, reagerer
 dragon legend tell	fortæller en dragelegende
 dragon legend tell generic	fortæller en dragelegende
 dragon legend tell interrupt	fortæller en dragelegende, bliver afbrudt
 dragon legend tell start	begynder at fortælle en dragelegende
 dragon legend tell stop	afslutter en dragelegende
+dragon lookaround	ser sig omkring
+dragon pet getbit	klapper dragen og bliver bidt
+dragon pet handonback	hviler hånden på dragens ryg
+dragon pet pathead	klapper dragen på hovedet
+dragon pet scratchchin	klør dragen under hagen
+dragon pet start	begynder at klappe dragen
+dragon pet stop	er færdig med at klappe dragen
+dragon pet strokeback	stryger dragen over ryggen
+dragon scare	forskrækker nogen
 dragon scare react	bliver skræmt af en drage
+dragon stand still	står
+dragon tickle accept	kilder dragen, bliver godt modtaget
+dragon tickle reject	kilder dragen, bliver afvist
+dragon turn	vender sig om
+dragon turn ccw	drejer til venstre
+dragon turn cw	drejer til højre
+dragon walk	går
+dragon walk start	går
+dragonnest getin	går ind i reden
+dragonnest getout	går ud af reden
+dragonnest hatch	udklækkes af ægget
 dragonnest music	spiller musik for drageredet
 dragonnest music off	slukker musikken ved drageredet
 dragonnest music on	tænder musikken ved drageredet
 dragonnest rock	vugger drageredet
 dragonnest rock end	er færdig med at vugge drageredet
 dragonnest rock start	begynder at vugge drageredet
+dragonnest sleep	sover i reden
+dragonnest sleep start	falder i søvn i reden
+dragonnest sleep stop	vågner i reden
 dragonnest turn	vender drageægget
 dresser armoire close	lukker klædeskabet
 dresser armoire clothes put	lægger tøj i klædeskabet
@@ -3378,6 +3514,7 @@ dryclean receiver	tager imod renseritøj
 dryclean rest	hviler med renseritøj
 dryclean start	begynder med renseritøjet
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	bærer en fejebakke
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	maler, lægger hovedet på skrå
 easel sell	sælger et maleri
 easel startpaint	begynder at male
 easel stoppaint	er færdig med at male
+eat	spiser
 eatloop stand	spiser, står
 eclair rarmcarry	bærer en éclair
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	bliver smidt ud af dansesfæren
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	glider på catwalken, kommer
 fashion runwayright walkdown m good	går selvsikkert ned ad catwalken
 fashion runwayright walkdown m slipscramble	glider på catwalken, kravler op igen
 fat pose	-
+father time hourglass check	tjekker timeglasset
+father time hourglass get attention	tiltrækker sig opmærksomhed med timeglasset
+father time hourglass get attention start	begynder at tiltrække sig opmærksomhed med timeglasset
+father time hourglass get attention stop	er færdig med at tiltrække sig opmærksomhed med timeglasset
+father time hourglass transform to toddler	forvandler sig til et lille barn med timeglasset
 fb bbbbbe	-
 feed homophagus start	begynder at fodre koplanten
 feed homophagus stop	er færdig med at fodre koplanten
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	er færdig med at rode i ilden
 fireplace stove light start	tænder brændeovnen
 fireplace warm butt	varmer bagdelen ved pejsen
 fireplace warm hands	varmer hænderne ved pejsen
+firework cone light success fullbody	tænder en fyrværkerikegle
+fireworks cone explode	reagerer på, at en fyrværkerikegle eksploderer
+fireworks cone light success spine overlay	tænder en fyrværkerikegle
+fireworks hanging explode	reagerer på, at hængende fyrværkeri eksploderer
+fireworks hanging light success fullbody	tænder et hængende stykke fyrværkeri
+fireworks hanging light success spine overlay	tænder et hængende stykke fyrværkeri
 fish eat chew	spiser fisk, tygger
 fish eat sloppy	spiser sjusket fisk
 fish eat start	begynder at spise fisk
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	begynder at lave en hotdog
 foodtray server getorder	tager imod en bestilling
 foodtray server greeting	hilser på en kunde
 foosball p	spiller bordfodbold
+foosball p a	spiller bordfodbold
+foosball p b	spiller bordfodbold
 foosball p defeat	taber i bordfodbold
 foosball p defeat a	taber i bordfodbold
 foosball p defeat b	taber i bordfodbold
@@ -4227,6 +4379,8 @@ foosball p stop	er færdig med at spille bordfodbold
 foosball p stop a	er færdig med at spille bordfodbold
 foosball p stop b	er færdig med at spille bordfodbold
 foosball p str	spiller bordfodbold
+foosball p to a	spiller bordfodbold
+foosball p to b	spiller bordfodbold
 foosball p victory	vinder i bordfodbold
 foosball p victory a	vinder i bordfodbold
 foosball p victory b	vinder i bordfodbold
@@ -5178,6 +5332,7 @@ hula turn	vender sig under hulaen
 hula turn left	drejer til venstre under hulaen
 hula turn right	drejer til højre under hulaen
 human statue scare sim	bliver forskrækket af en levende statue
+human statue trans pose to	skifter positur som levende statue
 hungry	gnider sin sultne mave
 hungry start	begynder at blive sulten
 hydroponic harvest	høster en hydroponisk plante
@@ -5510,6 +5665,7 @@ idle neutral left look left	venter og ser til venstre
 idle neutral left look shldr left	venter og ser over venstre skulder
 idle neutral left roll shoulder	venter og ruller med en skulder
 idle neutral left roll shoulder bail	venter, ruller med en skulder og afbryder
+idle neutral left scratch shldr with chin	venter og klør sig på skulderen med hagen
 idle neutral left start	begynder at vente med vægten på venstre fod
 idle neutral lhips breathe a	venter med hænderne i siden
 idle neutral lhips breathe a bail	venter med hænderne i siden og afbryder
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	miaver
 kynk	-
 l glwm	-
 lamp shade conga line	danser conga med en lampeskærm på hovedet
@@ -6505,6 +6662,11 @@ mailbox get love letter	henter et kærlighedsbrev fra postkassen
 mailbox getbills	henter regninger fra postkassen
 mailbox postcard place	lægger et postkort i postkassen
 mailbox put	lægger post i postkassen
+make noise make noise	banker på en gryde med en ske
+make noise make noise bang ground	banker gryder i gulvet
+make noise make noise bang pots	banker gryder sammen
+make noise make noise start	begynder at banke på en gryde
+make noise make noise stop	er færdig med at banke på en gryde
 make over chair get makee	får en makeover
 make over chair get makee start	sætter sig til en makeover
 make over chair get makee stop bad	er utilfreds med en makeover
@@ -6589,6 +6751,7 @@ male walk were wolf	går som varulv
 male walk young adult	går afslappet
 male walk zombie	slingrer af sted som en zombie
 market basket carry	bærer en indkøbskurv
+market basket deliveree pose	holder en indkøbskurv
 market basket grasp	holder en indkøbskurv
 market basket grasp iktransjig	holder en indkøbskurv
 marryee	bliver gift
@@ -6758,6 +6921,7 @@ memory lost job sob story	fortæller en snøftehistorie om et mistet job
 memory lost job why me	spørger hvorfor mig efter at have mistet et job
 memory money cavort	fejrer penge og springer glad omkring
 memory report card get attention	får opmærksomhed for en karakterbog
+memory report card pose	holder en karakterbog
 memory report card read long	læser grundigt en karakterbog
 memory report card read short	kaster et blik på en karakterbog
 memory report card read start stop	begynder eller holder op med at læse en karakterbog
@@ -7184,6 +7348,8 @@ need help look around stop	holder op med at se sig om efter hjælp
 neutral face pose	-
 neutral pose sit	sidder stille
 neutral pose stand	står stille
+new year toddler appear	dukker op som nytårsbarnet
+new year toddler tip hat	letter på hatten
 news paper bag newspaper carry	bærer en avis fra avistasken
 news paper bag newspaper get	tager en avis fra avistasken
 newspaper carry	bærer en avis
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	begynder at tale med sig selv
 npc obsess fan idle talkself stop	holder op med at tale med sig selv
 npc obsess fan idle talkself whatlifeislike	mumler om, hvordan livet er
 npc restaurant host seat	viser nogen hen til et bord
+npc santa ho	griner ho ho ho
 npc sideshow idle	venter ved gøglerboden
 npc sideshow levitation begin trick	begynder et svævetrick
 npc sideshow levitation high	laver et svævetrick, højt
@@ -7633,6 +7800,7 @@ pastrycart server getorder	tager imod en bestilling ved kagevognen
 pastrycart server greeting	hilser på en kunde ved kagevognen
 pde cnpnxxc e	-
 pee at high	tisser på noget med benet løftet højt
+pee at low	tisser på noget, benet lavt løftet
 pee at start	løfter et ben for at tisse på noget
 pee at stop	er færdig med at tisse på noget
 pee at wave	tisser på noget og vifter med benet
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	tager en parfumeflaske op
 perlogne display counter perlogne get	tager parfume fra udstillingsdisken
 perlogne pull out	finder en parfumeflaske frem
 perlogne put away	lægger en parfumeflaske væk
+perlogne rack	-
 perlogne spray self	sprøjter parfume på sig selv
 pet bed house clean	gør kæledyrshuset rent
 pet bed house clean end	er færdig med at gøre kæledyrshuset rent
@@ -7718,9 +7887,20 @@ pet food dish fill	fylder foderskålen
 pet mammal clean cage	gør buret rent
 pet mammal clean cage start	begynder at gøre buret rent
 pet mammal clean cage stop	er færdig med at gøre buret rent
+pet mammal death	dør
+pet mammal eat	spiser
+pet mammal eat start	begynder at spise
+pet mammal eat stop	spiser færdig
+pet mammal exercise wheel	løber i løbehjulet
+pet mammal exercise wheel start	begynder at løbe i løbehjulet
+pet mammal exercise wheel stop	er færdig med at løbe i løbehjulet
 pet mammal fill food dish	fylder burets foderskål
 pet mammal fill food dish start	begynder at fylde burets foderskål
 pet mammal fill food dish stop	er færdig med at fylde burets foderskål
+pet mammal idle breathe	står
+pet mammal idle squeak	piber
+pet mammal locomotion	piler rundt
+pet mammal panic	går i panik
 pet mammal play	leger med et lille kæledyr
 pet mammal play snuggle	putter sig med et lille kæledyr
 pet mammal play start	tager et lille kæledyr ud for at lege
@@ -8530,6 +8710,15 @@ popn lock student start	begynder en lektion i pop and lock
 popn lock student stop	afslutter en lektion i pop and lock
 popn lock teacher start	begynder at undervise i pop and lock
 popn lock teacher stop	er færdig med at undervise i pop and lock
+poppers carry	bærer en festkineser
+poppers grasp	tager en festkineser op
+poppers grasp iktransjig	tager en festkineser op
+poppers pop in front	trækker i en festkineser foran sig
+poppers pop in front from carry	trækker i en festkineser foran sig
+poppers pop over head	trækker i en festkineser over hovedet
+poppers pop over head from carry	trækker i en festkineser over hovedet
+poppers pop side	trækker i en festkineser ud til siden
+poppers pop side from carry	trækker i en festkineser ud til siden
 port	-
 portrait pose hold in arms	poserer til et portræt med et småbarn i armene
 portrait pose hold left arm	poserer til et portræt med en baby på venstre arm
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	poserer til et portræt med to babyer
 portrait pose hold two babies left	bliver holdt til et portræt, til venstre
 portrait pose hold two babies right	bliver holdt til et portræt, til højre
 portrait pose slot	poserer til et portræt
+pose	-
 pose dead	ligger død
 pose neutral sleep	sover
 pose neutral stand	står stille
@@ -9474,6 +9664,7 @@ recliner nap start	sætter sig til rette i lænestolen for at tage en lur
 recliner nap stop	vågner efter en lur i lænestolen
 refuse strong	afviser bestemt
 refuse subtle	afviser høfligt
+reindeer pet	klapper et rensdyr
 reject object disagree	afviser, er uenig
 reject object mental	afviser, er ikke i humør
 reject object tired	afviser, er for træt
@@ -9723,6 +9914,11 @@ sandwich eat trans table	tager en sandwich op ved bordet
 sandwich ln eat bite half	tager en bid af en sandwich
 sandwich ln eat bite whole	tager en stor bid af en sandwich
 sandwich ln eat stop	spiser en sandwich færdig
+santa cookie eat finger anim	spiser en julemandssmåkage
+santa cookie eat table finger anim	spiser en julemandssmåkage ved bordet
+santa cookie eat table lfingers anim start	spiser en julemandssmåkage ved bordet
+santa cookie eat table rfingers anim half	spiser en julemandssmåkage ved bordet
+santa cookie eat table rfingers anim start	spiser en julemandssmåkage ved bordet
 sated	mæt og tilfreds
 satedstart	læner sig tilbage, mæt
 sauna sit idle	sidder i saunaen
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	Servo-robotten snurrer med hovedet
 servo power off	Servo-robotten slukker
 servo power off pose	Servo-robotten er slukket
 servo power on	Servo-robotten starter op
+servo repair repairee	bliver repareret
+servo repair repairee start	bliver repareret
+servo repair repairee stop	er færdig med at blive repareret
 servo repair repairer	reparerer Servo-robotten
 servo repair repairer start	begynder at reparere Servo-robotten
 servo repair repairer stop	er færdig med at reparere Servo-robotten
@@ -10087,6 +10286,7 @@ sit bark start	sidder, begynder at gø
 sit bark stop	sidder, holder op med at gø
 sit bark thrice	sidder, gør tre gange
 sit bark twice	sidder, gør to gange
+sit beg	sidder op og tigger
 sit beg start	sætter sig op for at tigge
 sit beg stop	holder op med at tigge
 sit behind	sætter sig fra bagsiden af stolen
@@ -10199,6 +10399,7 @@ sit tailswish slow	sidder, svirper langsomt med halen
 sit tailswish start	sidder, begynder at svirpe med halen
 sit tailswish stop	sidder, holder op med at svirpe med halen
 sit to crawl	går fra at sidde til at kravle
+sit wag	sidder, logrer
 sit wag fast	sidder, logrer hurtigt med halen
 sit wag head tail side	sidder, logrer med hoved og hale fra side til side
 sit wag pump front legs	sidder, logrer, vipper med forbenene
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	spår i en krystalkugle med store fagte
 soc make match maker start	begynder at finde et match
 soc market basket deliver to child hold pose	rækker en indkøbskurv frem til et barn
 soc market basket delivere hold pose	holder en overrakt indkøbskurv
+soc market basket hold pose	holder en indkøbskurv
 soc marriage marriagee exchange rings	udveksler vielsesringe
 soc marriage marriagee start	begynder bryllupsløfterne
 soc marriage marriager exchange rings	udveksler vielsesringe
@@ -11596,10 +11798,15 @@ soc mean insult	fornærmer nogen
 soc mean kickee	bliver sparket
 soc mean kicker	sparker nogen
 soc mean kissmydingbat	laver en uhøflig gestus
+soc mistle toe kiss accept kissee	bliver kysset under misteltenen, tager imod
+soc mistle toe kiss accept kisser	kysser nogen under misteltenen, bliver godt modtaget
+soc mistle toe kiss reject kissee	bliver kysset under misteltenen, afviser
+soc mistle toe kiss reject kisser	kysser nogen under misteltenen, bliver afvist
 soc motivate speech motivatee accept	hører en motiverende tale, bliver inspireret
 soc motivate speech motivatee reject	hører en motiverende tale, uberørt
 soc motivate speech motivater accept	holder en motiverende tale, bliver godt modtaget
 soc motivate speech motivater reject	holder en motiverende tale, bliver afvist
+soc nag	plager nogen
 soc nag start	begynder at plage nogen
 soc nag stop	holder op med at plage nogen
 soc neat preen other preenee brush left	bliver soigneret, børstet til venstre
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	sprøjter mudderet af sig selv
 spa mudbath single stand idle	står i et mudderbad
 spa mudbath single standup	rejser sig i et mudderbad
 spaceship return sim	bliver sat af et rumskib
+sparklers carry	bærer en stjernekaster
+sparklers grasp	tager en stjernekaster op
+sparklers grasp iktransjig	tager en stjernekaster op
+sparklers wave big	svinger en stjernekaster i store buer
+sparklers wave circles	tegner cirkler med en stjernekaster
+sparklers wave dance	danser med en stjernekaster
+sparklers wave small	svinger blidt en stjernekaster
+sparklers wave stare	stirrer på en stjernekaster
+sparklers wave start	begynder at svinge en stjernekaster
+sparklers wave start from carry	begynder at svinge en stjernekaster
+sparklers wave stop	er færdig med at svinge en stjernekaster
+sparklers wave sway	vugger med en stjernekaster
 spectral cat appear	dukker op ud af den blå luft
 spectral cat disappear	forsvinder ud i den blå luft
 spellbook closed	holder en lukket tryllebog
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	lægger sig ned for at kigge på stjerner sammen
 stargaze couples hugger	kigger på stjerner, tæt sammen
 stargaze couples hugger breathe	kigger på stjerner, tæt sammen
 stargaze couples hugger start	lægger sig ned for at kigge på stjerner sammen
+start	-
 starteat stand	begynder at spise stående
 starve	sulter
 static charge	knitrer af statisk elektricitet
@@ -13719,6 +13939,7 @@ telescope look stop	holder op med at kigge i teleskopet
 telescope start look	begynder at kigge i teleskopet
 telltravel ee	lytter til en rejsehistorie
 telltravel er	fortæller en rejsehistorie
+temp pose	-
 template pilo clothe carry	bærer en bunke tøj
 tent get in	kravler ind i teltet
 tent get out	kravler ud af teltet
@@ -14137,6 +14358,7 @@ trans static charge locomotion	går, ladet med statisk elektricitet
 trans static shock locomotion	går, får et stød af statisk elektricitet
 trans upperbody sitting	flytter overkroppen, siddende
 trans upperbody standing	flytter overkroppen, stående
+transfer r l	flytter noget fra højre hånd til venstre
 transform from wolfman	forvandler sig tilbage fra varulv
 transform to witch	forvandler sig til heks
 transform to witch evil	forvandler sig til ond heks
@@ -14958,11 +15180,13 @@ weather control device prolong season	forlænger årstiden med vejrmaskinen
 weather control device turn off	slukker vejrmaskinen
 weather control device turn on	tænder vejrmaskinen
 wedding cake cut counter	skærer bryllupskagen på køkkenbordet
+wedding cake cut counter plate pose	skærer bryllupskagen på køkkenbordet
 wedding cake cut table	skærer bryllupskagen på bordet
 wedding cake feed fork feedee	bliver fodret med bryllupskage
 wedding cake feed fork feeder	fodrer nogen med bryllupskage
 wedding cake smash face smashee	får bryllupskage smurt i ansigtet
 wedding cake smash face smasher	smører bryllupskage i ansigtet på nogen
+weddingcake cut table plate pose	skærer bryllupskagen på bordet
 weeds pull out	luger ukrudt
 window look down left end	holder op med at kigge ned ad vinduet
 window look down left pose	kigger ned ad vinduet

@@ -359,8 +359,14 @@ is in them. Control+Shift+A says it, from the Sim's animator (STRUCTS.md "Animat
 animation described in the player's language (about 15,000 descriptions written for both games'
 Sim animations, `mod/anims/<tag>.tsv`, made in the Sims 2 repo). Heard live on the Lápida lot:
 "Homero: playing the piano", "Elvira: waiting, weight on the left foot". Open: whether the carried
-object's practice (`+0x10`) ever says something worth hearing; animations the archives' scan
-missed are said by their key's words.
+object's practice (`+0x10`) ever says something worth hearing; an animation without a description
+is said by its key's words.
+
+2026-12-24: none is left without one. The names are now read from the skills of every `.bcf`
+(archives and loose, 7,950) instead of by a pattern over the archives, whose filter had dropped the
+dragons (`f2o-dragon-...`, `a2f-dragon-pet-...`), their nest, begging and wagging dogs, foosball for
+four, the DJ's headphones: 54 keys written in every language (`tools/anim_keys.py check` in the
+Sims 2 repo). Not heard live.
 
 ## Travel
 

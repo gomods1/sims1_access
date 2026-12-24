@@ -46,6 +46,7 @@ activity table get out	getting up from the activity table
 activity table react	reacting at the activity table
 adaga	-
 adult shove	shoving someone
+adult temper tantrum	throwing a tantrum
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	fighting, high kicking
 attack win start	winning a fight
 attack win stop	standing up after winning a fight
 attraction scope room	looking around the room for someone attractive
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	repairing the sprinkler
 auto sprinkler repair start	starting to repair the sprinkler
@@ -786,6 +788,16 @@ birds love playwith nuzzle	nuzzling the lovebirds
 birds love playwith right	playing with the lovebirds, leaning right
 birds love playwith start	starting to play with the lovebirds
 birds love playwith stop	done playing with the lovebirds
+birthday horn blow	blowing a party horn
+birthday horn blow stop	finishing blowing a party horn
+birthday horn carry	carrying a party horn
+birthday horn grasp	picking up a party horn
+birthday horn grasp iktransjig	picking up a party horn
+birthday noisemaker carry	carrying a party noisemaker
+birthday noisemaker grasp	picking up a party noisemaker
+birthday noisemaker grasp iktransjig	picking up a party noisemaker
+birthday noisemaker spin	spinning a party noisemaker
+birthday noisemaker stop	finishing spinning a party noisemaker
 birthdaycake all	celebrating with a birthday cake
 birthdaycake blowout sit	blowing out the birthday candles, sitting
 birthdaycake blowout stand	blowing out the birthday candles
@@ -1034,6 +1046,7 @@ buffet restock pro	restocking the buffet expertly
 bull get off	getting off the mechanical bull
 bull get on	getting on the mechanical bull
 bull hi ccw	riding the bull, spinning fast
+bull hi cw	riding the bull, spinning fast
 bull hi fall l	falling off the fast bull
 bull hi fall r	falling off the fast bull
 bull hi med trans	riding the bull, slowing down
@@ -2061,6 +2074,7 @@ chewtoy duck stop	done chewing a toy duck
 chewtoy duck swish	chewing a toy duck, swishing the tail
 chewtoy duck wag	chewing a toy duck, wagging the tail
 chewtoy lick	licking a chew toy
+chewtoy play	chewing a chew toy
 chewtoy start	starting to chew a chew toy
 chewtoy stop	done chewing a chew toy
 chewtoy swish	chewing a chew toy, swishing the tail
@@ -2337,6 +2351,7 @@ clown weep big	weeping loudly
 clown weep small	weeping quietly
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	putting a lump of coal on the ground
 coffee cup coffeetable get	picking up a coffee cup from a coffee table
 coffee cup coffeetable put	putting a coffee cup on a coffee table
 coffee cup counter get	picking up a coffee cup from a counter
@@ -2495,6 +2510,88 @@ computer type send	typing, hitting send
 computer whew	leaning back from the computer, relieved
 consider	considering
 contained pet clean pen	cleaning a pet's cage
+contained pet dog chew bone	chewing a bone
+contained pet dog chew bone start	starting to chew a bone
+contained pet dog chew bone stop	done chewing a bone
+contained pet dog eat chew	chewing food
+contained pet dog eat sloppy	eating sloppily
+contained pet dog eat start	starting to eat
+contained pet dog eat stop	finishing eating
+contained pet dog fill dish react	reacting to the food dish being filled
+contained pet dog hold carry pose	being held
+contained pet dog hold get in living chair n	being held while someone sits down
+contained pet dog hold get out living chair n	being held while someone stands up
+contained pet dog hold pick up	being picked up
+contained pet dog hold pick up in hand	being picked up
+contained pet dog hold put down	being put down
+contained pet dog hold put down in hand	being put down
+contained pet dog hold sitted breathe	being held on a lap
+contained pet dog hold sitted pet dog	being petted on a lap
+contained pet dog idle down bark	lying down, barking
+contained pet dog idle down bark start	lying down, starting to bark
+contained pet dog idle down bark stop	lying down, stopping barking
+contained pet dog idle down breathe	lying down
+contained pet dog idle down breathe pant	lying down, panting
+contained pet dog idle down breathe pant start	lying down, starting to pant
+contained pet dog idle down breathe pant stop	lying down, stopping panting
+contained pet dog idle down scratch	lying down, scratching
+contained pet dog idle down whine	lying down, whining
+contained pet dog idle down whine start	lying down, starting to whine
+contained pet dog idle down whine stop	lying down, stopping whining
+contained pet dog idle down yawn	lying down, yawning
+contained pet dog idle sit bark	sitting, barking
+contained pet dog idle sit bark start	sitting, starting to bark
+contained pet dog idle sit bark stop	sitting, stopping barking
+contained pet dog idle sit breathe	sitting
+contained pet dog idle sit breathe pant	sitting, panting
+contained pet dog idle sit breathe pant start	sitting, starting to pant
+contained pet dog idle sit breathe pant stop	sitting, stopping panting
+contained pet dog idle sit howl	sitting, howling
+contained pet dog idle sit sniff around	sitting, sniffing around
+contained pet dog idle sit whine	sitting, whining
+contained pet dog idle sit whine start	sitting, starting to whine
+contained pet dog idle sit whine stop	sitting, stopping whining
+contained pet dog idle sit yawn	sitting, yawning
+contained pet dog idle stand bark	standing, barking
+contained pet dog idle stand bark start	standing, starting to bark
+contained pet dog idle stand bark stop	standing, stopping barking
+contained pet dog idle stand breathe	standing
+contained pet dog idle stand breathe pant	standing, panting
+contained pet dog idle stand breathe pant start	standing, starting to pant
+contained pet dog idle stand breathe pant stop	standing, stopping panting
+contained pet dog idle stand howl	standing, howling
+contained pet dog idle stand sniff around	standing, sniffing around
+contained pet dog idle stand stretch	standing, stretching
+contained pet dog idle stand whine	standing, whining
+contained pet dog idle stand whine start	standing, starting to whine
+contained pet dog idle stand whine stop	standing, stopping whining
+contained pet dog pet bed get in	stepping into the pet bed
+contained pet dog pet bed get out	stepping out of the pet bed
+contained pet dog pet bed sleep	sleeping in the pet bed
+contained pet dog play with hold	being held
+contained pet dog play with pet	being petted
+contained pet dog play with reject	refusing to play
+contained pet dog play with shake	playing, being shaken gently
+contained pet dog play with snuggle	being snuggled
+contained pet dog play with start	starting to play
+contained pet dog play with start in hand	starting to play
+contained pet dog play with stop	finishing playing
+contained pet dog play with stop in hand	finishing playing
+contained pet dog play with tickle	being tickled
+contained pet dog poo	pooping
+contained pet dog react to stalk	reacting to being stalked
+contained pet dog react to stalk start	reacting to being stalked
+contained pet dog react to stalk stop	reacting to being stalked
+contained pet dog receive treat	taking a treat by mouth
+contained pet dog route to bone	walking over to a bone
+contained pet dog route to opposite slot	walking
+contained pet dog route to slot	walking
+contained pet dog trans down sit	sitting up from lying down
+contained pet dog trans down stand	standing up from lying down
+contained pet dog trans sit down	lying down from sitting
+contained pet dog trans sit stand	standing up from sitting
+contained pet dog trans stand down	lying down from standing
+contained pet dog trans stand sit	sitting down from standing
 contained pet fill dish	filling a caged pet's dish
 contained pet give treat	giving a caged pet a treat
 contained pet hold carry pose	holding a small pet
@@ -2932,6 +3029,8 @@ df beach swim start	starting to dance the swim
 df beach swim stop	finishing dancing the swim
 df country heel outin l	country dancing, heel out and in
 df country heel outin r	country dancing, heel out and in
+df country heeltoe x l	country dancing, heel and toe
+df country heeltoe x r	country dancing, heel and toe
 df country lasso circle	country dancing, swinging a lasso
 df country scoot l	country dancing, scooting left
 df country scoot r	country dancing, scooting right
@@ -3200,13 +3299,18 @@ dj booth take request dj	taking a song request at the DJ booth
 dj booth take request requester	requesting a song from the DJ
 dj grab record	grabbing a record
 dj headphones off	taking off the DJ headphones
+dj headphones on	putting on the DJ headphones
 dj idle	waiting at the turntables
+dj idle l	waiting at the turntables
+dj idle r	waiting at the turntables
 dj place record l	putting a record on the left turntable
 dj place record r	putting a record on the right turntable
+dj scratch l	scratching a record on the left
 dj scratch l loopnorm	scratching a record on the left
 dj scratch l loopwild	scratching a record wildly on the left
 dj scratch l start	starting to scratch a record on the left
 dj scratch l stop	finishing scratching a record on the left
+dj scratch r	scratching a record on the right
 dj scratch r loopnorm	scratching a record on the right
 dj scratch r loopwild	scratching a record wildly on the right
 dj scratch r start	starting to scratch a record on the right
@@ -3281,19 +3385,51 @@ douse collapse	collapsing after being doused
 douse slump	slumping after being doused
 down pose	lying down
 dr ijgf	-
+dragon burn	breathing fire
+dragon burn fx	-
+dragon eat	eating
+dragon feed	feeding the dragon
+dragon fly	flying
+dragon groom accept	grooming the dragon, accepted
+dragon groom reject	grooming the dragon, refused
+dragon hop	hopping
+dragon hop start	hopping
 dragon legend listen react	listening to a dragon legend, reacting
 dragon legend tell	telling a dragon legend
 dragon legend tell generic	telling a dragon legend
 dragon legend tell interrupt	telling a dragon legend, interrupted
 dragon legend tell start	starting to tell a dragon legend
 dragon legend tell stop	finishing a dragon legend
+dragon lookaround	looking around
+dragon pet getbit	petting the dragon, getting bitten
+dragon pet handonback	resting a hand on the dragon's back
+dragon pet pathead	patting the dragon's head
+dragon pet scratchchin	scratching the dragon's chin
+dragon pet start	starting to pet the dragon
+dragon pet stop	finishing petting the dragon
+dragon pet strokeback	stroking the dragon's back
+dragon scare	scaring someone
 dragon scare react	being scared by a dragon
+dragon stand still	standing
+dragon tickle accept	tickling the dragon, accepted
+dragon tickle reject	tickling the dragon, refused
+dragon turn	turning around
+dragon turn ccw	turning left
+dragon turn cw	turning right
+dragon walk	walking
+dragon walk start	walking
+dragonnest getin	getting into the nest
+dragonnest getout	getting out of the nest
+dragonnest hatch	hatching from an egg
 dragonnest music	playing music to the dragon's nest
 dragonnest music off	turning off the dragon's nest music
 dragonnest music on	turning on the dragon's nest music
 dragonnest rock	rocking the dragon's nest
 dragonnest rock end	finishing rocking the dragon's nest
 dragonnest rock start	starting to rock the dragon's nest
+dragonnest sleep	sleeping in the nest
+dragonnest sleep start	falling asleep in the nest
+dragonnest sleep stop	waking up in the nest
 dragonnest turn	turning the dragon egg
 dresser armoire close	closing the armoire
 dresser armoire clothes put	putting clothes in the armoire
@@ -3378,6 +3514,7 @@ dryclean receiver	receiving dry cleaning
 dryclean rest	resting with dry cleaning
 dryclean start	starting with dry cleaning
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	carrying a dustpan
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	painting, tilting the head
 easel sell	selling a painting
 easel startpaint	starting to paint
 easel stoppaint	finishing painting
+eat	eating
 eatloop stand	eating, standing
 eclair rarmcarry	carrying an eclair
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	getting thrown out of the dance sphere
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	slipping on the runway, reco
 fashion runwayright walkdown m good	walking down the runway confidently
 fashion runwayright walkdown m slipscramble	slipping on the runway, scrambling up
 fat pose	-
+father time hourglass check	checking the hourglass
+father time hourglass get attention	getting attention with the hourglass
+father time hourglass get attention start	starting to get attention with the hourglass
+father time hourglass get attention stop	finishing getting attention with the hourglass
+father time hourglass transform to toddler	turning into a toddler with the hourglass
 fb bbbbbe	-
 feed homophagus start	starting to feed the cowplant
 feed homophagus stop	finishing feeding the cowplant
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	finishing poking the fire
 fireplace stove light start	lighting the stove fireplace
 fireplace warm butt	warming the backside at the fireplace
 fireplace warm hands	warming the hands at the fireplace
+firework cone light success fullbody	lighting a fireworks cone
+fireworks cone explode	reacting to a fireworks cone exploding
+fireworks cone light success spine overlay	lighting a fireworks cone
+fireworks hanging explode	reacting to a hanging firework exploding
+fireworks hanging light success fullbody	lighting a hanging firework
+fireworks hanging light success spine overlay	lighting a hanging firework
 fish eat chew	eating fish, chewing
 fish eat sloppy	eating fish sloppily
 fish eat start	starting to eat fish
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	starting to make a hot dog
 foodtray server getorder	taking an order
 foodtray server greeting	greeting a customer
 foosball p	playing foosball
+foosball p a	playing foosball
+foosball p b	playing foosball
 foosball p defeat	losing at foosball
 foosball p defeat a	losing at foosball
 foosball p defeat b	losing at foosball
@@ -4227,6 +4379,8 @@ foosball p stop	finishing playing foosball
 foosball p stop a	finishing playing foosball
 foosball p stop b	finishing playing foosball
 foosball p str	playing foosball
+foosball p to a	playing foosball
+foosball p to b	playing foosball
 foosball p victory	winning at foosball
 foosball p victory a	winning at foosball
 foosball p victory b	winning at foosball
@@ -5178,6 +5332,7 @@ hula turn	turning around while hula dancing
 hula turn left	turning left while hula dancing
 hula turn right	turning right while hula dancing
 human statue scare sim	startled by a living statue
+human statue trans pose to	changing pose as a living statue
 hungry	rubbing a hungry stomach
 hungry start	starting to feel hungry
 hydroponic harvest	harvesting a hydroponic plant
@@ -5510,6 +5665,7 @@ idle neutral left look left	waiting, looking left
 idle neutral left look shldr left	waiting, looking over the left shoulder
 idle neutral left roll shoulder	waiting, rolling a shoulder
 idle neutral left roll shoulder bail	waiting, rolling a shoulder, breaking off
+idle neutral left scratch shldr with chin	waiting, scratching a shoulder with the chin
 idle neutral left start	starting to wait, weight on the left foot
 idle neutral lhips breathe a	waiting, hands on hips
 idle neutral lhips breathe a bail	waiting, hands on hips, breaking off
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	meowing
 kynk	-
 l glwm	-
 lamp shade conga line	dancing a conga with a lampshade on the head
@@ -6505,6 +6662,11 @@ mailbox get love letter	getting a love letter from the mailbox
 mailbox getbills	getting bills from the mailbox
 mailbox postcard place	putting a postcard in the mailbox
 mailbox put	putting mail in the mailbox
+make noise make noise	banging a pot with a spoon
+make noise make noise bang ground	banging pots on the floor
+make noise make noise bang pots	banging pots together
+make noise make noise start	starting to bang a pot
+make noise make noise stop	finishing banging a pot
 make over chair get makee	getting a makeover
 make over chair get makee start	sitting down for a makeover
 make over chair get makee stop bad	unhappy with a makeover
@@ -6589,6 +6751,7 @@ male walk were wolf	walking as a werewolf
 male walk young adult	walking casually
 male walk zombie	shambling like a zombie
 market basket carry	carrying a market basket
+market basket deliveree pose	holding a market basket
 market basket grasp	holding a market basket
 market basket grasp iktransjig	holding a market basket
 marryee	getting married
@@ -6758,6 +6921,7 @@ memory lost job sob story	telling a sob story about a lost job
 memory lost job why me	asking why me after losing a job
 memory money cavort	celebrating money, cavorting happily
 memory report card get attention	getting attention for a report card
+memory report card pose	holding a report card
 memory report card read long	reading a report card at length
 memory report card read short	glancing over a report card
 memory report card read start stop	starting and stopping reading a report card
@@ -7184,6 +7348,8 @@ need help look around stop	stopping looking around for help
 neutral face pose	-
 neutral pose sit	sitting still
 neutral pose stand	standing still
+new year toddler appear	appearing as the New Year toddler
+new year toddler tip hat	tipping a hat
 news paper bag newspaper carry	carrying a newspaper from the delivery bag
 news paper bag newspaper get	taking a newspaper from the delivery bag
 newspaper carry	carrying a newspaper
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	starting to talk to self
 npc obsess fan idle talkself stop	stopping talking to self
 npc obsess fan idle talkself whatlifeislike	muttering about what life is like
 npc restaurant host seat	showing someone to a table
+npc santa ho	laughing ho ho ho
 npc sideshow idle	waiting at the sideshow
 npc sideshow levitation begin trick	starting a levitation trick
 npc sideshow levitation high	performing a levitation trick, high
@@ -7633,6 +7800,7 @@ pastrycart server getorder	taking an order at the pastry cart
 pastrycart server greeting	greeting a customer at the pastry cart
 pde cnpnxxc e	-
 pee at high	peeing on something, leg raised high
+pee at low	peeing on something, leg raised low
 pee at start	lifting a leg to pee on something
 pee at stop	finishing peeing on something
 pee at wave	peeing on something, leg waving
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	picking up a perfume bottle
 perlogne display counter perlogne get	taking perfume from the display counter
 perlogne pull out	pulling out a perfume bottle
 perlogne put away	putting away a perfume bottle
+perlogne rack	-
 perlogne spray self	spraying self with perfume
 pet bed house clean	cleaning the pet house
 pet bed house clean end	finishing cleaning the pet house
@@ -7718,9 +7887,20 @@ pet food dish fill	filling the pet food dish
 pet mammal clean cage	cleaning the pet cage
 pet mammal clean cage start	starting to clean the pet cage
 pet mammal clean cage stop	finishing cleaning the pet cage
+pet mammal death	dying
+pet mammal eat	eating
+pet mammal eat start	starting to eat
+pet mammal eat stop	finishing eating
+pet mammal exercise wheel	running on the exercise wheel
+pet mammal exercise wheel start	starting to run on the exercise wheel
+pet mammal exercise wheel stop	finishing running on the exercise wheel
 pet mammal fill food dish	filling the cage's food dish
 pet mammal fill food dish start	starting to fill the cage's food dish
 pet mammal fill food dish stop	finishing filling the cage's food dish
+pet mammal idle breathe	standing
+pet mammal idle squeak	squeaking
+pet mammal locomotion	scurrying around
+pet mammal panic	panicking
 pet mammal play	playing with a small pet
 pet mammal play snuggle	snuggling a small pet
 pet mammal play start	taking a small pet out to play
@@ -8530,6 +8710,15 @@ popn lock student start	starting a pop-and-lock lesson
 popn lock student stop	finishing a pop-and-lock lesson
 popn lock teacher start	starting to teach pop-and-lock
 popn lock teacher stop	finishing teaching pop-and-lock
+poppers carry	carrying a party popper
+poppers grasp	picking up a party popper
+poppers grasp iktransjig	picking up a party popper
+poppers pop in front	popping a party popper in front
+poppers pop in front from carry	popping a party popper in front
+poppers pop over head	popping a party popper overhead
+poppers pop over head from carry	popping a party popper overhead
+poppers pop side	popping a party popper to the side
+poppers pop side from carry	popping a party popper to the side
 port	-
 portrait pose hold in arms	posing for a portrait, holding a toddler
 portrait pose hold left arm	posing for a portrait, holding a baby in the left arm
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	posing for a portrait, holding two babies
 portrait pose hold two babies left	being held for a portrait, on the left
 portrait pose hold two babies right	being held for a portrait, on the right
 portrait pose slot	posing for a portrait
+pose	-
 pose dead	lying dead
 pose neutral sleep	sleeping
 pose neutral stand	standing still
@@ -9474,6 +9664,7 @@ recliner nap start	settling into the recliner for a nap
 recliner nap stop	waking from a nap in the recliner
 refuse strong	refusing firmly
 refuse subtle	refusing politely
+reindeer pet	petting a reindeer
 reject object disagree	refusing, disagreeing
 reject object mental	refusing, not in the mood
 reject object tired	refusing, too tired
@@ -9723,6 +9914,11 @@ sandwich eat trans table	picking up a sandwich at the table
 sandwich ln eat bite half	taking a bite of a sandwich
 sandwich ln eat bite whole	taking a big bite of a sandwich
 sandwich ln eat stop	finishing a sandwich
+santa cookie eat finger anim	eating a Santa cookie
+santa cookie eat table finger anim	eating a Santa cookie at the table
+santa cookie eat table lfingers anim start	eating a Santa cookie at the table
+santa cookie eat table rfingers anim half	eating a Santa cookie at the table
+santa cookie eat table rfingers anim start	eating a Santa cookie at the table
 sated	full and satisfied
 satedstart	leaning back, full
 sauna sit idle	sitting in the sauna
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	servo robot spinning its head
 servo power off	servo robot powering off
 servo power off pose	servo robot switched off
 servo power on	servo robot powering on
+servo repair repairee	being repaired
+servo repair repairee start	being repaired
+servo repair repairee stop	finishing being repaired
 servo repair repairer	repairing the servo robot
 servo repair repairer start	starting to repair the servo robot
 servo repair repairer stop	finishing repairing the servo robot
@@ -10087,6 +10286,7 @@ sit bark start	sitting, starting to bark
 sit bark stop	sitting, stopping barking
 sit bark thrice	sitting, barking three times
 sit bark twice	sitting, barking twice
+sit beg	sitting up and begging
 sit beg start	sitting up to beg
 sit beg stop	stopping begging
 sit behind	sitting down from behind the chair
@@ -10199,6 +10399,7 @@ sit tailswish slow	sitting, swishing tail slowly
 sit tailswish start	sitting, starting to swish tail
 sit tailswish stop	sitting, stopping swishing tail
 sit to crawl	going from sitting to crawling
+sit wag	sitting, wagging the tail
 sit wag fast	sitting, wagging tail fast
 sit wag head tail side	sitting, wagging head and tail side to side
 sit wag pump front legs	sitting, wagging, bouncing front legs
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	reading a crystal ball with flourish
 soc make match maker start	starting to make a match
 soc market basket deliver to child hold pose	holding out a market basket to a child
 soc market basket delivere hold pose	holding a market basket handed over
+soc market basket hold pose	holding a market basket
 soc marriage marriagee exchange rings	exchanging wedding rings
 soc marriage marriagee start	starting the wedding vows
 soc marriage marriager exchange rings	exchanging wedding rings
@@ -11596,10 +11798,15 @@ soc mean insult	insulting someone
 soc mean kickee	being kicked
 soc mean kicker	kicking someone
 soc mean kissmydingbat	making a rude gesture
+soc mistle toe kiss accept kissee	being kissed under the mistletoe, accepting
+soc mistle toe kiss accept kisser	kissing someone under the mistletoe, accepted
+soc mistle toe kiss reject kissee	being kissed under the mistletoe, refusing
+soc mistle toe kiss reject kisser	kissing someone under the mistletoe, turned down
 soc motivate speech motivatee accept	hearing a motivational speech, inspired
 soc motivate speech motivatee reject	hearing a motivational speech, unmoved
 soc motivate speech motivater accept	giving a motivational speech, accepted
 soc motivate speech motivater reject	giving a motivational speech, turned down
+soc nag	nagging someone
 soc nag start	starting to nag someone
 soc nag stop	finishing nagging someone
 soc neat preen other preenee brush left	being groomed, brushed on the left
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	spraying mud off self
 spa mudbath single stand idle	standing in a mud bath
 spa mudbath single standup	standing up in a mud bath
 spaceship return sim	being dropped off by a spaceship
+sparklers carry	carrying a sparkler
+sparklers grasp	picking up a sparkler
+sparklers grasp iktransjig	picking up a sparkler
+sparklers wave big	waving a sparkler in big sweeps
+sparklers wave circles	drawing circles with a sparkler
+sparklers wave dance	dancing with a sparkler
+sparklers wave small	waving a sparkler gently
+sparklers wave stare	staring at a sparkler
+sparklers wave start	starting to wave a sparkler
+sparklers wave start from carry	starting to wave a sparkler
+sparklers wave stop	finishing waving a sparkler
+sparklers wave sway	swaying with a sparkler
 spectral cat appear	materializing out of thin air
 spectral cat disappear	fading away into thin air
 spellbook closed	holding a closed spellbook
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	lying down to stargaze together
 stargaze couples hugger	stargazing, cuddled together
 stargaze couples hugger breathe	stargazing, cuddled together
 stargaze couples hugger start	lying down to stargaze together
+start	-
 starteat stand	starting to eat standing up
 starve	starving
 static charge	crackling with static charge
@@ -13719,6 +13939,7 @@ telescope look stop	stopping looking through the telescope
 telescope start look	starting to look through the telescope
 telltravel ee	listening to a travel story
 telltravel er	telling a travel story
+temp pose	-
 template pilo clothe carry	carrying a pile of clothes
 tent get in	getting into the tent
 tent get out	getting out of the tent
@@ -14137,6 +14358,7 @@ trans static charge locomotion	walking, charged with static
 trans static shock locomotion	walking, getting a static shock
 trans upperbody sitting	shifting the upper body while sitting
 trans upperbody standing	shifting the upper body while standing
+transfer r l	passing something from the right hand to the left
 transform from wolfman	turning back from a werewolf
 transform to witch	turning into a witch
 transform to witch evil	turning into an evil witch
@@ -14958,11 +15180,13 @@ weather control device prolong season	prolonging the season with the weather mac
 weather control device turn off	turning off the weather machine
 weather control device turn on	turning on the weather machine
 wedding cake cut counter	cutting the wedding cake on the counter
+wedding cake cut counter plate pose	cutting the wedding cake on the counter
 wedding cake cut table	cutting the wedding cake on the table
 wedding cake feed fork feedee	being fed wedding cake
 wedding cake feed fork feeder	feeding someone wedding cake
 wedding cake smash face smashee	getting wedding cake smashed in the face
 wedding cake smash face smasher	smashing wedding cake in someone's face
+weddingcake cut table plate pose	cutting the wedding cake on the table
 weeds pull out	pulling weeds
 window look down left end	stopping looking down out the window
 window look down left pose	looking down out the window

@@ -46,6 +46,7 @@ activity table get out	nousee askartelupöydän äärestä
 activity table react	reagoi askartelupöydän ääressä
 adaga	-
 adult shove	tönäisee jotakuta
+adult temper tantrum	saa raivokohtauksen
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	tappelee, potkaisee korkealle
 attack win start	voittaa tappelun
 attack win stop	nousee voitetun tappelun jälkeen
 attraction scope room	etsii huoneesta viehättävää seuraa
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	korjaa sadetinta
 auto sprinkler repair start	alkaa korjata sadetinta
@@ -786,6 +788,16 @@ birds love playwith nuzzle	hellii papukaijoja
 birds love playwith right	leikkii papukaijojen kanssa, kallistuu oikealle
 birds love playwith start	alkaa leikkiä papukaijojen kanssa
 birds love playwith stop	lopettaa leikin papukaijojen kanssa
+birthday horn blow	puhaltaa juhlatorveen
+birthday horn blow stop	lopettaa juhlatorveen puhaltamisen
+birthday horn carry	kantaa juhlatorvea
+birthday horn grasp	ottaa juhlatorven käteen
+birthday horn grasp iktransjig	ottaa juhlatorven käteen
+birthday noisemaker carry	kantaa juhlaräikkää
+birthday noisemaker grasp	ottaa juhlaräikän käteen
+birthday noisemaker grasp iktransjig	ottaa juhlaräikän käteen
+birthday noisemaker spin	pyörittää juhlaräikkää
+birthday noisemaker stop	lopettaa juhlaräikän pyörittämisen
 birthdaycake all	juhlii syntymäpäiväkakun kanssa
 birthdaycake blowout sit	puhaltaa synttärikynttilät, istuu
 birthdaycake blowout stand	puhaltaa synttärikynttilät
@@ -1034,6 +1046,7 @@ buffet restock pro	täydentää noutopöytää taitavasti
 bull get off	nousee pois mekaanisen härän selästä
 bull get on	nousee mekaanisen härän selkään
 bull hi ccw	ratsastaa härällä, pyörii nopeasti
+bull hi cw	ratsastaa härällä, pyörii nopeasti
 bull hi fall l	putoaa nopean härän selästä
 bull hi fall r	putoaa nopean härän selästä
 bull hi med trans	ratsastaa härällä, vauhti hidastuu
@@ -2061,6 +2074,7 @@ chewtoy duck stop	lopettaa leluankan pureskelun
 chewtoy duck swish	pureskelee leluankkaa, huiskii häntää
 chewtoy duck wag	pureskelee leluankkaa, heiluttaa häntää
 chewtoy lick	nuolee purulelua
+chewtoy play	pureskelee purulelua
 chewtoy start	alkaa pureskella purulelua
 chewtoy stop	lopettaa purulelun pureskelun
 chewtoy swish	pureskelee purulelua, huiskii häntää
@@ -2337,6 +2351,7 @@ clown weep big	itkee äänekkäästi
 clown weep small	itkee hiljaa
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	laskee hiilenpalan maahan
 coffee cup coffeetable get	ottaa kahvikupin sohvapöydältä
 coffee cup coffeetable put	laskee kahvikupin sohvapöydälle
 coffee cup counter get	ottaa kahvikupin tiskiltä
@@ -2495,6 +2510,88 @@ computer type send	kirjoittaa, painaa lähetä
 computer whew	nojautuu taaksepäin tietokoneelta, helpottuneena
 consider	harkitsee
 contained pet clean pen	siivoaa lemmikin häkkiä
+contained pet dog chew bone	jyrsii luuta
+contained pet dog chew bone start	alkaa jyrsiä luuta
+contained pet dog chew bone stop	lopettaa luun jyrsimisen
+contained pet dog eat chew	pureskelee ruokaa
+contained pet dog eat sloppy	syö sotkuisesti
+contained pet dog eat start	alkaa syödä
+contained pet dog eat stop	lopettaa syömisen
+contained pet dog fill dish react	reagoi ruokakupin täyttämiseen
+contained pet dog hold carry pose	pidellään sylissä
+contained pet dog hold get in living chair n	pidellään sylissä jonkun istuutuessa
+contained pet dog hold get out living chair n	pidellään sylissä jonkun noustessa
+contained pet dog hold pick up	nostetaan syliin
+contained pet dog hold pick up in hand	nostetaan syliin
+contained pet dog hold put down	lasketaan alas
+contained pet dog hold put down in hand	lasketaan alas
+contained pet dog hold sitted breathe	istuu jonkun sylissä
+contained pet dog hold sitted pet dog	saa silityksiä jonkun sylissä
+contained pet dog idle down bark	makaa, haukkuu
+contained pet dog idle down bark start	makaa, alkaa haukkua
+contained pet dog idle down bark stop	makaa, lopettaa haukkumisen
+contained pet dog idle down breathe	makaa
+contained pet dog idle down breathe pant	makaa, läähättää
+contained pet dog idle down breathe pant start	makaa, alkaa läähättää
+contained pet dog idle down breathe pant stop	makaa, lopettaa läähättämisen
+contained pet dog idle down scratch	makaa, raapii itseään
+contained pet dog idle down whine	makaa, vinkuu
+contained pet dog idle down whine start	makaa, alkaa vinkua
+contained pet dog idle down whine stop	makaa, lopettaa vinkumisen
+contained pet dog idle down yawn	makaa, haukottelee
+contained pet dog idle sit bark	istuu, haukkuu
+contained pet dog idle sit bark start	istuu, alkaa haukkua
+contained pet dog idle sit bark stop	istuu, lopettaa haukkumisen
+contained pet dog idle sit breathe	istuu
+contained pet dog idle sit breathe pant	istuu, läähättää
+contained pet dog idle sit breathe pant start	istuu, alkaa läähättää
+contained pet dog idle sit breathe pant stop	istuu, lopettaa läähättämisen
+contained pet dog idle sit howl	istuu, ulvoo
+contained pet dog idle sit sniff around	istuu, nuuhkii ympärilleen
+contained pet dog idle sit whine	istuu, vinkuu
+contained pet dog idle sit whine start	istuu, alkaa vinkua
+contained pet dog idle sit whine stop	istuu, lopettaa vinkumisen
+contained pet dog idle sit yawn	istuu, haukottelee
+contained pet dog idle stand bark	seisoo, haukkuu
+contained pet dog idle stand bark start	seisoo, alkaa haukkua
+contained pet dog idle stand bark stop	seisoo, lopettaa haukkumisen
+contained pet dog idle stand breathe	seisoo
+contained pet dog idle stand breathe pant	seisoo, läähättää
+contained pet dog idle stand breathe pant start	seisoo, alkaa läähättää
+contained pet dog idle stand breathe pant stop	seisoo, lopettaa läähättämisen
+contained pet dog idle stand howl	seisoo, ulvoo
+contained pet dog idle stand sniff around	seisoo, nuuhkii ympärilleen
+contained pet dog idle stand stretch	seisoo, venyttelee
+contained pet dog idle stand whine	seisoo, vinkuu
+contained pet dog idle stand whine start	seisoo, alkaa vinkua
+contained pet dog idle stand whine stop	seisoo, lopettaa vinkumisen
+contained pet dog pet bed get in	astuu lemmikin petiin
+contained pet dog pet bed get out	astuu pois lemmikin pedistä
+contained pet dog pet bed sleep	nukkuu lemmikin pedissä
+contained pet dog play with hold	pidellään sylissä
+contained pet dog play with pet	saa silityksiä
+contained pet dog play with reject	ei suostu leikkimään
+contained pet dog play with shake	leikkii, sitä heijataan varovasti
+contained pet dog play with snuggle	saa haleja
+contained pet dog play with start	alkaa leikkiä
+contained pet dog play with start in hand	alkaa leikkiä
+contained pet dog play with stop	lopettaa leikkimisen
+contained pet dog play with stop in hand	lopettaa leikkimisen
+contained pet dog play with tickle	saa kutitusta
+contained pet dog poo	kakkaa
+contained pet dog react to stalk	reagoi vaanijaan
+contained pet dog react to stalk start	reagoi vaanijaan
+contained pet dog react to stalk stop	reagoi vaanijaan
+contained pet dog receive treat	ottaa herkun suullaan
+contained pet dog route to bone	menee luun luo
+contained pet dog route to opposite slot	kävelee
+contained pet dog route to slot	kävelee
+contained pet dog trans down sit	nousee makuulta istumaan
+contained pet dog trans down stand	nousee makuulta seisomaan
+contained pet dog trans sit down	käy makuulle istumasta
+contained pet dog trans sit stand	nousee istumasta seisomaan
+contained pet dog trans stand down	käy makuulle seisomasta
+contained pet dog trans stand sit	istuutuu seisomasta
 contained pet fill dish	täyttää häkkilemmikin kupin
 contained pet give treat	antaa häkkilemmikille herkun
 contained pet hold carry pose	pitelee pientä lemmikkiä
@@ -2932,6 +3029,8 @@ df beach swim start	alkaa tanssia uintitanssia
 df beach swim stop	lopettaa uintitanssin
 df country heel outin l	tanssii countrya, kantapää ulos ja sisään
 df country heel outin r	tanssii countrya, kantapää ulos ja sisään
+df country heeltoe x l	tanssii kantritanssia, kanta ja varvas
+df country heeltoe x r	tanssii kantritanssia, kanta ja varvas
 df country lasso circle	tanssii countrya, pyörittää lassoa
 df country scoot l	tanssii countrya, liukuu vasemmalle
 df country scoot r	tanssii countrya, liukuu oikealle
@@ -3200,13 +3299,18 @@ dj booth take request dj	ottaa vastaan kappaletoiveen DJ-kopissa
 dj booth take request requester	toivoo kappaletta DJ:ltä
 dj grab record	tarttuu levyyn
 dj headphones off	ottaa DJ-kuulokkeet pois
+dj headphones on	laittaa DJ-kuulokkeet päähän
 dj idle	odottaa levysoittimien ääressä
+dj idle l	odottaa levysoittimien ääressä
+dj idle r	odottaa levysoittimien ääressä
 dj place record l	laittaa levyn vasemmalle levysoittimelle
 dj place record r	laittaa levyn oikealle levysoittimelle
+dj scratch l	skrätsää levyä vasemmalla
 dj scratch l loopnorm	skrätsää levyä vasemmalla
 dj scratch l loopwild	skrätsää levyä villisti vasemmalla
 dj scratch l start	alkaa skrätsätä levyä vasemmalla
 dj scratch l stop	lopettaa skrätsäämisen vasemmalla
+dj scratch r	skrätsää levyä oikealla
 dj scratch r loopnorm	skrätsää levyä oikealla
 dj scratch r loopwild	skrätsää levyä villisti oikealla
 dj scratch r start	alkaa skrätsätä levyä oikealla
@@ -3281,19 +3385,51 @@ douse collapse	lyyhistyy kastelluksi tultuaan
 douse slump	lysähtää kastelluksi tultuaan
 down pose	makaa
 dr ijgf	-
+dragon burn	syöksee tulta
+dragon burn fx	-
+dragon eat	syö
+dragon feed	ruokkii lohikäärmettä
+dragon fly	lentää
+dragon groom accept	hoitaa lohikäärmettä, se suostuu
+dragon groom reject	hoitaa lohikäärmettä, se ei suostu
+dragon hop	hyppelee
+dragon hop start	hyppelee
 dragon legend listen react	kuuntelee lohikäärmetarua, reagoi
 dragon legend tell	kertoo lohikäärmetarua
 dragon legend tell generic	kertoo lohikäärmetarua
 dragon legend tell interrupt	kertoo lohikäärmetarua, keskeytetään
 dragon legend tell start	alkaa kertoa lohikäärmetarua
 dragon legend tell stop	lopettaa lohikäärmetarun
+dragon lookaround	katselee ympärilleen
+dragon pet getbit	silittää lohikäärmettä, saa puraisun
+dragon pet handonback	pitää kättä lohikäärmeen selällä
+dragon pet pathead	taputtaa lohikäärmeen päätä
+dragon pet scratchchin	rapsuttaa lohikäärmeen leukaa
+dragon pet start	alkaa silittää lohikäärmettä
+dragon pet stop	lopettaa lohikäärmeen silittämisen
+dragon pet strokeback	silittää lohikäärmeen selkää
+dragon scare	säikyttelee jotakuta
 dragon scare react	säikähtää lohikäärmettä
+dragon stand still	seisoo
+dragon tickle accept	kutittaa lohikäärmettä, se suostuu
+dragon tickle reject	kutittaa lohikäärmettä, se ei suostu
+dragon turn	kääntyy ympäri
+dragon turn ccw	kääntyy vasemmalle
+dragon turn cw	kääntyy oikealle
+dragon walk	kävelee
+dragon walk start	kävelee
+dragonnest getin	menee pesään
+dragonnest getout	tulee pesästä
+dragonnest hatch	kuoriutuu munasta
 dragonnest music	soittaa musiikkia lohikäärmeen pesälle
 dragonnest music off	sammuttaa lohikäärmeen pesän musiikin
 dragonnest music on	laittaa lohikäärmeen pesän musiikin päälle
 dragonnest rock	keinuttaa lohikäärmeen pesää
 dragonnest rock end	lopettaa lohikäärmeen pesän keinuttamisen
 dragonnest rock start	alkaa keinuttaa lohikäärmeen pesää
+dragonnest sleep	nukkuu pesässä
+dragonnest sleep start	nukahtaa pesään
+dragonnest sleep stop	herää pesässä
 dragonnest turn	kääntää lohikäärmeen munaa
 dresser armoire close	sulkee vaatekaapin
 dresser armoire clothes put	laittaa vaatteita vaatekaappiin
@@ -3378,6 +3514,7 @@ dryclean receiver	ottaa vastaan kemiallisesti pestyt vaatteet
 dryclean rest	lepää kemiallisesti pestyjen vaatteiden kanssa
 dryclean start	ryhtyy hoitamaan kemiallisesti pestäviä vaatteita
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	kantaa rikkalapiota
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	maalaa, kallistaa päätään
 easel sell	myy maalauksen
 easel startpaint	alkaa maalata
 easel stoppaint	lopettaa maalaamisen
+eat	syö
 eatloop stand	syö seisaaltaan
 eclair rarmcarry	kantaa eclairia
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	sinkoutuu ulos tanssipallosta
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	liukastuu catwalkilla, saa t
 fashion runwayright walkdown m good	kävelee catwalkia pitkin itsevarmasti
 fashion runwayright walkdown m slipscramble	liukastuu catwalkilla, rämpii ylös
 fat pose	-
+father time hourglass check	vilkaisee tiimalasia
+father time hourglass get attention	herättää huomiota tiimalasilla
+father time hourglass get attention start	alkaa herättää huomiota tiimalasilla
+father time hourglass get attention stop	lopettaa huomion herättämisen tiimalasilla
+father time hourglass transform to toddler	muuttuu taaperoksi tiimalasin avulla
 fb bbbbbe	-
 feed homophagus start	alkaa ruokkia lehmäkasvia
 feed homophagus stop	lopettaa lehmäkasvin ruokkimisen
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	lopettaa tulen kohentamisen
 fireplace stove light start	sytyttää kamiinan
 fireplace warm butt	lämmittää takapuoltaan takan ääressä
 fireplace warm hands	lämmittää käsiään takan ääressä
+firework cone light success fullbody	sytyttää ilotulitekartion
+fireworks cone explode	reagoi ilotulitekartion räjähdykseen
+fireworks cone light success spine overlay	sytyttää ilotulitekartion
+fireworks hanging explode	reagoi riippuvan ilotulitteen räjähdykseen
+fireworks hanging light success fullbody	sytyttää riippuvan ilotulitteen
+fireworks hanging light success spine overlay	sytyttää riippuvan ilotulitteen
 fish eat chew	syö kalaa, pureskelee
 fish eat sloppy	syö kalaa sotkuisesti
 fish eat start	alkaa syödä kalaa
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	alkaa valmistaa hodaria
 foodtray server getorder	ottaa tilauksen vastaan
 foodtray server greeting	tervehtii asiakasta
 foosball p	pelaa pöytäfutista
+foosball p a	pelaa pöytäfutista
+foosball p b	pelaa pöytäfutista
 foosball p defeat	häviää pöytäfutiksessa
 foosball p defeat a	häviää pöytäfutiksessa
 foosball p defeat b	häviää pöytäfutiksessa
@@ -4227,6 +4379,8 @@ foosball p stop	lopettaa pöytäfutiksen pelaamisen
 foosball p stop a	lopettaa pöytäfutiksen pelaamisen
 foosball p stop b	lopettaa pöytäfutiksen pelaamisen
 foosball p str	pelaa pöytäfutista
+foosball p to a	pelaa pöytäfutista
+foosball p to b	pelaa pöytäfutista
 foosball p victory	voittaa pöytäfutiksessa
 foosball p victory a	voittaa pöytäfutiksessa
 foosball p victory b	voittaa pöytäfutiksessa
@@ -5178,6 +5332,7 @@ hula turn	kääntyy ympäri hulaa tanssiessaan
 hula turn left	kääntyy vasemmalle hulaa tanssiessaan
 hula turn right	kääntyy oikealle hulaa tanssiessaan
 human statue scare sim	säikähtää elävää patsasta
+human statue trans pose to	vaihtaa asentoa elävänä patsaana
 hungry	hieroo nälkäistä vatsaansa
 hungry start	alkaa tuntea nälkää
 hydroponic harvest	korjaa satoa vesiviljelykasvista
@@ -5510,6 +5665,7 @@ idle neutral left look left	odottaa, katsoo vasemmalle
 idle neutral left look shldr left	odottaa, katsoo vasemman olkansa yli
 idle neutral left roll shoulder	odottaa, pyörittää olkapäätään
 idle neutral left roll shoulder bail	odottaa, pyörittää olkapäätään, keskeyttää
+idle neutral left scratch shldr with chin	odottaa, raapii olkapäätä leuallaan
 idle neutral left start	alkaa odottaa, paino vasemmalla jalalla
 idle neutral lhips breathe a	odottaa kädet lanteilla
 idle neutral lhips breathe a bail	odottaa kädet lanteilla, keskeyttää
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	naukuu
 kynk	-
 l glwm	-
 lamp shade conga line	tanssii letkajenkkaa lampunvarjostin päässä
@@ -6505,6 +6662,11 @@ mailbox get love letter	saa rakkauskirjeen postilaatikosta
 mailbox getbills	hakee laskut postilaatikosta
 mailbox postcard place	laittaa postikortin postilaatikkoon
 mailbox put	laittaa postia postilaatikkoon
+make noise make noise	paukuttaa kattilaa lusikalla
+make noise make noise bang ground	paukuttaa kattiloita lattiaan
+make noise make noise bang pots	paukuttaa kattiloita yhteen
+make noise make noise start	alkaa paukuttaa kattilaa
+make noise make noise stop	lopettaa kattilan paukuttamisen
 make over chair get makee	saa ehostuksen
 make over chair get makee start	istuutuu ehostettavaksi
 make over chair get makee stop bad	on tyytymätön ehostukseen
@@ -6589,6 +6751,7 @@ male walk were wolf	kävelee ihmissutena
 male walk young adult	kävelee rennosti
 male walk zombie	laahustaa kuin zombi
 market basket carry	kantaa ostoskoria
+market basket deliveree pose	pitelee ostoskoria
 market basket grasp	pitelee ostoskoria
 market basket grasp iktransjig	pitelee ostoskoria
 marryee	menee naimisiin
@@ -6758,6 +6921,7 @@ memory lost job sob story	kertoo surullisen tarinan menetetystä työstä
 memory lost job why me	kysyy miksi minä työn menetettyään
 memory money cavort	juhlii rahoja, hyppelee iloisena
 memory report card get attention	saa huomiota todistuksesta
+memory report card pose	pitelee todistusta
 memory report card read long	lukee todistusta pitkään
 memory report card read short	vilkaisee todistusta
 memory report card read start stop	alkaa lukea ja lopettaa todistuksen lukemisen
@@ -7184,6 +7348,8 @@ need help look around stop	lopettaa avun etsimisen katseellaan
 neutral face pose	-
 neutral pose sit	istuu paikallaan
 neutral pose stand	seisoo paikallaan
+new year toddler appear	ilmestyy uudenvuoden taaperona
+new year toddler tip hat	nostaa hattua
 news paper bag newspaper carry	kantaa sanomalehteä jakolaukusta
 news paper bag newspaper get	ottaa sanomalehden jakolaukusta
 newspaper carry	kantaa sanomalehteä
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	alkaa puhua itsekseen
 npc obsess fan idle talkself stop	lopettaa itsekseen puhumisen
 npc obsess fan idle talkself whatlifeislike	mutisee siitä, millaista elämä on
 npc restaurant host seat	ohjaa jonkun pöytään
+npc santa ho	nauraa hohoho
 npc sideshow idle	odottaa sivunäyttämöllä
 npc sideshow levitation begin trick	aloittaa leijutustempun
 npc sideshow levitation high	tekee leijutustempun korkealle
@@ -7633,6 +7800,7 @@ pastrycart server getorder	ottaa tilauksen vastaan leivoskärryllä
 pastrycart server greeting	tervehtii asiakasta leivoskärryllä
 pde cnpnxxc e	-
 pee at high	pissaa jonkin päälle, jalka korkealla
+pee at low	pissaa jotakin vasten, jalka matalalla
 pee at start	nostaa jalkaa pissatakseen jonkin päälle
 pee at stop	lopettaa jonkin päälle pissaamisen
 pee at wave	pissaa jonkin päälle, jalka heiluen
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	ottaa hajuvesipullon käteen
 perlogne display counter perlogne get	ottaa hajuvettä esittelytiskiltä
 perlogne pull out	ottaa esiin hajuvesipullon
 perlogne put away	laittaa hajuvesipullon pois
+perlogne rack	-
 perlogne spray self	suihkuttaa itseensä hajuvettä
 pet bed house clean	siivoaa lemmikkimökkiä
 pet bed house clean end	lopettaa lemmikkimökin siivoamisen
@@ -7718,9 +7887,20 @@ pet food dish fill	täyttää lemmikin ruokakupin
 pet mammal clean cage	siivoaa lemmikin häkkiä
 pet mammal clean cage start	alkaa siivota lemmikin häkkiä
 pet mammal clean cage stop	lopettaa lemmikin häkin siivoamisen
+pet mammal death	kuolee
+pet mammal eat	syö
+pet mammal eat start	alkaa syödä
+pet mammal eat stop	lopettaa syömisen
+pet mammal exercise wheel	juoksee juoksupyörässä
+pet mammal exercise wheel start	alkaa juosta juoksupyörässä
+pet mammal exercise wheel stop	lopettaa juoksupyörässä juoksemisen
 pet mammal fill food dish	täyttää häkin ruokakupin
 pet mammal fill food dish start	alkaa täyttää häkin ruokakuppia
 pet mammal fill food dish stop	lopettaa häkin ruokakupin täyttämisen
+pet mammal idle breathe	seisoo
+pet mammal idle squeak	vikisee
+pet mammal locomotion	vilistää ympäriinsä
+pet mammal panic	panikoi
 pet mammal play	leikkii pienen lemmikin kanssa
 pet mammal play snuggle	hellii pientä lemmikkiä
 pet mammal play start	ottaa pienen lemmikin esiin leikkimään
@@ -8530,6 +8710,15 @@ popn lock student start	aloittaa poppingtunnin
 popn lock student stop	lopettaa poppingtunnin
 popn lock teacher start	alkaa opettaa poppingia
 popn lock teacher stop	lopettaa poppingin opettamisen
+poppers carry	kantaa bilepaukkua
+poppers grasp	ottaa bilepaukun käteen
+poppers grasp iktransjig	ottaa bilepaukun käteen
+poppers pop in front	paukauttaa bilepaukun eteensä
+poppers pop in front from carry	paukauttaa bilepaukun eteensä
+poppers pop over head	paukauttaa bilepaukun pään yllä
+poppers pop over head from carry	paukauttaa bilepaukun pään yllä
+poppers pop side	paukauttaa bilepaukun sivulle
+poppers pop side from carry	paukauttaa bilepaukun sivulle
 port	-
 portrait pose hold in arms	poseeraa muotokuvaa varten, pitelee taaperoa
 portrait pose hold left arm	poseeraa muotokuvaa varten, vauva vasemmalla käsivarrella
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	poseeraa muotokuvaa varten, pitelee kahta vauvaa
 portrait pose hold two babies left	pidellään muotokuvaa varten, vasemmalla
 portrait pose hold two babies right	pidellään muotokuvaa varten, oikealla
 portrait pose slot	poseeraa muotokuvaa varten
+pose	-
 pose dead	makaa kuolleena
 pose neutral sleep	nukkuu
 pose neutral stand	seisoo paikallaan
@@ -9474,6 +9664,7 @@ recliner nap start	asettuu lepotuoliin nokosille
 recliner nap stop	herää nokosilta lepotuolissa
 refuse strong	kieltäytyy jyrkästi
 refuse subtle	kieltäytyy kohteliaasti
+reindeer pet	silittää poroa
 reject object disagree	kieltäytyy, on eri mieltä
 reject object mental	kieltäytyy, ei ole tuulella
 reject object tired	kieltäytyy, liian väsynyt
@@ -9723,6 +9914,11 @@ sandwich eat trans table	ottaa voileivän pöydältä
 sandwich ln eat bite half	haukkaa voileipää
 sandwich ln eat bite whole	haukkaa ison palan voileipää
 sandwich ln eat stop	syö voileivän loppuun
+santa cookie eat finger anim	syö joulupiparin
+santa cookie eat table finger anim	syö joulupiparin pöydässä
+santa cookie eat table lfingers anim start	syö joulupiparin pöydässä
+santa cookie eat table rfingers anim half	syö joulupiparin pöydässä
+santa cookie eat table rfingers anim start	syö joulupiparin pöydässä
 sated	kylläinen ja tyytyväinen
 satedstart	nojautuu taaksepäin kylläisenä
 sauna sit idle	istuu saunassa
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	Servo-robotti pyörittää päätään
 servo power off	Servo-robotti sammuu
 servo power off pose	Servo-robotti pois päältä
 servo power on	Servo-robotti käynnistyy
+servo repair repairee	on korjattavana
+servo repair repairee start	on korjattavana
+servo repair repairee stop	on saatu korjattua
 servo repair repairer	korjaa Servo-robottia
 servo repair repairer start	alkaa korjata Servo-robottia
 servo repair repairer stop	saa Servo-robotin korjattua
@@ -10087,6 +10286,7 @@ sit bark start	istuu, alkaa haukkua
 sit bark stop	istuu, lopettaa haukkumisen
 sit bark thrice	istuu, haukahtaa kolmesti
 sit bark twice	istuu, haukahtaa kahdesti
+sit beg	istuu takajaloillaan kerjäämässä
 sit beg start	nousee istumaan kerjäämään
 sit beg stop	lopettaa kerjäämisen
 sit behind	istuutuu tuolin takaa
@@ -10199,6 +10399,7 @@ sit tailswish slow	istuu, heiluttaa häntäänsä hitaasti
 sit tailswish start	istuu, alkaa heiluttaa häntäänsä
 sit tailswish stop	istuu, lopettaa hännän heiluttamisen
 sit to crawl	siirtyy istumasta konttaamaan
+sit wag	istuu, heiluttaa häntää
 sit wag fast	istuu, heiluttaa häntäänsä nopeasti
 sit wag head tail side	istuu, heiluttaa päätään ja häntäänsä puolelta toiselle
 sit wag pump front legs	istuu, heiluttaa häntää, pomppii etujaloillaan
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	ennustaa kristallipallosta näyttäväs
 soc make match maker start	alkaa etsiä sopivaa paria
 soc market basket deliver to child hold pose	ojentaa torikoria lapselle
 soc market basket delivere hold pose	pitelee ojennettua torikoria
+soc market basket hold pose	pitelee ostoskoria
 soc marriage marriagee exchange rings	vaihtaa vihkisormuksia
 soc marriage marriagee start	aloittaa hääpuheet
 soc marriage marriager exchange rings	vaihtaa vihkisormuksia
@@ -11596,10 +11798,15 @@ soc mean insult	loukkaa jotakuta
 soc mean kickee	saa potkun
 soc mean kicker	potkaisee jotakuta
 soc mean kissmydingbat	tekee rivon eleen
+soc mistle toe kiss accept kissee	saa suudelman mistelinoksan alla, suostuu
+soc mistle toe kiss accept kisser	suutelee jotakuta mistelinoksan alla, hyväksytään
+soc mistle toe kiss reject kissee	saa suudelman mistelinoksan alla, torjuu
+soc mistle toe kiss reject kisser	suutelee jotakuta mistelinoksan alla, torjutaan
 soc motivate speech motivatee accept	kuuntelee kannustuspuhetta, innostuu
 soc motivate speech motivatee reject	kuuntelee kannustuspuhetta, ei liikutu
 soc motivate speech motivater accept	pitää kannustuspuheen, otetaan vastaan
 soc motivate speech motivater reject	pitää kannustuspuheen, torjutaan
+soc nag	nalkuttaa jollekulle
 soc nag start	alkaa nalkuttaa jollekulle
 soc nag stop	lopettaa nalkuttamisen
 soc neat preen other preenee brush left	saa siistimistä, harjataan vasemmalta
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	huuhtelee mudan itsestään
 spa mudbath single stand idle	seisoo mutakylvyssä
 spa mudbath single standup	nousee seisomaan mutakylvyssä
 spaceship return sim	avaruusalus tuo takaisin
+sparklers carry	kantaa tähtisadetikkua
+sparklers grasp	ottaa tähtisadetikun käteen
+sparklers grasp iktransjig	ottaa tähtisadetikun käteen
+sparklers wave big	heiluttaa tähtisadetikkua laajoin liikkein
+sparklers wave circles	piirtää ympyröitä tähtisadetikulla
+sparklers wave dance	tanssii tähtisadetikun kanssa
+sparklers wave small	heiluttaa tähtisadetikkua varovasti
+sparklers wave stare	tuijottaa tähtisadetikkua
+sparklers wave start	alkaa heiluttaa tähtisadetikkua
+sparklers wave start from carry	alkaa heiluttaa tähtisadetikkua
+sparklers wave stop	lopettaa tähtisadetikun heiluttamisen
+sparklers wave sway	keinuu tähtisadetikku kädessä
 spectral cat appear	ilmestyy tyhjästä
 spectral cat disappear	häipyy tyhjyyteen
 spellbook closed	pitelee suljettua loitsukirjaa
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	asettuu makuulle katsomaan tähtiä yhdessä
 stargaze couples hugger	katselee tähtiä, käpertyneinä yhteen
 stargaze couples hugger breathe	katselee tähtiä, käpertyneinä yhteen
 stargaze couples hugger start	asettuu makuulle katsomaan tähtiä yhdessä
+start	-
 starteat stand	alkaa syödä seisaaltaan
 starve	nääntyy nälkään
 static charge	rätisee staattisesta sähköstä
@@ -13719,6 +13939,7 @@ telescope look stop	lopettaa kaukoputkella katsomisen
 telescope start look	alkaa katsoa kaukoputkella
 telltravel ee	kuuntelee matkatarinaa
 telltravel er	kertoo matkatarinaa
+temp pose	-
 template pilo clothe carry	kantaa vaatekasaa
 tent get in	menee telttaan
 tent get out	tulee ulos teltasta
@@ -14137,6 +14358,7 @@ trans static charge locomotion	kävelee staattisen sähkön latautuneena
 trans static shock locomotion	kävelee, saa staattisen sähköiskun
 trans upperbody sitting	liikauttaa ylävartaloaan istuessaan
 trans upperbody standing	liikauttaa ylävartaloaan seistessään
+transfer r l	siirtää jotakin oikeasta kädestä vasempaan
 transform from wolfman	muuttuu takaisin ihmissudesta
 transform to witch	muuttuu noidaksi
 transform to witch evil	muuttuu pahaksi noidaksi
@@ -14958,11 +15180,13 @@ weather control device prolong season	pidentää vuodenaikaa säälaitteella
 weather control device turn off	sammuttaa säälaitteen
 weather control device turn on	käynnistää säälaitteen
 wedding cake cut counter	leikkaa hääkakkua työtasolla
+wedding cake cut counter plate pose	leikkaa hääkakkua työtasolla
 wedding cake cut table	leikkaa hääkakkua pöydällä
 wedding cake feed fork feedee	saa hääkakkua syötettäväksi
 wedding cake feed fork feeder	syöttää jollekulle hääkakkua
 wedding cake smash face smashee	saa hääkakkua kasvoilleen
 wedding cake smash face smasher	painaa hääkakkua jonkun kasvoille
+weddingcake cut table plate pose	leikkaa hääkakkua pöydällä
 weeds pull out	kitkee rikkaruohoja
 window look down left end	lopettaa ikkunasta alas katsomisen
 window look down left pose	katsoo ikkunasta alas

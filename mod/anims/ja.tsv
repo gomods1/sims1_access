@@ -46,6 +46,7 @@ activity table get out	プレイテーブルから立ち上がっている
 activity table react	プレイテーブルで反応している
 adaga	-
 adult shove	誰かを突き飛ばしている
+adult temper tantrum	かんしゃくを起こしている
 ahap	-
 aiaiaha	-
 ak khhhhhhhhhhhhhh	-
@@ -196,6 +197,7 @@ attack topkick	ケンカ中、ハイキックしている
 attack win start	ケンカに勝っている
 attack win stop	ケンカに勝って立ち上がっている
 attraction scope room	部屋を見回して魅力的な相手を探している
+au skel viewer pose	-
 aukk	-
 auto sprinkler repair	スプリンクラーを修理している
 auto sprinkler repair start	スプリンクラーを修理し始める
@@ -786,6 +788,16 @@ birds love playwith nuzzle	ラブバードに頬ずりしている
 birds love playwith right	右に身を乗り出してラブバードと遊んでいる
 birds love playwith start	ラブバードと遊び始める
 birds love playwith stop	ラブバードと遊び終える
+birthday horn blow	パーティーホーンを吹いている
+birthday horn blow stop	パーティーホーンを吹き終える
+birthday horn carry	パーティーホーンを持ち歩いている
+birthday horn grasp	パーティーホーンを手に取っている
+birthday horn grasp iktransjig	パーティーホーンを手に取っている
+birthday noisemaker carry	パーティー用のガラガラを持ち歩いている
+birthday noisemaker grasp	パーティー用のガラガラを手に取っている
+birthday noisemaker grasp iktransjig	パーティー用のガラガラを手に取っている
+birthday noisemaker spin	パーティー用のガラガラを回している
+birthday noisemaker stop	パーティー用のガラガラを回し終える
 birthdaycake all	バースデーケーキでお祝いしている
 birthdaycake blowout sit	座って誕生日のろうそくを吹き消している
 birthdaycake blowout stand	誕生日のろうそくを吹き消している
@@ -1034,6 +1046,7 @@ buffet restock pro	手際よくビュッフェに料理を補充している
 bull get off	ロデオマシーンから降りている
 bull get on	ロデオマシーンに乗っている
 bull hi ccw	高速で回るロデオマシーンに乗っている
+bull hi cw	高速で回るロデオマシーンに乗っている
 bull hi fall l	高速のロデオマシーンから振り落とされている
 bull hi fall r	高速のロデオマシーンから振り落とされている
 bull hi med trans	ロデオマシーンに乗っていて、速度が落ちている
@@ -2061,6 +2074,7 @@ chewtoy duck stop	アヒルのおもちゃを噛み終える
 chewtoy duck swish	しっぽを振りながらアヒルのおもちゃを噛んでいる
 chewtoy duck wag	しっぽを振りながらアヒルのおもちゃを噛んでいる
 chewtoy lick	噛むおもちゃをなめている
+chewtoy play	噛むおもちゃを噛んでいる
 chewtoy start	噛むおもちゃを噛み始める
 chewtoy stop	噛むおもちゃを噛み終える
 chewtoy swish	しっぽを振りながら噛むおもちゃを噛んでいる
@@ -2337,6 +2351,7 @@ clown weep big	大声で泣いている
 clown weep small	静かに泣いている
 cmbvaw	-
 cme fgbi l	-
+coal place on ground	石炭を地面に置いている
 coffee cup coffeetable get	コーヒーテーブルからコーヒーカップを取っている
 coffee cup coffeetable put	コーヒーテーブルにコーヒーカップを置いている
 coffee cup counter get	カウンターからコーヒーカップを取っている
@@ -2495,6 +2510,88 @@ computer type send	タイピングして送信キーを押している
 computer whew	パソコンから身を引いてほっとしている
 consider	考え込んでいる
 contained pet clean pen	ペットのケージを掃除している
+contained pet dog chew bone	骨をかじっている
+contained pet dog chew bone start	骨をかじり始める
+contained pet dog chew bone stop	骨をかじり終える
+contained pet dog eat chew	食べ物を噛んでいる
+contained pet dog eat sloppy	散らかしながら食べている
+contained pet dog eat start	食べ始める
+contained pet dog eat stop	食べ終える
+contained pet dog fill dish react	エサ皿が満たされるのに反応している
+contained pet dog hold carry pose	抱かれている
+contained pet dog hold get in living chair n	座ろうとする人に抱かれている
+contained pet dog hold get out living chair n	立ち上がる人に抱かれている
+contained pet dog hold pick up	抱き上げられている
+contained pet dog hold pick up in hand	抱き上げられている
+contained pet dog hold put down	降ろされている
+contained pet dog hold put down in hand	降ろされている
+contained pet dog hold sitted breathe	誰かのひざの上にいる
+contained pet dog hold sitted pet dog	誰かのひざの上でなでられている
+contained pet dog idle down bark	伏せて吠えている
+contained pet dog idle down bark start	伏せて吠え始める
+contained pet dog idle down bark stop	伏せて吠えるのをやめる
+contained pet dog idle down breathe	伏せている
+contained pet dog idle down breathe pant	伏せてハアハアしている
+contained pet dog idle down breathe pant start	伏せてハアハアし始める
+contained pet dog idle down breathe pant stop	伏せてハアハアするのをやめる
+contained pet dog idle down scratch	伏せて体をかいている
+contained pet dog idle down whine	伏せてクンクン鳴いている
+contained pet dog idle down whine start	伏せてクンクン鳴き始める
+contained pet dog idle down whine stop	伏せてクンクン鳴くのをやめる
+contained pet dog idle down yawn	伏せてあくびしている
+contained pet dog idle sit bark	座って吠えている
+contained pet dog idle sit bark start	座って吠え始める
+contained pet dog idle sit bark stop	座って吠えるのをやめる
+contained pet dog idle sit breathe	座っている
+contained pet dog idle sit breathe pant	座ってハアハアしている
+contained pet dog idle sit breathe pant start	座ってハアハアし始める
+contained pet dog idle sit breathe pant stop	座ってハアハアするのをやめる
+contained pet dog idle sit howl	座って遠吠えしている
+contained pet dog idle sit sniff around	座って辺りのにおいをかいでいる
+contained pet dog idle sit whine	座ってクンクン鳴いている
+contained pet dog idle sit whine start	座ってクンクン鳴き始める
+contained pet dog idle sit whine stop	座ってクンクン鳴くのをやめる
+contained pet dog idle sit yawn	座ってあくびしている
+contained pet dog idle stand bark	立って吠えている
+contained pet dog idle stand bark start	立って吠え始める
+contained pet dog idle stand bark stop	立って吠えるのをやめる
+contained pet dog idle stand breathe	立っている
+contained pet dog idle stand breathe pant	立ってハアハアしている
+contained pet dog idle stand breathe pant start	立ってハアハアし始める
+contained pet dog idle stand breathe pant stop	立ってハアハアするのをやめる
+contained pet dog idle stand howl	立って遠吠えしている
+contained pet dog idle stand sniff around	立って辺りのにおいをかいでいる
+contained pet dog idle stand stretch	立って伸びをしている
+contained pet dog idle stand whine	立ってクンクン鳴いている
+contained pet dog idle stand whine start	立ってクンクン鳴き始める
+contained pet dog idle stand whine stop	立ってクンクン鳴くのをやめる
+contained pet dog pet bed get in	ペットベッドに乗っている
+contained pet dog pet bed get out	ペットベッドから降りている
+contained pet dog pet bed sleep	ペットベッドで眠っている
+contained pet dog play with hold	抱かれている
+contained pet dog play with pet	なでられている
+contained pet dog play with reject	遊ぶのを嫌がっている
+contained pet dog play with shake	優しく揺らされて遊んでいる
+contained pet dog play with snuggle	抱きしめて可愛がられている
+contained pet dog play with start	遊び始める
+contained pet dog play with start in hand	遊び始める
+contained pet dog play with stop	遊び終える
+contained pet dog play with stop in hand	遊び終える
+contained pet dog play with tickle	くすぐられている
+contained pet dog poo	うんちをしている
+contained pet dog react to stalk	忍び寄られて反応している
+contained pet dog react to stalk start	忍び寄られて反応している
+contained pet dog react to stalk stop	忍び寄られて反応している
+contained pet dog receive treat	おやつを口で受け取っている
+contained pet dog route to bone	骨のところへ歩いている
+contained pet dog route to opposite slot	歩いている
+contained pet dog route to slot	歩いている
+contained pet dog trans down sit	伏せた姿勢から起き上がって座っている
+contained pet dog trans down stand	伏せた姿勢から立ち上がっている
+contained pet dog trans sit down	座った姿勢から伏せている
+contained pet dog trans sit stand	座った姿勢から立ち上がっている
+contained pet dog trans stand down	立った姿勢から伏せている
+contained pet dog trans stand sit	立った姿勢から座っている
 contained pet fill dish	ケージのペットのエサ皿を満たしている
 contained pet give treat	ケージのペットにおやつをあげている
 contained pet hold carry pose	小動物を抱いている
@@ -2932,6 +3029,8 @@ df beach swim start	スイムを踊り始める
 df beach swim stop	スイムを踊り終える
 df country heel outin l	カントリーダンスでかかとを出し入れしている
 df country heel outin r	カントリーダンスでかかとを出し入れしている
+df country heeltoe x l	カントリーダンスを踊っている、かかととつま先
+df country heeltoe x r	カントリーダンスを踊っている、かかととつま先
 df country lasso circle	カントリーダンスで投げ縄を回している
 df country scoot l	カントリーダンスで左にステップしている
 df country scoot r	カントリーダンスで右にステップしている
@@ -3200,13 +3299,18 @@ dj booth take request dj	DJブースで曲のリクエストを受けている
 dj booth take request requester	DJに曲をリクエストしている
 dj grab record	レコードをつかんでいる
 dj headphones off	DJ用ヘッドホンを外している
+dj headphones on	DJ用ヘッドホンをつけている
 dj idle	ターンテーブルの前で待っている
+dj idle l	ターンテーブルの前で待っている
+dj idle r	ターンテーブルの前で待っている
 dj place record l	左のターンテーブルにレコードを載せている
 dj place record r	右のターンテーブルにレコードを載せている
+dj scratch l	左のレコードをスクラッチしている
 dj scratch l loopnorm	左のレコードをスクラッチしている
 dj scratch l loopwild	左のレコードを激しくスクラッチしている
 dj scratch l start	左のレコードをスクラッチし始める
 dj scratch l stop	左のレコードをスクラッチし終える
+dj scratch r	右のレコードをスクラッチしている
 dj scratch r loopnorm	右のレコードをスクラッチしている
 dj scratch r loopwild	右のレコードを激しくスクラッチしている
 dj scratch r start	右のレコードをスクラッチし始める
@@ -3281,19 +3385,51 @@ douse collapse	水をかけられて倒れ込んでいる
 douse slump	水をかけられてぐったりしている
 down pose	横になっている
 dr ijgf	-
+dragon burn	火を吐いている
+dragon burn fx	-
+dragon eat	食べている
+dragon feed	ドラゴンにエサをやっている
+dragon fly	飛んでいる
+dragon groom accept	ドラゴンの手入れをしている、受け入れてもらえた
+dragon groom reject	ドラゴンの手入れをしようとして嫌がられている
+dragon hop	ぴょんぴょん跳ねている
+dragon hop start	ぴょんぴょん跳ねている
 dragon legend listen react	ドラゴンの伝説を聞いて反応している
 dragon legend tell	ドラゴンの伝説を語っている
 dragon legend tell generic	ドラゴンの伝説を語っている
 dragon legend tell interrupt	ドラゴンの伝説を語っていて話を遮られている
 dragon legend tell start	ドラゴンの伝説を語り始める
 dragon legend tell stop	ドラゴンの伝説を語り終える
+dragon lookaround	辺りを見回している
+dragon pet getbit	ドラゴンをなでていて噛まれている
+dragon pet handonback	ドラゴンの背中に手を置いている
+dragon pet pathead	ドラゴンの頭をぽんぽんしている
+dragon pet scratchchin	ドラゴンのあごをかいている
+dragon pet start	ドラゴンをなで始める
+dragon pet stop	ドラゴンをなで終える
+dragon pet strokeback	ドラゴンの背中をなでている
+dragon scare	誰かを脅かしている
 dragon scare react	ドラゴンに驚かされている
+dragon stand still	立っている
+dragon tickle accept	ドラゴンをくすぐっている、受け入れてもらえた
+dragon tickle reject	ドラゴンをくすぐろうとして嫌がられている
+dragon turn	振り向いている
+dragon turn ccw	左を向いている
+dragon turn cw	右を向いている
+dragon walk	歩いている
+dragon walk start	歩いている
+dragonnest getin	巣に入っている
+dragonnest getout	巣から出ている
+dragonnest hatch	卵からかえっている
 dragonnest music	ドラゴンの巣に音楽を聞かせている
 dragonnest music off	ドラゴンの巣の音楽を止めている
 dragonnest music on	ドラゴンの巣の音楽をかけている
 dragonnest rock	ドラゴンの巣を揺らしている
 dragonnest rock end	ドラゴンの巣を揺らし終える
 dragonnest rock start	ドラゴンの巣を揺らし始める
+dragonnest sleep	巣の中で眠っている
+dragonnest sleep start	巣の中で眠りに落ちている
+dragonnest sleep stop	巣の中で目を覚ましている
 dragonnest turn	ドラゴンの卵を転がしている
 dresser armoire close	洋服ダンスを閉めている
 dresser armoire clothes put	洋服ダンスに服をしまっている
@@ -3378,6 +3514,7 @@ dryclean receiver	クリーニング品を受け取っている
 dryclean rest	クリーニング品を持って休んでいる
 dryclean start	クリーニング品を扱い始める
 dteuftg	-
+dummy pose to keep seated in viewer	-
 dustpan carry	ちりとりを持ち歩いている
 dzdzdze aezewf	-
 e feeeffdn	-
@@ -3399,11 +3536,13 @@ easel practice painting tilt head	首をかしげながら絵を描いている
 easel sell	絵を売っている
 easel startpaint	絵を描き始める
 easel stoppaint	絵を描き終える
+eat	食べている
 eatloop stand	立って食べている
 eclair rarmcarry	エクレアを持ち歩いている
 eeeee	-
 eepa	-
 eepe	-
+effects standing	-
 egijj ghhjloqpn ed	-
 eiehe lf	-
 electro dance sphere eject in routing slot	ダンススフィアから放り出されている
@@ -3760,6 +3899,11 @@ fashion runwayright walkdown f slipscramble recover	ランウェイで足を滑�
 fashion runwayright walkdown m good	ランウェイを堂々と歩いて戻っている
 fashion runwayright walkdown m slipscramble	ランウェイで足を滑らせ、慌てて起き上がっている
 fat pose	-
+father time hourglass check	砂時計を確認している
+father time hourglass get attention	砂時計で注意を引いている
+father time hourglass get attention start	砂時計で注意を引き始める
+father time hourglass get attention stop	砂時計で注意を引くのをやめる
+father time hourglass transform to toddler	砂時計で幼児に変身している
 fb bbbbbe	-
 feed homophagus start	カウプラントにエサをやり始める
 feed homophagus stop	カウプラントにエサをやり終える
@@ -3948,6 +4092,12 @@ fireplace mantel poke stop	火をつつき終える
 fireplace stove light start	ストーブ型の暖炉に火をつけている
 fireplace warm butt	暖炉でお尻を温めている
 fireplace warm hands	暖炉で手を温めている
+firework cone light success fullbody	円すい形の花火に火をつけている
+fireworks cone explode	円すい形の花火の爆発に反応している
+fireworks cone light success spine overlay	円すい形の花火に火をつけている
+fireworks hanging explode	つり下げ花火の爆発に反応している
+fireworks hanging light success fullbody	つり下げ花火に火をつけている
+fireworks hanging light success spine overlay	つり下げ花火に火をつけている
 fish eat chew	魚を食べて噛んでいる
 fish eat sloppy	魚を汚く食べている
 fish eat start	魚を食べ始める
@@ -4203,6 +4353,8 @@ foodtray server dogburger start	ホットドッグを作り始める
 foodtray server getorder	注文を取っている
 foodtray server greeting	客に挨拶している
 foosball p	テーブルサッカーをしている
+foosball p a	テーブルサッカーをしている
+foosball p b	テーブルサッカーをしている
 foosball p defeat	テーブルサッカーで負けている
 foosball p defeat a	テーブルサッカーで負けている
 foosball p defeat b	テーブルサッカーで負けている
@@ -4227,6 +4379,8 @@ foosball p stop	テーブルサッカーを終える
 foosball p stop a	テーブルサッカーを終える
 foosball p stop b	テーブルサッカーを終える
 foosball p str	テーブルサッカーをしている
+foosball p to a	テーブルサッカーをしている
+foosball p to b	テーブルサッカーをしている
 foosball p victory	テーブルサッカーで勝っている
 foosball p victory a	テーブルサッカーで勝っている
 foosball p victory b	テーブルサッカーで勝っている
@@ -5178,6 +5332,7 @@ hula turn	フラを踊りながら向きを変えている
 hula turn left	フラを踊りながら左を向いている
 hula turn right	フラを踊りながら右を向いている
 human statue scare sim	生きた銅像に驚いている
+human statue trans pose to	生きた銅像としてポーズを変えている
 hungry	空腹のお腹をさすっている
 hungry start	お腹がすき始める
 hydroponic harvest	水耕栽培の植物を収穫している
@@ -5510,6 +5665,7 @@ idle neutral left look left	左を見ながら待っている
 idle neutral left look shldr left	左肩越しに見ながら待っている
 idle neutral left roll shoulder	肩を回しながら待っている
 idle neutral left roll shoulder bail	肩を回すのを切り上げている
+idle neutral left scratch shldr with chin	あごで肩をかきながら待っている
 idle neutral left start	左足に重心をかけて待ち始める
 idle neutral lhips breathe a	腰に手を当てて待っている
 idle neutral lhips breathe a bail	腰に手を当てて待つのを切り上げている
@@ -6187,6 +6343,7 @@ kk cbbbc	-
 kk lmmmmmiiiiiiiiiii	-
 kkkkjb	-
 kkkkofofoffokofffffffffofokkkk z	-
+kvox idle meow k	ニャーと鳴いている
 kynk	-
 l glwm	-
 lamp shade conga line	ランプシェードをかぶってコンガを踊っている
@@ -6505,6 +6662,11 @@ mailbox get love letter	郵便受けからラブレターを取っている
 mailbox getbills	郵便受けから請求書を取っている
 mailbox postcard place	郵便受けに絵はがきを入れている
 mailbox put	郵便受けに郵便物を入れている
+make noise make noise	スプーンで鍋をたたいている
+make noise make noise bang ground	鍋を床に打ちつけている
+make noise make noise bang pots	鍋同士を打ち鳴らしている
+make noise make noise start	鍋をたたき始める
+make noise make noise stop	鍋をたたき終える
 make over chair get makee	イメチェンしてもらっている
 make over chair get makee start	イメチェンしてもらおうと座っている
 make over chair get makee stop bad	イメチェンが気に入らない
@@ -6589,6 +6751,7 @@ male walk were wolf	狼男になって歩いている
 male walk young adult	気楽に歩いている
 male walk zombie	ゾンビのようによろよろ歩いている
 market basket carry	買い物かごを持ち歩いている
+market basket deliveree pose	買い物かごを持っている
 market basket grasp	買い物かごを持っている
 market basket grasp iktransjig	買い物かごを持っている
 marryee	結婚している
@@ -6758,6 +6921,7 @@ memory lost job sob story	失業の身の上話を涙ながらに語っている
 memory lost job why me	失業して「なぜ自分が」と嘆いている
 memory money cavort	お金を手にしてはしゃいでいる
 memory report card get attention	成績表で気を引いている
+memory report card pose	成績表を持っている
 memory report card read long	成績表をじっくり読んでいる
 memory report card read short	成績表にざっと目を通している
 memory report card read start stop	成績表を読み始めたりやめたりしている
@@ -7184,6 +7348,8 @@ need help look around stop	助けを求めて見回すのをやめる
 neutral face pose	-
 neutral pose sit	じっと座っている
 neutral pose stand	じっと立っている
+new year toddler appear	新年の幼児として現れている
+new year toddler tip hat	帽子を軽く上げて挨拶している
 news paper bag newspaper carry	配達かばんの新聞を持ち歩いている
 news paper bag newspaper get	配達かばんから新聞を取り出している
 newspaper carry	新聞を持ち歩いている
@@ -7321,6 +7487,7 @@ npc obsess fan idle talkself start	独り言を言い始める
 npc obsess fan idle talkself stop	独り言をやめる
 npc obsess fan idle talkself whatlifeislike	人生とは何かと独り言をつぶやいている
 npc restaurant host seat	誰かを席に案内している
+npc santa ho	ホッホッホーと笑っている
 npc sideshow idle	見世物小屋で待っている
 npc sideshow levitation begin trick	空中浮遊の手品を始める
 npc sideshow levitation high	空中浮遊の手品を高々と披露している
@@ -7633,6 +7800,7 @@ pastrycart server getorder	お菓子のワゴンで注文を受けている
 pastrycart server greeting	お菓子のワゴンで客にあいさつしている
 pde cnpnxxc e	-
 pee at high	足を高く上げて何かにおしっこをかけている
+pee at low	脚を低く上げて何かにおしっこをしている
 pee at start	何かにおしっこをかけようと足を上げている
 pee at stop	何かにおしっこをかけ終える
 pee at wave	足を揺らしながら何かにおしっこをかけている
@@ -7666,6 +7834,7 @@ perlogne bottle grasp iktransjig	香水の瓶を手に取っている
 perlogne display counter perlogne get	ショーケースから香水を取っている
 perlogne pull out	香水の瓶を取り出している
 perlogne put away	香水の瓶をしまっている
+perlogne rack	-
 perlogne spray self	自分に香水を吹きかけている
 pet bed house clean	ペットハウスを掃除している
 pet bed house clean end	ペットハウスを掃除し終える
@@ -7718,9 +7887,20 @@ pet food dish fill	ペットのエサ皿を満たしている
 pet mammal clean cage	ペットのケージを掃除している
 pet mammal clean cage start	ペットのケージを掃除し始める
 pet mammal clean cage stop	ペットのケージを掃除し終える
+pet mammal death	死にかけている
+pet mammal eat	食べている
+pet mammal eat start	食べ始める
+pet mammal eat stop	食べ終える
+pet mammal exercise wheel	回し車で走っている
+pet mammal exercise wheel start	回し車で走り始める
+pet mammal exercise wheel stop	回し車で走り終える
 pet mammal fill food dish	ケージのエサ入れを満たしている
 pet mammal fill food dish start	ケージのエサ入れを満たし始める
 pet mammal fill food dish stop	ケージのエサ入れを満たし終える
+pet mammal idle breathe	立っている
+pet mammal idle squeak	チューチュー鳴いている
+pet mammal locomotion	ちょこちょこ走り回っている
+pet mammal panic	パニックになっている
 pet mammal play	小動物と遊んでいる
 pet mammal play snuggle	小動物に頬ずりしている
 pet mammal play start	小動物を出して遊ばせている
@@ -8530,6 +8710,15 @@ popn lock student start	ポップ＆ロックのレッスンを始める
 popn lock student stop	ポップ＆ロックのレッスンを終える
 popn lock teacher start	ポップ＆ロックを教え始める
 popn lock teacher stop	ポップ＆ロックを教え終える
+poppers carry	クラッカーを持ち歩いている
+poppers grasp	クラッカーを手に取っている
+poppers grasp iktransjig	クラッカーを手に取っている
+poppers pop in front	クラッカーを前に向けて鳴らしている
+poppers pop in front from carry	クラッカーを前に向けて鳴らしている
+poppers pop over head	頭の上でクラッカーを鳴らしている
+poppers pop over head from carry	頭の上でクラッカーを鳴らしている
+poppers pop side	クラッカーを横に向けて鳴らしている
+poppers pop side from carry	クラッカーを横に向けて鳴らしている
 port	-
 portrait pose hold in arms	幼児を抱いて肖像写真のポーズをとっている
 portrait pose hold left arm	左腕に赤ちゃんを抱いて肖像写真のポーズをとっている
@@ -8538,6 +8727,7 @@ portrait pose hold two babies	赤ちゃんを二人抱いて肖像写真のポ�
 portrait pose hold two babies left	肖像写真のために抱かれている、左側
 portrait pose hold two babies right	肖像写真のために抱かれている、右側
 portrait pose slot	肖像写真のポーズをとっている
+pose	-
 pose dead	死んで横たわっている
 pose neutral sleep	眠っている
 pose neutral stand	じっと立っている
@@ -9474,6 +9664,7 @@ recliner nap start	リクライニングチェアで昼寝しようと体を沈�
 recliner nap stop	リクライニングチェアで昼寝から目覚めている
 refuse strong	きっぱり断っている
 refuse subtle	丁寧に断っている
+reindeer pet	トナカイをなでている
 reject object disagree	断っている、反対
 reject object mental	断っている、気が乗らない
 reject object tired	断っている、疲れすぎ
@@ -9723,6 +9914,11 @@ sandwich eat trans table	テーブルでサンドイッチを手に取ってい�
 sandwich ln eat bite half	サンドイッチをかじっている
 sandwich ln eat bite whole	サンドイッチに大きくかぶりついている
 sandwich ln eat stop	サンドイッチを食べ終える
+santa cookie eat finger anim	サンタ・クッキーを食べている
+santa cookie eat table finger anim	テーブルでサンタ・クッキーを食べている
+santa cookie eat table lfingers anim start	テーブルでサンタ・クッキーを食べている
+santa cookie eat table rfingers anim half	テーブルでサンタ・クッキーを食べている
+santa cookie eat table rfingers anim start	テーブルでサンタ・クッキーを食べている
 sated	お腹いっぱいで満足している
 satedstart	お腹いっぱいで後ろにもたれている
 sauna sit idle	サウナで座っている
@@ -9900,6 +10096,9 @@ servo malfunction head spin overlay	サーボロボットが頭をぐるぐる�
 servo power off	サーボロボットの電源が切れている
 servo power off pose	サーボロボットのスイッチが切れている
 servo power on	サーボロボットの電源が入っている
+servo repair repairee	修理されている
+servo repair repairee start	修理されている
+servo repair repairee stop	修理が終わる
 servo repair repairer	サーボロボットを修理している
 servo repair repairer start	サーボロボットを修理し始める
 servo repair repairer stop	サーボロボットを修理し終える
@@ -10087,6 +10286,7 @@ sit bark start	座って吠え始める
 sit bark stop	座ったまま吠えるのをやめる
 sit bark thrice	座って三回吠えている
 sit bark twice	座って二回吠えている
+sit beg	ちんちんをしておねだりしている
 sit beg start	座っておねだりのポーズをとっている
 sit beg stop	おねだりをやめる
 sit behind	椅子の後ろから座っている
@@ -10199,6 +10399,7 @@ sit tailswish slow	座ってしっぽをゆっくり振っている
 sit tailswish start	座ってしっぽを振り始める
 sit tailswish stop	座ったまましっぽを振るのをやめる
 sit to crawl	座った姿勢からハイハイに移っている
+sit wag	座ってしっぽを振っている
 sit wag fast	座ってしっぽを素早く振っている
 sit wag head tail side	座って頭としっぽを左右に振っている
 sit wag pump front legs	座ってしっぽを振り、前足を弾ませている
@@ -11583,6 +11784,7 @@ soc make match maker read ball expensive	大げさな身振りで水晶玉を読
 soc make match maker start	縁結びを始める
 soc market basket deliver to child hold pose	子どもに買い物かごを差し出している
 soc market basket delivere hold pose	手渡された買い物かごを持っている
+soc market basket hold pose	買い物かごを持っている
 soc marriage marriagee exchange rings	結婚指輪を交換している
 soc marriage marriagee start	結婚の誓いを始める
 soc marriage marriager exchange rings	結婚指輪を交換している
@@ -11596,10 +11798,15 @@ soc mean insult	誰かを侮辱している
 soc mean kickee	蹴られている
 soc mean kicker	誰かを蹴っている
 soc mean kissmydingbat	失礼なしぐさをしている
+soc mistle toe kiss accept kissee	ヤドリギの下でキスされて受け入れている
+soc mistle toe kiss accept kisser	ヤドリギの下で誰かにキスしている、受け入れてもらえた
+soc mistle toe kiss reject kissee	ヤドリギの下でキスされて拒んでいる
+soc mistle toe kiss reject kisser	ヤドリギの下で誰かにキスしようとして拒まれている
 soc motivate speech motivatee accept	励ましのスピーチを聞いて、やる気になっている
 soc motivate speech motivatee reject	励ましのスピーチを聞いても、心を動かされずにいる
 soc motivate speech motivater accept	励ましのスピーチをしている、受け入れてもらえた
 soc motivate speech motivater reject	励ましのスピーチをして拒まれている
+soc nag	誰かに小言を言っている
 soc nag start	誰かに小言を言い始める
 soc nag stop	誰かに小言を言い終える
 soc neat preen other preenee brush left	身だしなみを整えてもらい、左側を払われている
@@ -12924,6 +13131,18 @@ spa mudbath single sprayoff self	体の泥を洗い流している
 spa mudbath single stand idle	泥風呂の中で立っている
 spa mudbath single standup	泥風呂の中で立ち上がっている
 spaceship return sim	宇宙船から降ろされている
+sparklers carry	手持ち花火を持ち歩いている
+sparklers grasp	手持ち花火を手に取っている
+sparklers grasp iktransjig	手持ち花火を手に取っている
+sparklers wave big	手持ち花火を大きく振っている
+sparklers wave circles	手持ち花火で円を描いている
+sparklers wave dance	手持ち花火を持って踊っている
+sparklers wave small	手持ち花火をそっと振っている
+sparklers wave stare	手持ち花火をじっと見つめている
+sparklers wave start	手持ち花火を振り始める
+sparklers wave start from carry	手持ち花火を振り始める
+sparklers wave stop	手持ち花火を振り終える
+sparklers wave sway	手持ち花火を持って体を揺らしている
 spectral cat appear	どこからともなく姿を現している
 spectral cat disappear	すうっと姿を消している
 spellbook closed	閉じた呪文の書を持っている
@@ -13232,6 +13451,7 @@ stargaze couples huggee start	一緒に星空を眺めようと横になって�
 stargaze couples hugger	寄り添って星空を眺めている
 stargaze couples hugger breathe	寄り添って星空を眺めている
 stargaze couples hugger start	一緒に星空を眺めようと横になっている
+start	-
 starteat stand	立ったまま食べ始める
 starve	飢えている
 static charge	静電気でパチパチしている
@@ -13719,6 +13939,7 @@ telescope look stop	望遠鏡をのぞくのをやめる
 telescope start look	望遠鏡をのぞき始める
 telltravel ee	旅行の話を聞いている
 telltravel er	旅行の話をしている
+temp pose	-
 template pilo clothe carry	服の山を運んでいる
 tent get in	テントに入っている
 tent get out	テントから出ている
@@ -14137,6 +14358,7 @@ trans static charge locomotion	静電気を帯びて歩いている
 trans static shock locomotion	歩いていて、静電気でバチッとしている
 trans upperbody sitting	座ったまま上半身を動かしている
 trans upperbody standing	立ったまま上半身を動かしている
+transfer r l	何かを右手から左手に持ち替えている
 transform from wolfman	オオカミ男から元の姿に戻っている
 transform to witch	魔女に変身している
 transform to witch evil	悪い魔女に変身している
@@ -14958,11 +15180,13 @@ weather control device prolong season	天候マシンで季節を長引かせて
 weather control device turn off	天候マシンを止めている
 weather control device turn on	天候マシンを動かしている
 wedding cake cut counter	カウンターでウェディングケーキを切っている
+wedding cake cut counter plate pose	カウンターでウェディングケーキを切っている
 wedding cake cut table	テーブルでウェディングケーキを切っている
 wedding cake feed fork feedee	ウェディングケーキを食べさせてもらっている
 wedding cake feed fork feeder	誰かにウェディングケーキを食べさせている
 wedding cake smash face smashee	顔にウェディングケーキを押しつけられている
 wedding cake smash face smasher	誰かの顔にウェディングケーキを押しつけている
+weddingcake cut table plate pose	テーブルでウェディングケーキを切っている
 weeds pull out	雑草を抜いている
 window look down left end	窓から見下ろすのをやめる
 window look down left pose	窓から見下ろしている
