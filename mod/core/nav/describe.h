@@ -16,6 +16,7 @@ std::vector<std::string> DetailLines(const Item& it, const Group& g, int index);
 // What the game's hover popup says about a live panel item (a need, trait, interest, skill, the
 // job, a house rating...), empty when it has none.
 std::vector<std::string> PanelHelp(const Item& it);
+std::string SignText(const Item& it);  // the zodiac button's popup text, "" for any other item
 std::string GroupSummary(const Group& g);
 // The action of a queue icon with the other Sim it is done with ("Saludar, con Elvira").
 std::string QueuedLabel(const std::string& action);

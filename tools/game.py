@@ -1,7 +1,9 @@
 """Launch, inspect and stop The Sims Legacy Collection during RE sessions.
 
-  python game.py launch [args...]   start through Steam (steam://run/3314060//args/) and print the PID
+  python game.py launch [args...]   start the exe (Steam must be running) and print the PID
   python game.py pid                print the running Sims.exe PID
+  python game.py behind | front     keep the game behind the user's windows while testing (on from the next
+                                    core load; launch turns it on), or stop doing so: run front when done
   python game.py windows            list the game's top-level windows (hwnd, class, title, rect, style)
   python game.py shot [name]        screenshot the game's main window to shots/<name>.png
   python game.py kill               terminate Sims.exe (by PID)
@@ -13,9 +15,9 @@ import os
 import subprocess
 import sys
 import time
+import paths
 
 APP_ID = 3314060
-STEAM_EXE = r"S:\steam\steam.exe"
 EXE_NAME = "Sims.exe"
 SHOT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "shots")
 
@@ -71,20 +73,34 @@ def main_window(pid: int) -> dict | None:
     return max(wins, key=lambda w: w["client"][2] * w["client"][3], default=None)
 
 
+def remember_foreground() -> None:
+    """The mod (dev builds) hands the foreground back to this window once the game takes it."""
+    hwnd = user32.GetForegroundWindow()
+    if hwnd and os.path.exists(os.path.join(paths.MOD_DIR, "dev.txt")):
+        with open(os.path.join(paths.MOD_DIR, "return_focus.txt"), "w") as f:
+            f.write(str(hwnd))
+
+
 def launch(args: list[str]) -> int:
+    """Starts the exe itself. Told its app id, the game does not restart itself through Steam, which
+    would ask the user to confirm the arguments; Steam (which must be running) still counts it."""
     if find_pid():
         print("already running, pid", find_pid())
         return find_pid()
-    url = f"steam://run/{APP_ID}//{' '.join(args)}/" if args else f"steam://rungameid/{APP_ID}"
-    subprocess.Popen([STEAM_EXE, url])
-    deadline = time.time() + 180
+    remember_foreground()
+    open(os.path.join(paths.MOD_DIR, "stay_behind.txt"), "w").close()
+    env = dict(os.environ, SteamAppId=str(APP_ID), SteamGameId=str(APP_ID))
+    game = subprocess.Popen([paths.EXE, *args], cwd=paths.EXE_DIR, env=env,
+                            creationflags=subprocess.DETACHED_PROCESS | subprocess.CREATE_NEW_PROCESS_GROUP)
+    deadline = time.time() + 45
     while time.time() < deadline:
-        pid = find_pid()
-        if pid:
-            print("pid", pid)
-            return pid
-        time.sleep(1)
-    raise SystemExit("Sims.exe did not start within 180 s")
+        if game.poll() is not None:
+            raise SystemExit(f"{EXE_NAME} closed by itself ({game.returncode:#x}): is Steam running and logged in?")
+        if main_window(game.pid):
+            print("pid", game.pid)
+            return game.pid
+        time.sleep(0.5)
+    raise SystemExit(f"{EXE_NAME} (pid {game.pid}) showed no window within 45 s")
 
 
 def capture_window(hwnd: int, cw: int, ch: int) -> bytes:
@@ -134,6 +150,13 @@ def main(argv: list[str]) -> int:
         launch(argv[1:])
     elif cmd == "pid":
         print(find_pid())
+    elif cmd in ("behind", "front"):
+        flag = os.path.join(paths.MOD_DIR, "stay_behind.txt")
+        if cmd == "behind":
+            open(flag, "w").close()
+        elif os.path.exists(flag):
+            os.remove(flag)
+        print(f"the game {'stays behind the other windows' if cmd == 'behind' else 'may come to the front'}")
     elif cmd == "windows":
         pid = find_pid()
         for w in windows_of(pid) if pid else []:

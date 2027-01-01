@@ -18,8 +18,9 @@ import sys
 from collections import defaultdict
 
 import simsfmt
+import paths
 
-GAME = r"S:\steam\steamapps\common\The Sims Legacy Collection"
+GAME = paths.GAME
 # UI text; the live and build panels keep their own strings (the Sim panel tabs are in Live.iff).
 UI_FILES = [GAME + r"\GameData\UIText.iff", GAME + r"\GameData\Live.iff", GAME + r"\GameData\Build.iff"]
 OBJECTS = GAME + r"\GameData\Objects\Objects.far"

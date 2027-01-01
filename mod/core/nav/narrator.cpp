@@ -11,6 +11,7 @@
 #include "../game/lot.h"
 #include "../game/neighborhood.h"
 #include "../game/people.h"
+#include "../game/rooms.h"
 #include "../game/rtti.h"
 #include "../game/simantics.h"
 #include "../game/sounds.h"
@@ -23,6 +24,7 @@
 #include "../util/text.h"
 #include "buffers.h"
 #include "navigator.h"
+#include "room_names.h"
 #include "sim_watch.h"
 #include "world.h"
 
@@ -52,6 +54,7 @@ constexpr ULONGLONG kBurglarStayMs = 5000;
 constexpr ULONGLONG kLotSettleMs = 8000;
 constexpr ULONGLONG kVisitorNameWaitMs = 10000;  // a visitor with no name yet is announced once named
 constexpr ULONGLONG kBillsPollMs = 1000;
+constexpr ULONGLONG kProblemQuietMs = 30000;
 constexpr ULONGLONG kBillsQuietMs = 3000;
 constexpr ULONGLONG kSameLineMs = 5000;  // identical words from different objects
 
@@ -92,6 +95,9 @@ struct State {
     ULONGLONG billsPolled = 0;
     ULONGLONG billsArrivedAt = 0;                 // the last new bill, while its line waits
     std::map<int, bool> potionReady;              // by chemistry set id: its potion was ready
+    std::map<int, std::string> problems;          // by object id: what is broken, leaking or burning
+    std::map<std::string, ULONGLONG> problemSaid;  // by its words: when one was last added
+    bool problemsSeeded = false;
 };
 
 std::map<int, ULONGLONG> g_relationSignAt;  // by neighbor ID: the last + / - balloon over the Sim
@@ -119,6 +125,8 @@ std::vector<std::pair<Ptr, int>> SampleLot() {
     }
     return out;
 }
+
+uintptr_t g_visit = 0;  // LotVisit
 
 bool SampleStillHere() {
     if (g_lotSample.empty()) return false;
@@ -480,6 +488,35 @@ void PollVisitors(const std::vector<int>& family) {
     g.visitorsSeeded = true;
 }
 
+// What breaks, leaks or burns, as it happens: the game has no dialog for it, a sighted player sees
+// the sparks, the water and the flames. Several alike (a fire spreading, a puddle growing) are one
+// line until none has been added for a while.
+void PollProblems(ULONGLONG now) {
+    std::map<int, std::string> problems;
+    for (const game::LotObject& o : game::LotObjects()) {
+        std::string what = world::UrgentProblem(o);
+        if (!what.empty()) problems[o.id] = what;
+    }
+    std::vector<rooms::NamedRoom> named;
+    for (const auto& [id, what] : problems) {
+        if (g.problems.count(id)) continue;
+        ULONGLONG& said = g.problemSaid[what];
+        bool fresh = !said || now - said > kProblemQuietMs;
+        said = now;
+        if (!g.problemsSeeded || !fresh || now - g.lotSince < kLotSettleMs) continue;
+        game::LotObject o;
+        std::string line = what;
+        if (game::GetObject(game::ObjectById(id), &o)) {
+            if (named.empty()) named = rooms::NameRooms(game::LotObjects());
+            std::string room = rooms::NameOf(named, game::RoomAt(o.level, o.x >> 4, o.y >> 4));
+            if (!room.empty()) line += ", " + room;
+        }
+        Announce(line, true);
+    }
+    g.problems = std::move(problems);
+    g.problemsSeeded = true;
+}
+
 // The bills come to the mailbox as objects ("Bills"); a sighted player sees the envelopes, and
 // the repo man comes for furniture when they stay unpaid.
 void PollBills() {
@@ -502,6 +539,7 @@ void PollBills() {
         potions[o.id] = ready;
     }
     g.potionReady = std::move(potions);
+    PollProblems(now);
     bool arrived = false;
     for (int id : bills) arrived |= !g.bills.count(id);
     // They come one by one within seconds: one line once no new one has come for a moment.
@@ -618,7 +656,7 @@ void CycleSocial() {
 int SocialScope() { return CurrentSocial(); }
 
 void SayStatus() {
-    if (!LotViewActive() || !game::LotModule()) {
+    if (!LotVisit()) {  // (a dialog over the lot is no reason not to answer)
         speech::Say(S(Str::NotOnLot));
         return;
     }
@@ -657,6 +695,7 @@ void Tick() {
         g.lot = lot;
     }
     if (lot != g.lot) {  // another lot, or none: nothing seen before applies
+        g_visit++;
         if (lot && g.lot) g_onTrip = false;  // lot to lot: the ride home
         Reset();
         g.lot = lot;
@@ -693,6 +732,8 @@ void Tick() {
     simwatch::Tick();
     FlushRelationSigns();
 }
+
+uintptr_t LotVisit() { return g.lot ? g_visit : 0; }
 
 std::string ShownBalloon(Ptr object) {
     game::ShownBalloon now;

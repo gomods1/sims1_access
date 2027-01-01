@@ -38,24 +38,37 @@ enum class FloorMode {
     ClearRoom,   // take the floor off the whole room (Shift+Ctrl)
 };
 // Floors tiles (x, y = tile coordinates) on the current floor; results as DrawWalls.
-// tilesChanged: how many tiles the game's session held (0 when it made nothing).
-int DrawFloor(Corner fromTile, Corner toTile, FloorMode mode, int* tilesChanged = nullptr);
+// tilesChanged: how many tiles the game's session held (0 when it made nothing). kNoFunds: none of
+// it could be paid; *shortOfMoney: some tiles were left out for it.
+constexpr int kNoFunds = -3;
+int DrawFloor(Corner fromTile, Corner toTile, FloorMode mode, int* tilesChanged = nullptr, bool* shortOfMoney = nullptr);
 
 bool PaperToolActive(); // the current tool is the wallpaper tool
 // Papers (or strips) every wall of a room from inside: the tool is pressed with Shift on the
 // room's tiles in turn until one has a wall it takes. wallSides = the wall sides changed.
-int PaperRoom(const std::vector<Corner>& roomTiles, bool strip, int* wallSides);
+// kNothingBuilt: no wall here; kAlreadySo: the walls already have this paper (strip: none);
+// kNoFunds as DrawFloor.
+constexpr int kAlreadySo = -4;
+int PaperRoom(const std::vector<Corner>& roomTiles, bool strip, int* wallSides, bool* shortOfMoney = nullptr);
 
 bool PoolToolActive();  // the water tool (pools and ponds)
+bool PondToolActive();  // its ponds: two tiles wide at least
 // Digs (or fills in) the rectangle of tiles; tiles = the drag's tile count.
 int DrawPool(Corner fromTile, Corner toTile, bool remove, int* tiles);
 
 // Terrain: 1 the level tool, 2 raise or lower (by the chosen product), 0 none of them.
 int TerrainToolKind();
 // Levels the tiles from `from` to `to` to the height at `from`; cost = the price the tool showed.
+// The terrain tools refuse with their own codes: TerrainErrorText, not PlacementErrorText.
 int LevelTerrain(Corner from, Corner to, int* cost);
-// Raise or lower once at a tile, as a click does.
-int PressTerrain(Corner at);
+// Raises, lowers or plants grass once at a tile, as a click does; `reverse`: the game's Shift+click
+// (lower with the raise tool and back) or, for grass, Ctrl+click (take it away).
+int PressTerrain(Corner at, bool reverse);
+std::string TerrainErrorText(int code);  // STR# 149, in the game's language; "" when unknown
+std::string NoFundsText();               // the game's "Insufficient funds"
+
+// Build mode's Undo and Redo buttons (0 when the panel is not there).
+Ptr UndoButton(bool redo);
 
 // The lot's buildable area: the engine's tile flag 0x20 marks tiles outside it (0x58a660).
 bool CornerBuildable(Corner c);

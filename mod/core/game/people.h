@@ -33,6 +33,7 @@ struct SimAction {
     std::string Spoken() const;  // "Saludar, con Elvira"
 };
 std::vector<SimAction> SimActionList(int neighborId);
+bool ActionIconCancelled(Ptr icon);  // the queue's icon is crossed out: cancelled, winding down
 constexpr int kPlayerActionPriority = 50;  // what the player chose from a menu
 
 // A Sim's job hours as the game's job popup gives them: false when unemployed.
@@ -94,12 +95,16 @@ bool IsMoodMeter(Ptr w);
 struct Relationship {
     int daily = 0;     // -100..100
     int lifetime = 0;  // -100..100
+    // Only from a card (ReadRelationship): its smiley, heart and deep heart, and its arrows.
+    bool isFriend = false, crush = false, love = false;
+    int change = 0;    // -5..5, 0 steady
 };
 Relationship ReadRelationship(Ptr card);
 // How one Sim feels about another, by neighbor ids (the card's values, without the panel).
 bool SimRelationship(int fromId, int toId, Relationship* out);
 
 // Need meters (cWinMotive); the caption is the need's name.
+int MotiveChange(Ptr motive);  // the arrows over the bar: -5 (falling fast) .. 5, 0 steady
 int MotiveValue(Ptr motive);          // -100 (empty) .. 100 (full)
 std::string MotiveHelp(Ptr motive);   // the game's explanation of the need, UTF-8
 

@@ -10,6 +10,7 @@
 
 #include "../game/addresses.h"
 #include "../game/buy.h"
+#include "../game/iff_strings.h"
 #include "../game/lot.h"
 #include "../game/lotgrid.h"
 #include "../game/people.h"
@@ -145,7 +146,7 @@ Lot ReadLot() {
     Lot lot;
     lot.rooms = rooms::NameRooms(game::LotObjects());
     lot.objects = game::LotThings();  // doors and windows too: a door must be findable to be removed
-    lot.hasRef = game::GetObject(game::SelectedSim(), &lot.ref);
+    lot.hasRef = game::SelectedSimHere(&lot.ref);
     return lot;
 }
 
@@ -675,6 +676,24 @@ std::string JoinWithCommas(const std::vector<std::string>& items) {
 
 }  // namespace
 
+// Whom the interactions closed to this kind of Sim are for, as the game's picker words it: the
+// entry of STR# 159 (1 adults, 2 children, 4 dogs, 5 cats, 6 pets, 7 people), -1 when mixed.
+int ReasonFor(game::SimKind kind, const std::vector<game::InteractionEntry>& entries) {
+    bool adults = false, children = false, cats = false, dogs = false;
+    for (const game::InteractionEntry& e : entries) {
+        if (game::KindAllows(kind, e)) continue;
+        adults |= !e.notForAdults;
+        children |= !e.notForChildren;
+        cats |= e.forCats;
+        dogs |= e.forDogs;
+    }
+    bool people = adults || children, pets = cats || dogs;
+    if (people && pets) return -1;
+    if (pets) return cats && dogs ? 6 : dogs ? 4 : 5;
+    if (kind == game::SimKind::Cat || kind == game::SimKind::Dog) return adults && children ? 7 : adults ? 1 : children ? 2 : -1;
+    return kind == game::SimKind::Child ? (adults ? 1 : -1) : (children ? 2 : -1);
+}
+
 // The menu came up empty: the game gives no reason, so the mod reads the object's interaction
 // table and says who its interactions are for, or that the game's own test refused them now.
 std::string WhyNoInteractions(const LotObject& o) {
@@ -689,9 +708,12 @@ std::string WhyNoInteractions(const LotObject& o) {
         if (std::find(list.begin(), list.end(), e.name) == list.end()) list.push_back(e.name);
     }
     std::string line = S(Str::NoInteractions);
-    if (!excluded.empty())
-        line += ". " + util::Format(S(kind == game::SimKind::Child ? Str::OnlyForAdults : Str::OnlyForChildren),
-                                    JoinWithCommas(excluded).c_str());
+    if (!excluded.empty()) {  // for whom they are, in the game's own sentence (UIText STR# 159)
+        int reason = ReasonFor(kind, entries);
+        std::string sentence = reason < 0 ? "" : util::CleanForSpeech(game::GameDataString("UIText.iff", 159, reason));
+        while (!sentence.empty() && (sentence.back() == '.' || sentence.back() == ' ')) sentence.pop_back();
+        if (!sentence.empty()) line += ". " + sentence + ": " + JoinWithCommas(excluded);
+    }
     if (!refused.empty())
         line += ". " + util::Format(S(Str::NotAvailableNow), JoinWithCommas(refused).c_str());
     Log("no interactions for #%d: %s", o.id, line.c_str());
@@ -716,9 +738,7 @@ void WalkToFocus() {
     if (!OnLot()) return;
     for (const LotObject& o : game::LotThings()) {
         if (o.id != g_focusId) continue;
-        ChooseInNextMenu(0);  // the floor's menu: "Ir a este punto"
-        if (game::WalkTo(o.x, o.y, 512, 384)) speech::Say(S(Str::WalkingThere));
-        else speech::Say(S(Str::CannotWalk));
+        WalkToSpot(o.x, o.y);
         return;
     }
     speech::Say(S(Str::NoObjects));
@@ -727,8 +747,18 @@ void WalkToFocus() {
 void WalkToSpot(int worldX, int worldY) {
     if (!OnLot()) return;
     ChooseInNextMenu(0);  // the floor's menu: "Ir a este punto"
-    if (game::WalkTo(worldX, worldY, 512, 384)) speech::Say(S(Str::WalkingThere));
+    ULONGLONG before = GetTickCount64();
+    bool sent = game::WalkTo(worldX, worldY, 512, 384);
+    // A spot the game refuses (something stands on it, a closed room) opens no menu.
+    if (sent && PieMenuSeenSince(before)) speech::Say(S(Str::WalkingThere));
     else speech::Say(S(Str::CannotWalk));
+}
+
+std::string UrgentProblem(const LotObject& o) {
+    if (o.person) return "";
+    std::string internal = game::ObjectInternalName(o);
+    if (internal == "Fire" || NamedLike(internal, "Flood - ")) return DisplayName(o);
+    return game::ObjectBroken(o.object) ? DisplayName(o) + ", " + S(Str::ConditionBroken) : "";
 }
 
 std::string PotionState(game::Ptr object) {

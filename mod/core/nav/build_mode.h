@@ -15,6 +15,7 @@
 //   PageUp / PageDown                  the floor above / below
 //   Insert                             build that room with its north-west corner here
 //   Home                               back to the selected Sim
+//   Ctrl+Z / Ctrl+Y                    undo / redo (anywhere in build mode)
 //   R                                  where the cursor is, in full (details buffer: every part)
 //   Escape                             leave the cursor (back to the build panel)
 // With the floor tool the cursor is on tiles: Enter floors the rectangle from the start (or the
@@ -36,6 +37,10 @@ bool PaperCursor();     // the wallpaper tool: Enter papers the room under the c
 bool PoolCursor();      // the water tool: Enter digs a pool on the rectangle, Ctrl+Enter fills it in
 bool TerrainCursor();   // terrain: Enter levels from the start (level tool) or raises/lowers once
 bool Begin(uintptr_t productButton);  // Enter on a style: start when the wall tool is active
+// Ctrl+Z / Ctrl+Y: the panel's Undo and Redo, with the money they move; false outside build mode.
+bool Undo(bool redo);
+bool UndoButtonPressed(uintptr_t button);  // Enter on those buttons: the same
+bool SaysMoney();       // an undo is saying its own money (the narrator keeps quiet)
 
 void Move(int dx, int dy);
 void MarkStart();

@@ -210,7 +210,7 @@ bool BuildCursorKey(WPARAM vk, bool shift, bool ctrl) {
     case VK_HOME: b::Home(); return true;
     case 'R': if (ctrl) return false; g_swallowChar = 'r'; b::Repeat(); return true;
     case VK_ESCAPE: g_swallowChar = 0x1b; b::End(); return true;
-    case VK_F1: if (!ctrl || shift) return false; speech::Say(std::string(S(b::TerrainCursor() ? Str::KeysTerrainCursor : b::PoolCursor() ? Str::KeysPoolCursor : b::PaperCursor() ? Str::KeysPaperCursor : b::FloorCursor() ? Str::KeysFloorCursor : Str::KeysBuildCursor)) + " " + S(Str::KeysRoomJump) + " " + S(Str::KeysFloorChange) + " " + S(Str::KeysLayoutHint) + " " + S(Str::KeysCuesHint)); return true;
+    case VK_F1: if (!ctrl || shift) return false; speech::Say(std::string(S(b::TerrainCursor() ? Str::KeysTerrainCursor : b::PoolCursor() ? Str::KeysPoolCursor : b::PaperCursor() ? Str::KeysPaperCursor : b::FloorCursor() ? Str::KeysFloorCursor : Str::KeysBuildCursor)) + " " + (b::TerrainCursor() ? std::string(S(Str::KeysTerrainReverse)) + " " : "") + S(Str::KeysRoomJump) + " " + S(Str::KeysFloorChange) + " " + S(Str::KeysUndo) + " " + S(Str::KeysLayoutHint) + " " + S(Str::KeysCuesHint)); return true;
     }
     return false;
 }
@@ -291,6 +291,10 @@ bool Dispatch(WPARAM vk, bool shift, bool ctrl) {
         if (!ctrl) return false;
         g_swallowChar = vk;  // a posted digit still makes its character (a game speed key)
         nav::camera::SelectSim((int)vk - '1', shift);  // Ctrl+Shift: the Sim's card
+        return true;
+    case 'Z': case 'Y':  // Ctrl+Z / Ctrl+Y: build mode's undo and redo (in a text field, the game's)
+        if (!ctrl || shift || typing || !nav::build::Undo(vk == 'Y')) return false;
+        g_swallowChar = vk == 'Z' ? 'z' : 'y';
         return true;
     case 'H':  // Ctrl+H: the help system's waiting tip
         if (!ctrl || shift) return false;
@@ -394,7 +398,7 @@ bool Dispatch(WPARAM vk, bool shift, bool ctrl) {
     case 'R':
         if (typing || shift) return false;
         g_swallowChar = 'r';
-        if (ctrl && nav::LotViewActive() && game::InBuyTool()) {
+        if (ctrl && nav::LotViewActive() && game::BuyCatalogShown()) {
             nav::CycleRoomFilter();
             return true;
         }
@@ -403,6 +407,12 @@ bool Dispatch(WPARAM vk, bool shift, bool ctrl) {
     default:
         return false;
     }
+}
+
+// Keys that move the focus or a review cursor: their answer cuts off what is being said.
+bool MovesCursor(WPARAM vk) {
+    return vk == VK_UP || vk == VK_DOWN || vk == VK_LEFT || vk == VK_RIGHT || vk == VK_HOME || vk == VK_END ||
+           vk == VK_TAB || vk == VK_PRIOR || vk == VK_NEXT || vk == VK_OEM_COMMA || vk == VK_OEM_PERIOD || vk == VK_BACK;
 }
 
 }  // namespace
@@ -415,6 +425,7 @@ bool OnKeyDown(WPARAM vk, LPARAM lp) {
         if (g_synthetic) g_syntheticDown[vk] = true;
         return false;
     }
+    speech::Reply reply(MovesCursor(vk));
     if (vk == VK_BACK) {
         if (nav::FindActive()) {
             nav::FindErase();
@@ -439,7 +450,7 @@ bool OnKeyDown(WPARAM vk, LPARAM lp) {
     }
     bool ctrl = Held(VK_CONTROL);
     bool ctrlKey = vk == VK_PRIOR || vk == VK_NEXT || vk == VK_RETURN || vk == VK_F1 || vk == VK_UP ||
-                   vk == VK_DOWN || vk == VK_LEFT || vk == VK_RIGHT || (vk >= '1' && vk <= '9') || vk == 'F' || vk == 'H' || vk == 'E' || vk == 'N' || vk == 'T' || vk == 'L' || vk == 'R' || vk == 'M' || vk == VK_DELETE ||
+                   vk == VK_DOWN || vk == VK_LEFT || vk == VK_RIGHT || (vk >= '1' && vk <= '9') || vk == 'F' || vk == 'H' || vk == 'E' || vk == 'N' || vk == 'T' || vk == 'L' || vk == 'R' || vk == 'M' || vk == 'Z' || vk == 'Y' || vk == VK_DELETE ||
                    ((vk == 'C' || vk == 'V' || vk == 'S' || vk == 'A') && Held(VK_SHIFT));  // the mod's Ctrl combinations
     if (Held(VK_MENU) || (ctrl && !ctrlKey)) {
         LogVerbose("key 0x%02x left to the game: %s held", (unsigned)vk, ctrl ? "Ctrl" : "Alt");
@@ -469,7 +480,14 @@ bool OnChar(WPARAM ch) {
     g_swallowChar = 0;
     if (swallow) return true;
     if (nav::FindActive()) {
+        speech::Reply reply;  // the best match so far takes the focus
         nav::FindChar(ch);
+        return true;
+    }
+    // Caps Lock on, nothing being typed: the game's letter keys (P pauses) only know the small
+    // letters, and nobody tells a blind player why they stopped working.
+    if (ch >= 'A' && ch <= 'Z' && !nav::TextEntryActive() && !Held(VK_SHIFT) && (GetKeyState(VK_CAPITAL) & 1)) {
+        PostMessageA(FindWindowA("Gonzo", nullptr), WM_CHAR, ch - 'A' + 'a', 1);
         return true;
     }
     nav::text::OnChar(ch);
@@ -479,6 +497,7 @@ bool OnChar(WPARAM ch) {
 bool g_swallowSysChar = false;
 
 bool OnSysKeyDown(WPARAM vk, LPARAM) {
+    speech::Reply reply;
     // Alt+arrows: the map's or placing's cursor through a wall (the plain arrows stop at walls).
     if (vk == VK_UP || vk == VK_DOWN || vk == VK_LEFT || vk == VK_RIGHT) {
         bool placing = nav::LotViewActive() && nav::buy::Placing() && !nav::TextEntryActive();

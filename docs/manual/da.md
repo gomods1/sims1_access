@@ -203,6 +203,8 @@ F2 åbner Købefunktion. Katalogets kategorier er faner, og dets produkter er kn
 | Venstre pil, Højre pil | Katalogets forrige eller næste side; op og ned går produkt for produkt. |
 | Enter på et produkt | Begynder at placere det. |
 
+F2 igen i købetilstand sorterer kataloget efter rum, og endnu en gang efter type.
+
 ### Placér et objekt
 
 Mens du holder et objekt, har modden allerede fundet de steder, hvor det kan stå **og kan bruges** (spillets placeringstjek, rummets mure og døre, den plads Simmerne skal bruge for at bruge det). Stedet siger sit rum, hvad det står ved siden af, og hvilken vej det vender.
@@ -258,6 +260,7 @@ Enter på en stil af mur eller hegn starter byggemarkøren ved den valgte Sim. D
 | Side op, Side ned | Etagen ovenover eller nedenunder. |
 | Home | Tilbage til den valgte Sim. |
 | R | Alt: den frie plads i hver retning, rummet. |
+| Kontrol+Z, Kontrol+Y | Fortryder eller gentager den seneste ændring, overalt i byggetilstand; pengene siges. |
 | Escape | Forlader markøren. |
 
 Før der bygges, tjekker modden de nye mure. Hvis de ville spærre en Sim inde, afskære et objekt, lukke en dør eller afskære en del af grunden, siger den det, og et andet tryk på Enter bygger alligevel.
@@ -272,6 +275,8 @@ Hvert af disse værktøjer har den samme markør på felter (piletasterne, Skift
 - **Terræn**: jævner fra et markeret felt til markøren, eller hæver og sænker jorden.
 
 **Græs** bruger samme markør: Enter maler feltet under den.
+
+**Damme** er bassinværktøjets anden stil, mindst to felter brede. Med værktøjerne, der hæver og sænker jorden, gør Kontrol+Enter eller Delete det modsatte. Vælger du en anden stil, bliver markøren, hvor den var.
 
 ### Døre, vinduer og trapper
 

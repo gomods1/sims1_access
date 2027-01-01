@@ -203,6 +203,8 @@ F2 åpner Kjøpemodus. Katalogens kategorier er faner og produktene er knapper: 
 | Venstre pil, Høyre pil | Katalogens forrige eller neste side; opp og ned går produkt for produkt. |
 | Enter på et produkt | Begynner å plassere det. |
 
+F2 en gang til i kjøpemodus sorterer katalogen etter rom, og enda en gang etter type.
+
 ### Plassere et objekt
 
 Mens du holder et objekt, har modden allerede funnet stedene der det får plass **og kan brukes** (spillets plasseringssjekk, rommets vegger og dører, plassen simmene trenger for å bruke det). Stedet sier rommet sitt, hva det står ved siden av og hvilken vei det vender.
@@ -258,6 +260,7 @@ Enter på en stil av vegg eller gjerde starter byggmarkøren ved den valgte simm
 | Side opp, Side ned | Etasjen over eller under. |
 | Home | Tilbake til den valgte simmen. |
 | R | Alt: den frie plassen i hver retning, rommet. |
+| Kontroll+Z, Kontroll+Y | Angrer eller gjør om den siste endringen, overalt i byggemodus; pengene sies. |
 | Escape | Forlater markøren. |
 
 Før noe bygges, sjekker modden de nye veggene. Hvis de ville stenge inne en sim, skjære av et objekt, stenge en dør eller stenge av en del av tomten, sier den det, og en andre Enter bygger likevel.
@@ -272,6 +275,8 @@ Hvert av disse verktøyene har den samme markøren på ruter (piltastene, Skift 
 - **Terreng**: jevner ut fra en merket rute til markøren, eller hever og senker bakken.
 
 **Gress** bruker samme markør: Enter maler ruten under den.
+
+**Dammer** er bassengverktøyets andre stil, minst to ruter brede. Med verktøyene som hever og senker bakken, gjør Kontroll+Enter eller Delete det motsatte. Velger du en annen stil, blir markøren der den var.
 
 ### Dører, vinduer og trapper
 

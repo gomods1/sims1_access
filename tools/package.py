@@ -21,11 +21,12 @@ import subprocess
 import sys
 import zipfile
 from pathlib import Path
+import paths
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "mod" / "out"
 # The release workflow downloads Prism and sets PRISM (mod\build.bat reads it too).
-PRISM = Path(os.environ.get("PRISM", r"C:\Users\Nitropc\code\libs\prism\prism-windows-x64"))
+PRISM = Path(paths.PRISM)
 INSTALLER = ROOT.parent / "installer"
 
 FILES = [  # (source, path in the zip)

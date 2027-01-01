@@ -18,6 +18,7 @@ std::deque<std::string> g_queue;
 HANDLE g_wake = nullptr;
 HANDLE g_thread = nullptr;
 volatile bool g_running = false;
+bool g_reply = false;  // the next line answers a movement key: it interrupts
 HANDLE g_pipe = INVALID_HANDLE_VALUE;
 ULONGLONG g_lastLaunch = 0;
 
@@ -79,15 +80,17 @@ DWORD WINAPI Worker(void*) {
             {
                 std::lock_guard<std::mutex> lk(g_lock);
                 if (g_queue.empty()) break;
-                line = g_queue.front();
+                line = std::move(g_queue.front());
+                g_queue.pop_front();
             }
             if (!WriteLine(line) && !WriteLine(line)) {
-                Sleep(500);  // host missing; keep the line and retry later
+                {  // host missing; keep the line and retry later
+                    std::lock_guard<std::mutex> lk(g_lock);
+                    g_queue.push_front(std::move(line));
+                }
+                Sleep(500);
                 if (!g_running) break;
-                continue;
             }
-            std::lock_guard<std::mutex> lk(g_lock);
-            if (!g_queue.empty()) g_queue.pop_front();
         }
     }
     if (g_pipe != INVALID_HANDLE_VALUE) CloseHandle(g_pipe);
@@ -124,11 +127,28 @@ void Stop() {
     g_thread = g_wake = nullptr;
 }
 
+Reply::Reply(bool on) { g_reply = on; }
+Reply::~Reply() { g_reply = false; }
+
 void Say(const std::string& utf8, bool interrupt) {
     std::string text = util::SpokenMoney(util::CleanForSpeech(utf8));
     if (text.empty()) return;
     Log("Spoke: %s", text.c_str());
+    if (g_reply) {
+        g_reply = false;
+        interrupt = true;
+    }
+    if (interrupt) {  // what was not even handed over yet would only be cut off
+        std::lock_guard<std::mutex> lk(g_lock);
+        for (size_t i = g_queue.size(); i-- > 0;)
+            if (g_queue[i].rfind("say ", 0) == 0) g_queue.erase(g_queue.begin() + i);
+    }
     Enqueue(std::string("say ") + (interrupt ? "1 " : "0 ") + text + "\n");
+}
+
+void SayEvent(const std::string& utf8) {
+    g_reply = false;
+    Say(utf8);
 }
 
 void Silence() { Enqueue("stop\n"); }

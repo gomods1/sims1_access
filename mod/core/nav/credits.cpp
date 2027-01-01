@@ -40,7 +40,7 @@ bool OnScreen(game::Ptr root) {
     g_seen = root;
     std::vector<std::string> lines = CreditLines();
     Log("credits: %d lines", (int)lines.size());
-    buffers::SetDetails(lines);
+    buffers::SetDetails(lines, 0);
     return true;
 }
 

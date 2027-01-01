@@ -24,6 +24,7 @@ constexpr Va kSimsApp = 0xa63570;         // cSimsApp*: + 0xc4 CPState*, whose +
 namespace catalog {
 constexpr int kState = 0xc4;
 constexpr int kCatalog = 0x70;
+constexpr int kSort = 0xb8;               // CPState: which catalog the pages show (game::CatalogSort)
 constexpr int kProducts = 0x04;           // Catalog: std::vector<Product*> (begin, end)
 constexpr int kProductName = 0x04;        // Product: std::string, in the game's language
 constexpr int kProductType = 0x40;        // Product: object type record (resFile at +0)
@@ -221,6 +222,8 @@ constexpr int kKind = 0x3c;           // int: 1 = an object (the catalog's page 
                                       // and its category checks 0x536a40.. test it first)
 constexpr int kObjdRoomFlagsByte = 0x4e;  // OBJD field 39: the buy catalog shows only objects with
                                           // room flags (0x536a40, in both of its sort modes)
+// The same for the other catalogs (catalog::kSort 2..6): downtown, vacation, community, studio, magic.
+constexpr int kObjdLotFlags[] = {0xbe, 0xc2, 0xc6, 0xce, 0xd0};
 }  // namespace product
 constexpr int kProductButtonProduct = 0x1e0;  // ProductButton: Product*
 // CPState ([kSimsApp] + catalog::kState): the buy panel's state. SelectProduct(-1, 0) is what the
@@ -258,6 +261,11 @@ constexpr int kSession = 0x5c;       // the drag session
 constexpr int kSessionValid = 0xe024;  // u8: it holds segments
 constexpr int kMode = 0x6c;          // int: 0 draw, 1 delete, 2 room
 }  // namespace walltool
+// cTool, every build tool's base: what the drag so far costs (added by 0x590190, tested against the
+// funds by 0x58fb10, paid and cleared by 0x58fd40).
+namespace tool {
+constexpr int kRunningCost = 0x20;
+}  // namespace tool
 // cNewFloorTool: the same mouse handlers, on tiles (1/16 tile view coordinates, tile = v >> 4).
 // Slot 8 reads GetKeyState: Ctrl = remove (1), Shift = fill the room (2), both = clear the room
 // (3). The session at +0x30 lists changed tiles (0x3c-byte entries at +0x24..+0x28); slot 11
@@ -272,6 +280,7 @@ constexpr Va kUp = 0x58a7d0;
 constexpr int kSession = 0x30;
 constexpr int kSessionFirst = 0x24;
 constexpr int kSessionLast = 0x28;
+constexpr int kNoFunds = 0x3e;       // u8: a tile of the drag could not be paid for, and was left out (0x5896bc)
 }  // namespace floortool
 // cNewWallpaperTool: mouse down papers the wall on the top or left edge (view) of the tile under
 // the mouse (0x65a720 picks it; both walled: the screen position decides; none: error 6). Shift =
@@ -286,8 +295,9 @@ constexpr int kSession = 0x30;
 constexpr int kSessionFirst = 0x24;
 constexpr int kSessionLast = 0x28;
 constexpr int kEntrySize = 0x34;
+constexpr int kSessionNoFunds = 0x40;  // u8: a wall side could not be paid for, and was left out (0x69ea5a)
 }  // namespace papertool
-// cPoolTool (the water tool's pools and ponds; ground floor only): down (slot 8) starts the drag
+// cPoolTool (the water tool's pools; ground floor only): down (slot 8) starts the drag
 // and runs the drag slot (10) itself, up (11) commits when +0x58 is set (slot 22, "over the lot",
 // sets it) and the drag holds tiles (+0x48 count). +0x2c = 1 removes (slot 22 sets it from Ctrl
 // through GetAsyncKeyState).
@@ -302,6 +312,15 @@ constexpr int kRemoveMode = 0x2c;
 constexpr int kTiles = 0x48;
 constexpr int kOverLot = 0x58;
 }  // namespace pooltool
+// cWaterTool (the water tool's ponds): as the pool tool, but its rectangle reaches one tile past the
+// drag's end (the brush at 0xa51147/8 is 1, 1: a click digs 2 by 2) and the up runs the drag itself.
+namespace watertool {
+constexpr Va kDown = 0x63cc30;
+constexpr Va kDrag = 0x63cfa0;
+constexpr Va kUp = 0x63d690;
+constexpr int kError = 0x38;         // STR# 137, as the build tools' message
+constexpr int kOverLot = 0x4c;
+}  // namespace watertool
 // Terrain tools. cLevelDirtTool (level): down 0x658540 keeps the start in the globals 0xa6caf4/8,
 // drag 0x658600 the end in 0xa6caec/f0 and the price at +0x30 (+0x38 = 6: not enough money), up
 // 0x658940 flattens the rectangle to the height at the start; all only while +0x2c is 0.
@@ -312,7 +331,7 @@ constexpr Va kLevelDown = 0x658540;
 constexpr Va kLevelDrag = 0x658600;
 constexpr Va kLevelUp = 0x658940;
 constexpr int kLevelCost = 0x30;
-constexpr int kLevelError = 0x38;
+constexpr int kLevelError = 0x38;      // both tools: why not, 0 none; shown by 0x657de0 from STR# 149
 constexpr Va kAltDown = 0x656580;
 constexpr Va kAltUp = 0x657960;
 constexpr Va kGrassDown = 0x65bae0;  // cGrassTool: paints the tile on the down; its up does nothing
@@ -579,7 +598,13 @@ constexpr int kNeighborId = 0x1e0; // int
 namespace motive {
 constexpr int kValue = 0x1e0;      // int -100..100
 constexpr int kHelp = 0x20c;       // std::string, the game's explanation of the need
+constexpr int kArrows = 0x224;     // cWinDeltaMeter*: the bar with its arrows
 }  // namespace motive
+// cWinDeltaMeter: up to five arrows over a bar, green when it rises, red when it falls (drawn by
+// 0x47d010 from the last ten samples, 0x47d2a0).
+namespace deltameter {
+constexpr int kChange = 0x132;     // i8: arrows, negative falling
+}  // namespace deltameter
 
 // ---- cWinBudgetRow (a row of the family budget dialog, cWinBudgetDlg) ---------------------
 namespace budget {
@@ -727,7 +752,20 @@ constexpr int kOtherId = 0x1e0;    // int neighbor ID of the Sim on the card
 constexpr int kOwnerId = 0x1e4;    // int neighbor ID of the selected Sim
 constexpr int kLifetime = 0x1e8;   // int -100..100, the lower number and bar
 constexpr int kDaily = 0x1ec;      // int -100..100, the upper number and bar (moves with each chat)
+constexpr int kFriend = 0x1f0;     // u8: the smiley (0x4cd4c0 draws the three, 0x4cd000 fills them)
+constexpr int kCrush = 0x1f1;      // u8: the heart
+constexpr int kLove = 0x1f2;       // u8: the deep heart
+constexpr int kArrows = 0x1f4;     // cWinDeltaMeter*: the daily bar's arrows
 }  // namespace relcard
+// cActionIcon (an action of the queue): a cross is drawn over it while it winds down.
+namespace actionicon {
+constexpr int kCancelled = 0x145;  // u8 (0x40585d)
+}  // namespace actionicon
+// cWinEditDTLotDesc: the question it draws itself when +0x140 is set.
+namespace lotdesc {
+constexpr int kQuestion = 0x128;   // std::string
+constexpr int kAsks = 0x140;       // u8
+}  // namespace lotdesc
 
 // ---- The lot (ObjectModule) and its objects -----------------------------------------------
 // The help system's waiting tip: a click on its icon (cTutorialIcon slot 55, 0x46a2e0) calls this

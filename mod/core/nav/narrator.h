@@ -40,6 +40,7 @@ void CycleVerbosity();  // Ctrl+N: everything -> warnings only -> off -> everyth
 enum SocialScopeLevel { kSocialNobody = 0, kSocialFamily = 1, kSocialWithFamily = 2, kSocialEveryone = 3 };
 void CycleSocial();
 int SocialScope();
+uintptr_t LotVisit();   // one number for each time a lot is entered, 0 on none
 void SayStatus();       // Ctrl+E: the selected Sim's room, actions, low needs and mood
 
 // The balloon shown over a Sim or object right now, in a few words ("piensa: hambre"); empty

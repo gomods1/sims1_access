@@ -1,5 +1,7 @@
 #include "map_mode.h"
 
+#include <windows.h>
+
 #include <algorithm>
 #include <cstdlib>
 #include <string>
@@ -10,6 +12,8 @@
 #include "../game/lotgrid.h"
 #include "../game/rooms.h"
 #include "../game/rtti.h"
+#include "../game/ui.h"
+#include "../game/view_control.h"
 #include "../speech/speech.h"
 #include "../util/log.h"
 #include "../util/strings.h"
@@ -43,9 +47,24 @@ struct State {
     game::Surface lastSurface = game::Surface::Ground;
     bool haveSurface = false;
     std::vector<rooms::NamedRoom> rooms;
+    // Ctrl+Enter on a floor the view was not on: the walk waits for the game to change to it.
+    ULONGLONG walkAt = 0;
+    int walkX = 0, walkY = 0, walkLevel = 1;
+    int mode = 0;  // ModeShown when the map was opened
 };
 
 State g;
+
+int ModeShown() { return game::BuyCatalogShown() ? 1 : game::BuildPanelShown(game::InputRoot()) ? 2 : 0; }
+
+void FinishWalk() {
+    if (!g.walkAt) return;
+    bool there = game::HeldLevel() == g.walkLevel;
+    if (!there && GetTickCount64() - g.walkAt < 1500) return;
+    g.walkAt = 0;
+    if (there && LotViewActive()) world::WalkToSpot(g.walkX * 16 + 8, g.walkY * 16 + 8);
+    else speech::Say(S(Str::CannotWalk));
+}
 
 std::string RoomName(int level, int x, int y) {
     int room = game::RoomAt(level, x, y);
@@ -53,7 +72,7 @@ std::string RoomName(int level, int x, int y) {
     game::Room info;
     if (!game::GetRoom(room, &info)) return name;
     if (name.empty()) return info.outside ? S(Str::RoomOutside) : util::Format(S(Str::RoomEmpty), game::RoomTileCount(room));
-    return util::Format(S(Str::BuildRoomSize), name.c_str(), info.tiles);
+    return util::Format(S(Str::BuildRoomSize), name.c_str(), game::RoomTileCount(room));
 }
 
 // The lot's thing (its lead entry, what the browser and the menus use) a placed part belongs to.
@@ -164,7 +183,7 @@ void SayHere(bool full = false) {
 
 bool AtSim() {
     game::LotObject sim;
-    if (!game::GetObject(game::SelectedSim(), &sim)) return false;
+    if (!game::SelectedSimHere(&sim)) return false;
     g.x = sim.x >> 4;
     g.y = sim.y >> 4;
     g.level = std::clamp(sim.level, 1, kMaxLevel);
@@ -203,6 +222,9 @@ void Tick() {
         Log("map: ended (view or tool changed)");
         g.active = false;
     }
+    // Another mode (F1 to F5): its panel has the focus and the arrows are for it.
+    if (g.active && LotViewActive() && ModeShown() != g.mode) End();
+    FinishWalk();
 }
 
 void Toggle() {
@@ -214,13 +236,17 @@ void Toggle() {
         speech::Say(S(Str::NotOnLot));
         return;
     }
-    if (build::Active() || buy::Placing()) return;  // those cursors own the space already
+    if (build::Active() || buy::Placing()) {  // those cursors own the space already
+        speech::Say(S(Str::MapNotNow));
+        return;
+    }
     if (!AtSim()) {
         int n = game::GridSize();
         g.x = g.y = n / 2;
         g.level = 1;
     }
     g.active = true;
+    g.mode = ModeShown();
     g.lastRoom = -2;
     g.lastRoomName.clear();
     g.haveSurface = false;
@@ -235,6 +261,7 @@ void Toggle() {
 void End() {
     if (!g.active) return;
     g.active = false;
+    g.walkAt = 0;
     speech::Say(S(Str::MapOff));
 }
 
@@ -279,7 +306,7 @@ void NextLayer(int delta) {
 
 void Home() {
     if (!AtSim()) {
-        speech::Say(S(Str::NoSimSelected));
+        speech::Say(S(game::SelectedSim() ? Str::SimNotHere : Str::NoSimSelected));
         return;
     }
     SayHere();
@@ -317,6 +344,19 @@ void WalkHere() {
     if (g.level != 1 && !game::HasFloor(g.level, g.x, g.y)) {
         speech::Say(S(Str::CannotWalk));
         return;
+    }
+    // The game puts its "go here" on the floor in view: that one first, when it is another.
+    if (game::HeldLevel() != g.level) {
+        game::Ptr vc = game::FindViewControl(game::InputRoot());
+        if (game::Ptr button = vc ? game::FloorButton(vc, g.level) : 0) {
+            game::Press(button);
+            game::Unhover(button);
+            g.walkAt = GetTickCount64();
+            g.walkX = g.x;
+            g.walkY = g.y;
+            g.walkLevel = g.level;
+            return;
+        }
     }
     world::WalkToSpot(g.x * 16 + 8, g.y * 16 + 8);
 }

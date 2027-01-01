@@ -13,7 +13,7 @@ Sections marked **[managed]** apply to games whose code runs on a managed runtim
 1. **Understand the game before writing mod code.** Extract everything that can be extracted statically (section 4), then observe the running game (section 5). Never guess a method signature, field name, struct offset, calling convention or enum value; read it or measure it. A hook against the wrong target fails silently at best and crashes the game at worst.
 2. **Traverse every screen in the game.** Build a complete screen inventory (section 6) and drive each entry to "verified". A screen you did not look at is a screen a blind player gets stuck on. Popups, confirmation dialogs, tutorials, pause menus, summaries, credits, launcher windows, installers' first-run prompts and error dialogs all count.
 3. **Speak through Prism** (`C:\Users\Nitropc\code\libs\prism`), via one wrapper. No other code calls the speech library (section 8).
-4. **Never interrupt speech by default.** Always queue (`interrupt = false`). Game events arrive in bursts, and interrupting cuts off information the player has no other way to get.
+4. **Focus interrupts speech; everything else queues** (the user, 2026-12-28; this line said "never interrupt" until 2027-01-01). When the player moves focus or a review cursor, the new item cuts off what is being said, so fast navigation never waits behind items already passed. Events, story, notices and screen announcements queue: they arrive in bursts, and what a key cuts off is still in the events buffer.
 5. **Announcements are concise; details go to review buffers** (section 11). Focus on an object says what it is and its one or two key numbers. Everything else goes into a buffer the player reads on demand.
 6. **Prefer game state over rendered output.** Read from the game's own objects and data. UI labels are a fallback (placeholders, stale values, markup); hooked draw calls are a fallback for that; OCR is the last resort and a sign that more reverse engineering is needed.
 7. **Review features never change game state.** Virtual cursors (world review, map review, board review) only read; they never move the game's real selection, camera-independent state, or clock.
@@ -804,7 +804,7 @@ There are rarely automated tests for the game-facing part; the loop is build, de
 - The key that opens a mod mode racing the game's own handling of the same key.
 - Internal naming reversed relative to what the player sees.
 - Per-frame reflection or tree walks without caching.
-- `interrupt = true` anywhere.
+- `interrupt = true` on an event or a screen announcement; focus lines queued, so that speech runs several items behind the player.
 - Keyword explanations leaking into live announcements.
 - Stale buffer content after a screen change.
 - Threshold conditions announced every tick instead of on crossing.

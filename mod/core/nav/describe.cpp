@@ -28,6 +28,7 @@
 #include "world.h"
 #include "house_overview.h"
 #include "catalog_find.h"
+#include "navigator.h"
 #include "screens.h"
 #include "tutorial.h"
 
@@ -212,10 +213,22 @@ std::string MoodText(const Item& it) {
     return util::Format(S(Str::MoodNeutral), it.label.c_str());
 }
 
-// "Marisa Compañeras. Diaria 23, de por vida 20".
+// The arrows the game draws over a bar: ", sube", ", baja deprisa". One red arrow is every need's
+// slow way down, most of the time: said for each it would only be noise.
+std::string ChangeText(int arrows) {
+    if (arrows == 0 || arrows == -1) return "";
+    return std::string(", ") + S(arrows > 2 ? Str::RisingFast : arrows > 0 ? Str::Rising : arrows < -3 ? Str::FallingFast : Str::Falling);
+}
+
+// "Marisa Compañeras. Diaria 23, de por vida 20, sube, amistad": the card's icons are the
+// friend's smiley, the crush's heart and love's deep heart.
 std::string RelationshipText(const Item& it) {
     game::Relationship r = game::ReadRelationship(it.widget);
-    return util::Format(S(Str::RelationshipValues), it.label.c_str(), r.daily, r.lifetime);
+    std::string line = util::Format(S(Str::RelationshipValues), it.label.c_str(), r.daily, r.lifetime) + ChangeText(r.change);
+    if (r.isFriend) line += std::string(", ") + S(Str::RelationFriend);
+    if (r.love) line += std::string(", ") + S(Str::RelationLove);
+    else if (r.crush) line += std::string(", ") + S(Str::RelationCrush);
+    return line;
 }
 
 // "Cocina, 3 de 10": the bars the job panel draws for the selected Sim.
@@ -398,6 +411,14 @@ std::string AfterPress(Ptr root, Ptr pressed) {
     return "";
 }
 
+// Two icons of the same action: only the first can be the one running.
+bool FirstOfItsName(Ptr icon) {
+    std::string name = game::Tooltip(icon);
+    for (Ptr w : game::Children(game::Parent(icon)))
+        if (game::IsKindOf(w, "cActionIcon") && game::Visible(w) && game::Tooltip(w) == name) return w == icon;
+    return true;
+}
+
 std::string GameSpeedName(Ptr vc) {
     game::GameSpeed speed = game::ReadGameSpeed(vc);
     Ptr button = speed.paused ? game::PauseButton(vc) : game::SpeedButton(vc, speed.level);
@@ -420,9 +441,15 @@ std::string Describe(const Item& it) {
         return FamilyRowText(it);
     case Role::Motive:
         // The bar runs from -100 (empty, red) to 100 (full): spoken as percent full.
-        return util::Format(S(Str::MotiveValue), it.label.c_str(), (game::MotiveValue(it.widget) + 100) / 2);
-    case Role::QueuedAction:  // "Hablar, con Elvira, en cola, botón": pressing cancels it
-        return util::Format(S(Str::QueuedAction), QueuedLabel(it.label).c_str()) + ", " + S(Str::RoleButton);
+        return util::Format(S(Str::MotiveValue), it.label.c_str(), (game::MotiveValue(it.widget) + 100) / 2) +
+               ChangeText(game::MotiveChange(it.widget));
+    case Role::QueuedAction: {  // "Hablar, con Elvira, en cola, botón": pressing cancels it
+        bool running = false;
+        for (const game::SimAction& a : game::SimActionList(game::SimNeighborId(game::SelectedSim())))
+            running = running || (a.running && a.name == it.label && FirstOfItsName(it.widget));
+        Str state = game::ActionIconCancelled(it.widget) ? Str::ActionCancelled : running ? Str::ActionRunning : Str::QueuedAction;
+        return util::Format(S(state), QueuedLabel(it.label).c_str()) + ", " + S(Str::RoleButton);
+    }
     case Role::TutorialIcon:
         return S(Str::TutorialIcon) + std::string(", ") + S(Str::RoleButton);
     case Role::Button:
@@ -495,6 +522,15 @@ std::string Describe(const Item& it) {
 // 172, report card 139, relationships 132.
 std::string LotPlaceName(const Item& it) { return PlaceNameOf(it); }
 
+// The zodiac button's popup ("About Aries", then its text): "" for any other button.
+std::string SignText(const Item& it) {
+    if (it.role != Role::Button || it.label.size() < 3 || !LotViewActive()) return "";
+    for (int sign = 0; sign < 12; sign++)
+        if (game::GameDataString("UIText.iff", 165, sign * 2).find(it.label) != std::string::npos)
+            return game::GameDataString("UIText.iff", 165, sign * 2 + 1);
+    return "";
+}
+
 std::vector<std::string> PanelHelp(const Item& it) {
     const char* kLive = "Live.iff";
     std::string title, text;
@@ -564,6 +600,7 @@ std::vector<std::string> PanelHelp(const Item& it) {
         break;
     case Role::Button:
         text = game::InventoryItemDescription(it.widget);  // empty for anything but inventory items
+        if (text.empty()) text = SignText(it);
         if (game::IsKindOf(game::Parent(it.widget), "cWinRoofPanel")) {
             // The roof panel's popups: its pitch buttons have labels, its texture buttons do not
             // (UIText STR# 147: entries 14-15 the pitch, 16-17 the textures).
@@ -601,7 +638,9 @@ std::vector<std::string> DetailLines(const Item& it, const Group& g, int index) 
         lines.insert(lines.end(), plan->second.begin(), plan->second.end());
     }
     std::string tip = util::CleanForSpeech(game::Tooltip(it.widget));
-    if (!tip.empty() && lines.front().find(tip) == std::string::npos) lines.push_back(tip);
+    // (the game's wrong name for "Import Family" in Spanish and Swedish: ArrangeNeighborhood)
+    bool wrongTip = it.label != tip && tip == game::GameDataString("UIText.iff", 151, 6);
+    if (!tip.empty() && !wrongTip && lines.front().find(tip) == std::string::npos) lines.push_back(tip);
     for (const std::string& h : PanelHelp(it))
         if (std::find(lines.begin(), lines.end(), h) == lines.end()) lines.push_back(h);
     lines.push_back(util::Format(S(Str::PositionInGroup), index + 1, (int)g.items.size(), GroupName(g).c_str()));

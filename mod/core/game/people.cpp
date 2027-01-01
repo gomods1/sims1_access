@@ -2,9 +2,12 @@
 
 #include <cstring>
 
+#include <windows.h>
+
 #include <cmath>
 #include <unordered_map>
 
+#include "../util/game_settings.h"
 #include "../util/strings.h"
 #include "../util/text.h"
 #include "addresses.h"
@@ -17,7 +20,14 @@ namespace game {
 std::string NeighborName(int id) {
     typedef void(__cdecl* NameFn)(int id, void* out);
     static std::unordered_map<int, std::string> cache;
+    static std::string cachedFor;  // ids belong to one neighborhood: another one's start afresh
     if (id < 0 || !FunctionOk(addr::kNeighborName)) return "";
+    if (static ULONGLONG checked = 0; GetTickCount64() - checked > 1000) {
+        checked = GetTickCount64();
+        std::string neighborhood = util::ReadGameSetting("SIMS_CURRENT_NEIGHBORHOOD_NUM");
+        if (neighborhood != cachedFor) cache.clear();
+        cachedFor = neighborhood;
+    }
     auto hit = cache.find(id);
     if (hit != cache.end()) return hit->second;
     // A raw MSVC std::string in its empty state (size 0, capacity 15). A name longer than 15
@@ -307,11 +317,25 @@ bool IsMoodMeter(Ptr w) {
     return ClassName(w) == "cTSWin" && IsKindOf(Parent(w), "cWinPeople") && !Tooltip(w).empty();
 }
 
+static int MeterChange(Ptr meter) {
+    return IsKindOf(meter, "cWinDeltaMeter") ? (int)Rd<int8_t>(meter + addr::deltameter::kChange) : 0;
+}
+
+int MotiveChange(Ptr motive) { return MeterChange(Rd<Ptr>(motive + addr::motive::kArrows)); }
+
 Relationship ReadRelationship(Ptr card) {
     Relationship r;
     r.daily = Rd<int>(card + addr::relcard::kDaily);
     r.lifetime = Rd<int>(card + addr::relcard::kLifetime);
+    r.isFriend = Rd<uint8_t>(card + addr::relcard::kFriend) != 0;
+    r.crush = Rd<uint8_t>(card + addr::relcard::kCrush) != 0;
+    r.love = Rd<uint8_t>(card + addr::relcard::kLove) != 0;
+    r.change = MeterChange(Rd<Ptr>(card + addr::relcard::kArrows));
     return r;
+}
+
+bool ActionIconCancelled(Ptr icon) {
+    return IsKindOf(icon, "cActionIcon") && Rd<uint8_t>(icon + addr::actionicon::kCancelled) != 0;
 }
 
 bool SimRelationship(int fromId, int toId, Relationship* out) {

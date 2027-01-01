@@ -58,7 +58,24 @@ void ReadReturnFocus(const SaLoaderApi* api) {
     Log("development: will hand the foreground back to window %p", (void*)g_returnFocus);
 }
 
+// Development, while stay_behind.txt is there (tools/game.py behind | front): tests run behind the
+// user's windows, and whenever the game takes the foreground (a lot that loads, a mode change) it
+// goes back to the window that had it. Their typing went into the game once (2027-01-01).
+bool g_stayBehind = false;
+
+void StayBehind() {
+    static HWND other = nullptr;
+    HWND now = GetForegroundWindow();
+    if (now && now != g_gameWindow) other = now;
+    if (now != g_gameWindow) return;
+    if (!other || !IsWindow(other)) other = GetWindow(g_gameWindow, GW_HWNDNEXT);
+    while (other && (!IsWindowVisible(other) || GetWindowTextLengthW(other) == 0)) other = GetWindow(other, GW_HWNDNEXT);
+    BOOL ok = other ? SetForegroundWindow(other) : FALSE;
+    Log("development: stayed behind, foreground back to %p (%d)", (void*)other, ok);
+}
+
 void ReturnFocus() {
+    if (g_stayBehind) StayBehind();
     if (!g_returnFocus) return;
     if (GetTickCount64() > g_returnFocusUntil || !IsWindow(g_returnFocus)) {
         g_returnFocus = nullptr;
@@ -82,6 +99,7 @@ extern "C" __declspec(dllexport) int __cdecl SA_Init(const SaLoaderApi* api) {
     nav::anims::Init(api->mod_dir);
     g_gameWindow = api->hwnd;
     if (dev) ReadReturnFocus(api);
+    g_stayBehind = dev && ModFileExists(api, L"stay_behind.txt");
     util::InitLanguage();  // from the registry: even an unsupported build speaks the player's language
     speech::Start(api->mod_dir);
     if (!api->build_ok) {

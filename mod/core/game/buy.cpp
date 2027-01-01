@@ -103,7 +103,10 @@ bool ReadProduct(Ptr product, ProductInfo* out) {
     ProductInfo p;
     p.product = product;
     p.name = util::CleanForSpeech(ReadStdStringUtf8(product + addr::product::kName));
-    p.description = util::CleanForSpeech(ReadStdStringUtf8(product + addr::product::kDescription));
+    std::string text = ReadStdStringUtf8(product + addr::product::kDescription);
+    p.description = util::CleanForSpeech(text);
+    size_t gap = std::min({text.find("\n\n"), text.find("\r\n\r\n"), text.find("\r\r")});
+    p.summary = util::CleanForSpeech(text.substr(0, gap));
     p.price = Rd<int>(product + addr::product::kPrice);
     p.type = Rd<Ptr>(product + addr::product::kType);
     Ptr objd = p.type ? Rd<Ptr>(p.type + addr::product::kTypeObjd) : 0;
@@ -221,8 +224,17 @@ bool BuyCatalogShown() {
     return catalog && Visible(catalog);
 }
 
+int CatalogSort() {
+    Ptr state = Rd<Ptr>(Rd<Ptr>(Va(addr::kSimsApp)) + addr::catalog::kState);
+    return IsKindOf(state, "CPState") ? Rd<int>(state + addr::catalog::kSort, -1) : -1;
+}
+
 std::vector<Ptr> BuyCatalogProducts() {
     std::vector<Ptr> out;
+    // Downtown, vacation, community, studio and magic lots sell other things than a home's catalog:
+    // each has its own flags in the OBJD (the page builder's switch at 0x475875).
+    int sort = CatalogSort();
+    int flags = sort >= 2 && sort <= 6 ? addr::product::kObjdLotFlags[sort - 2] : addr::product::kObjdRoomFlagsByte;
     Ptr catalog = BuyCatalog();
     if (!catalog) return out;
     Ptr begin = Rd<Ptr>(catalog + addr::catalog::kProducts), end = Rd<Ptr>(catalog + addr::catalog::kProducts + 4);
@@ -231,7 +243,7 @@ std::vector<Ptr> BuyCatalogProducts() {
         if (!product || Rd<int>(product + addr::product::kKind) != 1) continue;
         Ptr type = Rd<Ptr>(product + addr::product::kType);
         Ptr objd = type ? Rd<Ptr>(type + addr::product::kTypeObjd) : 0;
-        if (!objd || Rd<int16_t>(objd + addr::product::kObjdRoomFlagsByte) == 0) continue;
+        if (!objd || Rd<int16_t>(objd + flags) == 0) continue;
         std::string name = ReadStdStringUtf8(product + addr::product::kName);
         if (name.empty() || name[0] == '*') continue;
         out.push_back(product);

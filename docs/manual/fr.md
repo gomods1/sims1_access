@@ -203,6 +203,8 @@ F2 ouvre le mode Achat. Les catégories du catalogue sont des onglets et ses pro
 | Flèche gauche, flèche droite | La page précédente ou suivante du catalogue ; haut et bas vont de produit en produit. |
 | Entrée sur un produit | Commence à le placer. |
 
+F2 de nouveau en mode Achat classe le catalogue par pièce, et encore une fois par type d'objet.
+
 ### Placer un objet
 
 Pendant que vous tenez un objet, le mod a déjà trouvé les emplacements où il tient **et reste utilisable** (la vérification de placement du jeu, les murs et les portes de la pièce, l'espace dont les Sims ont besoin pour s'en servir). L'emplacement dit sa pièce, ce qui est à côté et vers où l'objet est orienté.
@@ -258,6 +260,7 @@ Entrée sur un style de mur ou de clôture lance le curseur de construction sur 
 | Page précédente, Page suivante | L'étage du dessus ou du dessous. |
 | Début | Revient au Sim sélectionné. |
 | R | Tout : l'espace libre dans chaque direction, la pièce. |
+| Contrôle+Z, Contrôle+Y | Annule ou rétablit la dernière modification, partout en mode Construction ; l'argent est annoncé. |
 | Échap | Quitte le curseur. |
 
 Avant de construire, le mod vérifie les nouveaux murs. S'ils enfermaient un Sim, empêchaient d'atteindre un objet, fermaient une porte ou isolaient une partie du terrain, il le dit, et un second Entrée construit quand même.
@@ -272,6 +275,8 @@ Chacun de ces outils a le même curseur sur les cases (flèches, Maj pour cinq, 
 - **Terrain** : aplanir d'une case marquée jusqu'au curseur, ou monter et descendre le sol.
 
 **Herbe** utilise le même curseur : Entrée peint la case dessous.
+
+Les **étangs** sont le second style de l'outil piscine, larges de deux cases au moins. Avec les outils qui élèvent et abaissent le terrain, Contrôle+Entrée ou Suppr fait l'inverse. Choisir un autre style laisse le curseur où il était.
 
 ### Portes, fenêtres et escaliers
 

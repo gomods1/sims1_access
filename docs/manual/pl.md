@@ -273,6 +273,8 @@ do których jest przeznaczony. Przejście za ostatni produkt strony przewraca st
 | Strzałka w lewo, strzałka w prawo | Poprzednia lub następna strona katalogu; w górę i w dół przechodzą produkt po produkcie. |
 | Enter na produkcie | Zaczyna jego ustawianie. |
 
+Ponowne F2 w trybie kupowania sortuje katalog według pokoi, a kolejne według rodzaju rzeczy.
+
 ### Ustawianie obiektu
 
 Gdy trzymasz obiekt, mod ma już znalezione miejsca, w których się mieści **i można go używać**
@@ -339,6 +341,7 @@ narożnikach między polami.
 | Page Up, Page Down | Piętro wyżej lub niżej. |
 | Home | Wraca do wybranego Sima. |
 | R | Wszystko: wolne miejsce w każdą stronę, pokój. |
+| Control+Z, Control+Y | Cofa lub ponawia ostatnią zmianę, wszędzie w trybie budowania; podaje kwotę. |
 | Escape | Opuszcza kursor. |
 
 Przed budową mod sprawdza nowe ściany. Jeśli zamknęłyby Sima, odcięły obiekt, zamknęły drzwi lub
@@ -357,6 +360,8 @@ Control+F1 podaje szczegóły):
 - **Teren**: wyrównuje od zaznaczonego pola do kursora albo podnosi i obniża grunt.
 
 **Trawa** używa tego samego kursora: Enter maluje pole pod nim.
+
+**Stawy** to drugi styl narzędzia basenu, szerokie na co najmniej dwa pola. Przy narzędziach podnoszenia i obniżania terenu Control+Enter lub Delete robi odwrotnie. Wybranie innego stylu zostawia kursor na miejscu.
 
 ### Drzwi, okna i schody
 

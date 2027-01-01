@@ -352,26 +352,29 @@ double Distance(Tile a, Tile b) { return std::hypot(double(a.x - b.x), double(a.
 
 // Spots on top of the object standing on `t` (a lamp on a table): the first free place on it the
 // engine accepts, as the buy tool picks one. Usable when a Sim can reach the surface.
-void TrySurface(const Floor& f, Area& area, Tile t, int level, Ptr held) {
+// Called for each way the held object can face: what has a front (a computer, a television) goes
+// first facing a side somebody can stand on.
+void TrySurface(const Floor& f, Area& area, Tile t, int level, int direction, const std::vector<uint8_t>& reach) {
     Ptr surface = game::ObjectById(f.objectId[f.Index(t)]);
     for (int slot : game::FreeSlotsFor(surface)) {
         if (game::CheckHeldOn(t, level, surface, slot) != 0) continue;
         Spot spot;
         spot.tile = t;
-        spot.direction = -1;
+        spot.direction = direction;
         spot.surface = f.objectId[f.Index(t)];
         spot.footprint = {t};
-        std::vector<uint8_t> none(f.size * f.size, 0);
-        std::vector<uint8_t> reach = Reach(f, none);
+        bool front = false;
         for (int d = 0; d < 8; d += 2) {
             Tile n = game::Step(t, d);
-            if (f.Inside(n) && reach[f.Index(n)] && Touching(f, t, n)) spot.useTiles.push_back(n);
+            if (!f.Inside(n) || !reach[f.Index(n)] || !Touching(f, t, n)) continue;
+            spot.useTiles.push_back(n);
+            front |= d == (direction & 7);
         }
         if (spot.useTiles.empty()) {
             area.unusable++;
             return;
         }
-        spot.score = 10;
+        spot.score = front || game::HeldRotationStep() <= 0 ? 10 : 2;
         spot.nextTo = spot.surface;
         area.spots.push_back(spot);
         return;
@@ -517,7 +520,7 @@ std::vector<Area> FindSpots() {
 
     // The reference point for distances and the outdoors: the selected Sim.
     game::LotObject sim;
-    bool hasSim = game::GetObject(game::SelectedSim(), &sim) && sim.level == level;
+    bool hasSim = game::SelectedSimHere(&sim) && sim.level == level;
     // A moved object's spots come nearest where it stood; a new one's nearest the Sim.
     Tile center = knownOrigin ? from : hasSim ? TileOf(sim) : Tile{f.size / 2, f.size / 2};
 
@@ -559,7 +562,7 @@ std::vector<Area> FindSpots() {
             bool outside = game::GetRoom(area.room, &info) && info.outside;
             std::map<int, int> reasons;
             for (Tile t : AreaTiles(f, area.room, outside, center)) {
-                if (direction == directions.front() && f.blocked[f.Index(t)]) TrySurface(f, area, t, level, held);
+                if (f.blocked[f.Index(t)]) TrySurface(f, area, t, level, direction, reachBefore);
                 int error = game::CheckHeldAt(t, level);
                 if (error != 0) {
                     area.engineRefused++;
@@ -792,7 +795,7 @@ std::vector<std::string> DescribeParts(const Spot& spot) {
         parts.push_back(util::Format(S(Str::TileAt), spot.bottom.x, spot.bottom.y));
         if (spot.climb >= 0) parts.push_back(util::Format(S(Str::StairsTop), spot.top.x, spot.top.y));
         game::LotObject sim;
-        if (game::GetObject(game::SelectedSim(), &sim)) {
+        if (game::SelectedSimHere(&sim)) {
             Tile at = TileOf(sim);
             int tiles = (int)std::lround(Distance(at, spot.bottom));
             const char* dir = S(DirectionName(Bearing(at, spot.bottom)));
@@ -809,7 +812,7 @@ std::vector<std::string> DescribeParts(const Spot& spot) {
         if (spot.firstDoor) parts.push_back(S(Str::DoorFirst));
         parts.push_back(util::Format(S(Str::TileAt), spot.tile.x, spot.tile.y));
         game::LotObject sim;
-        if (game::GetObject(game::SelectedSim(), &sim)) {
+        if (game::SelectedSimHere(&sim)) {
             Tile at = TileOf(sim);
             int tiles = (int)std::lround(Distance(at, spot.tile));
             const char* dir = S(DirectionName(Bearing(at, spot.tile)));
@@ -822,8 +825,10 @@ std::vector<std::string> DescribeParts(const Spot& spot) {
     if (spot.surface) {  // "sobre Mesa de comedor Mission, a 3 casillas al este"
         std::string name = NameOfId(spot.surface);
         parts.push_back(util::Format(S(Str::OnTopOf), name.c_str()));
+        if (game::HeldRotationStep() > 0)
+            parts.push_back(util::Format(S(Str::FacingDirection), S(DirectionName(game::CompassOf(spot.direction & 7)))));
         game::LotObject sim;
-        if (game::GetObject(game::SelectedSim(), &sim)) {
+        if (game::SelectedSimHere(&sim)) {
             Tile at = TileOf(sim);
             int tiles = (int)std::lround(Distance(at, spot.tile));
             const char* dir = S(DirectionName(Bearing(at, spot.tile)));
@@ -862,7 +867,7 @@ std::vector<std::string> DescribeParts(const Spot& spot) {
         if (!name.empty()) parts.push_back(util::Format(S(Str::NextToObject), name.c_str()));
     }
     game::LotObject sim;
-    if (game::GetObject(game::SelectedSim(), &sim)) {
+    if (game::SelectedSimHere(&sim)) {
         Tile at = TileOf(sim);
         int tiles = (int)std::lround(Distance(at, spot.tile));
         const char* dir = S(DirectionName(Bearing(at, spot.tile)));

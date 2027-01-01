@@ -82,7 +82,7 @@ std::vector<NamedRoom> NameRooms(const std::vector<LotObject>& objects) {
             RoomContents c;
             c.id = o.room;
             c.level = o.level;
-            c.tiles = room.tiles;
+            c.tiles = game::RoomTileCount(room.id);  // the record also counts the tiles under its walls
             c.outside = room.outside;
             c.beds = room.beds;
             c.bathObjects = room.bathObjects;

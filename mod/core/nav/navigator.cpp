@@ -257,6 +257,7 @@ void AnnounceAfterPie() {
 // then the focused button (a dialog's group summary would only repeat its title). Loading
 // screens and empty roots stay silent.
 void AnnounceScreen() {
+    speech::Reply none(false);  // a screen's name and a dialog's text are never cut off by the key that met them
     LogScreen();
     if (g.returning) {
         AnnounceFocus(false);
@@ -324,7 +325,8 @@ void RelocateFocus(const std::set<Ptr>& before) {
     int same = -1, opened = -1;
     for (int i = 0; i < (int)Groups().size(); i++) {
         if (Groups()[i].key == g.focusGroup && !Groups()[i].items.empty()) same = i;
-        if (opened < 0 && !before.count(Groups()[i].key) && TakesFocusWhenOpened(Groups()[i])) opened = i;
+        // (on a fresh screen every group is new: none "opened", the default below decides)
+        if (hadFocus && opened < 0 && !before.count(Groups()[i].key) && TakesFocusWhenOpened(Groups()[i])) opened = i;
     }
     // a group of the same panel: the one sharing the nearest parent with the lost group (the
     // options panel's buttons, when the page that had focus closed)
@@ -465,6 +467,7 @@ void CheckPressFeedback() {
         return;
     }
     if (item.role == Role::Spinner) {
+        speech::Reply reply;  // the answer to Left / Right
         speech::Say(util::CleanForSpeech(game::Caption(w)));
         return;
     }
@@ -532,8 +535,11 @@ int g_roomChoice = 0;
 
 bool IsProduct(const Item& it) { return game::IsProductButton(it.widget); }
 
+// Buy mode's only: build mode's styles are product buttons too, but meant for no room.
+bool RoomFilterOn() { return g_roomChoice != 0 && game::BuyCatalogShown(); }
+
 bool MatchesFilter(const Item& it) {
-    if (!g_roomChoice || !IsProduct(it)) return true;
+    if (!RoomFilterOn() || !IsProduct(it)) return true;
     game::ProductInfo p;
     return game::ReadProductOfButton(it.widget, &p) && (p.roomFlags & kRoomChoices[g_roomChoice].flag);
 }
@@ -556,6 +562,7 @@ void FinishPageTurn() {
     if (!g.pageAt || GetTickCount64() - g.pageAt < kPageTurnMs) return;
     Ptr key = g.pageGroup;
     int direction = g.pageDirection;
+    speech::Reply reply;  // the answer to the key that turned the page
     Refresh();  // with pageAt still set: the page turn says its own line below, the refresh not
     g.pageAt = 0;
     for (int gi = 0; gi < (int)Groups().size(); gi++) {
@@ -783,7 +790,7 @@ void Move(int delta) {
     bool firstOfKind = true;
     for (int i = 0; i < g.index; i++) firstOfKind &= gr.items[i].role != gr.items[g.index].role;
     // With a room filter, products of other rooms are skipped (and pages turned) on the way.
-    if (delta != 0 && g_roomChoice && IsProduct(*Focused())) {
+    if (delta != 0 && RoomFilterOn() && IsProduct(*Focused())) {
         int step = delta > 0 ? 1 : -1;
         // The page's products can sit on both sides of other buttons (the catalog's "Atrás",
         // "Otro", "Todos" come between two rows of them in reading order).
@@ -830,7 +837,7 @@ bool TurnPageKey(int delta) {
         return true;
     }
     g.pageTurns = 0;
-    TurnPage(gr, arrow, step, g_roomChoice != 0 && IsProduct(*Focused()), true);
+    TurnPage(gr, arrow, step, RoomFilterOn() && IsProduct(*Focused()), true);
     g.pageRole = Role::Product;  // the new page's first product, also from a subcategory's tab
     return true;
 }
@@ -973,6 +980,7 @@ void Activate() {
         Ptr key = Groups()[g.group].key;
         world::Open(key, it->number);
         g.focus = ItemId{};  // it goes away with its level: no "focus moved" line before the new one
+        speech::Reply reply;
         Refresh();
         for (int gi = 0; gi < (int)Groups().size(); gi++)
             if (Groups()[gi].key == key && !Groups()[gi].items.empty()) SetFocus(gi, 0);
@@ -1025,12 +1033,31 @@ void Activate() {
         speech::Say(S(Str::Unavailable));
         return;
     }
-    if (it->role == Role::QueuedAction) simwatch::NoteCancelled(it->label);  // not a refusal
+    if (isButton && build::UndoButtonPressed(w)) return;
+    if (it->role == Role::FamilyMember && game::ButtonChecked(w)) {  // selected already: the camera goes to it
+        game::Press(w);
+        AnnounceFocus(false);
+        return;
+    }
+    if (it->role == Role::Product) {  // the game only beeps at a price above the funds
+        game::ProductInfo p;
+        int funds = 0;
+        if (game::BuyCatalogShown() && game::ReadProductOfButton(w, &p) && !game::UnlimitedFunds() && game::GetFunds(&funds) && p.price > funds) {
+            speech::Say(p.name + ", " + S(Str::CannotAfford));
+            return;
+        }
+    }
+    if (it->role == Role::QueuedAction) {
+        simwatch::NoteCancelled(it->label);  // not a refusal
+        // The running one stays in the queue, crossed out, until the Sim can stop: say it was taken.
+        buffers::Event(util::Format(S(Str::ActionCancelled), QueuedLabel(it->label).c_str()));
+    }
     if (it->role == Role::Tab && game::IsKindOf(game::Parent(w), "cWinArch")) buy::HoldOff(kToolTabHoldMs);
     if (it->role == Role::Lot && game::TravelMap(g.root)) narrator::NoteDestination(LotPlaceName(*it));
     g.press = PendingPress{IdOf(*it), CheckedState(*it), GetTickCount64(), TextSnapshot(), reshow};
     Log("press %s %p (%s)", game::ClassName(w).c_str(), (void*)w, it->label.c_str());
-    bool sayHelp = !helpLine.empty() && it->role != Role::Button;  // a need bar, skill, job...
+    // A need bar, a skill, the job; of the buttons, the zodiac sign and the inventory's items.
+    bool sayHelp = !helpLine.empty() && (it->role != Role::Button || game::IsKindOf(w, "cWinGift") || !SignText(*it).empty());
     g.press.helpSpoken = sayHelp;
     game::Press(w);  // may open a dialog or change screens (and run ticks): `it` may be gone after
     if (sayHelp) speech::Say(helpLine);

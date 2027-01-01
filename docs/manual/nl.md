@@ -203,6 +203,8 @@ F2 opent Kopen. De categorieën van de catalogus zijn tabbladen en de producten 
 | Pijl links, pijl rechts | De vorige of volgende pagina van de catalogus; omhoog en omlaag gaan product voor product. |
 | Enter op een product | Beginnen met plaatsen. |
 
+Nog een keer F2 in de koopmodus sorteert de catalogus per kamer, en nog eens per soort voorwerp.
+
 ### Een voorwerp plaatsen
 
 Terwijl je een voorwerp vasthoudt, heeft de mod de plekken al gevonden waar het past **en gebruikt kan worden** (de plaatsingscontrole van het spel, de muren en deuren van de kamer, de ruimte die Sims nodig hebben om het te gebruiken). Een plek noemt zijn kamer, waar hij naast staat en welke kant hij op kijkt.
@@ -258,6 +260,7 @@ Enter op een stijl van muur of hek start de bouwcursor bij de geselecteerde Sim.
 | Page Up, Page Down | De verdieping erboven of eronder. |
 | Home | Terug naar de geselecteerde Sim. |
 | R | Alles: de vrije ruimte in elke richting, de kamer. |
+| Control+Z, Control+Y | De laatste wijziging ongedaan maken of opnieuw doen, overal in de bouwmodus; het geld wordt genoemd. |
 | Escape | De cursor verlaten. |
 
 Voor het bouwen controleert de mod de nieuwe muren. Als ze een Sim zouden insluiten, een voorwerp onbereikbaar maken, een deur afsluiten of een deel van het kavel afsluiten, zegt hij dat, en een tweede Enter bouwt toch.
@@ -272,6 +275,8 @@ Elk van deze gereedschappen heeft dezelfde cursor op vakken (pijltoetsen, Shift 
 - **Terrein**: egaliseren van een gemarkeerd vak tot de cursor, of de grond ophogen en verlagen.
 
 **Gras** gebruikt dezelfde cursor: Enter schildert het vakje eronder.
+
+**Vijvers** zijn de tweede stijl van het zwembadgereedschap, minstens twee vakjes breed. Bij het verhogen en verlagen van de grond doet Control+Enter of Delete het omgekeerde. Een andere stijl kiezen laat de cursor staan waar hij was.
 
 ### Deuren, ramen en trappen
 

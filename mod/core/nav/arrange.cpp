@@ -2,6 +2,7 @@
 
 #include <algorithm>
 
+#include "../game/iff_strings.h"
 #include "../game/neighborhood.h"
 
 namespace nav {
@@ -116,6 +117,9 @@ void SortItems(Group& g) {
         std::stable_partition(g.items.begin(), g.items.end(), [](const Item& it) {
             return game::IsCommunityLot(it.number);
         });
+    // Build mode's tools before Undo and Redo, which the panel draws first.
+    if (!g.items.empty() && game::IsKindOf(game::Parent(g.items[0].widget), "cWinArch"))
+        std::stable_partition(g.items.begin(), g.items.end(), [](const Item& it) { return it.role != Role::Button || IsPageArrow(it); });
     // The mood leads the group it joins (the needs): it sums up the rest.
     std::stable_partition(g.items.begin(), g.items.end(), [](const Item& it) { return it.role == Role::Mood; });
     std::stable_partition(g.items.begin(), g.items.end(), [](const Item& it) { return !IsPageArrow(it); });
@@ -139,6 +143,28 @@ void DropTwins(Group& g) {
         if (!twin) kept.push_back(std::move(it));
     }
     g.items.swap(kept);
+}
+
+void ArrangeNeighborhood(std::vector<Group>& groups) {
+    // The credits are behind the game's logo in the bar and behind a sign on the map.
+    auto elsewhere = [&](const Group& g) {
+        for (const Group& other : groups)
+            for (const Item& it : other.items)
+                if (&other != &g && it.role == Role::Button && it.label == g.items[0].label) return true;
+        return false;
+    };
+    for (size_t i = 0; i < groups.size();)
+        if (groups[i].items.size() == 1 && groups[i].items[0].role == Role::Button && elsewhere(groups[i]))
+            groups.erase(groups.begin() + i);
+        else
+            i++;
+    // "Import Family" says "current neighborhood" in the game's Spanish and Swedish tooltips (STR#
+    // 151); the import screen's own title (STR# 143) is right in every language.
+    std::string tip = game::GameDataString("UIText.iff", 151, 6), title = game::GameDataString("UIText.iff", 143, 8);
+    if (tip.empty() || title.empty()) return;
+    for (Group& g : groups)
+        for (Item& it : g.items)
+            if (it.role == Role::Button && it.label == tip) it.label = title;
 }
 
 void ArrangeGroup(Group& g) {

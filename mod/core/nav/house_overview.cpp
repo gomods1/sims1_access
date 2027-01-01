@@ -215,7 +215,7 @@ void SayOverview() {
             speech::Say(S(Str::NotOnLot));
             return;
         }
-        buffers::SetDetails(o.lines);
+        buffers::SetDetails(o.lines, o.spoken);
         Speak(o);
         return;
     }
@@ -311,7 +311,7 @@ void SayOverview() {
     lines.insert(lines.end(), problems.begin(), problems.end());
     lines.insert(lines.end(), info.begin(), info.end());
     if (problems.empty()) lines.push_back(S(Str::HouseAllGood));
-    buffers::SetDetails(lines);
+    buffers::SetDetails(lines, spoken);
     Speak({lines, spoken, (int)problems.size()});
 }
 

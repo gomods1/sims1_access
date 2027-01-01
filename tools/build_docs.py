@@ -20,6 +20,7 @@ import re
 import shutil
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -78,17 +79,27 @@ def build() -> int:
     if not pandoc:
         sys.exit("pandoc not found (https://pandoc.org)")
     OUT.mkdir(parents=True, exist_ok=True)
-    built = 0
+    css = SRC / "style.css"
+    pages = []
     for tag in TAGS:
         src = SRC / f"{tag}.md"
         if not src.exists():
             print(f"note: no {src.name}; the game falls back to English for it")
             continue
+        out = OUT / f"{tag}.html"
+        changed = max(src.stat().st_mtime, css.stat().st_mtime, Path(__file__).stat().st_mtime)
+        if not out.exists() or out.stat().st_mtime < changed:
+            pages.append((src, out))
+
+    def page(job):
+        src, out = job
         subprocess.run([pandoc, str(src), "--from", "markdown", "--to", "html5", "--standalone",
-                        "--embed-resources", "--css", str(SRC / "style.css"), "--toc", "--toc-depth=2",
-                        "--output", str(OUT / f"{tag}.html")], check=True)
-        built += 1
-    print(f"manual: {built} pages in {OUT}")
+                        "--embed-resources", "--css", str(css), "--toc", "--toc-depth=2",
+                        "--output", str(out)], check=True)
+
+    with ThreadPoolExecutor(8) as pool:
+        list(pool.map(page, pages))
+    print(f"manual: {len(pages)} pages rebuilt in {OUT}")
     return 0
 
 

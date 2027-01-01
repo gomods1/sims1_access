@@ -15,6 +15,7 @@
 #include "../util/log.h"
 #include "../util/strings.h"
 #include "../util/text.h"
+#include "build_mode.h"
 #include "cheat_console.h"
 #include "narrator.h"
 #include "room_names.h"
@@ -388,7 +389,7 @@ void PollFunds(ULONGLONG now) {
     int funds = 0;
     if (!game::GetFunds(&funds)) return;
     // The cheat console says its own result ("rosebud ... +$1.000").
-    if (!g.fundsSeeded || game::InBuyTool() || cheats::Entering()) {
+    if (!g.fundsSeeded || game::InBuyTool() || cheats::Entering() || build::SaysMoney()) {
         g.fundsSeeded = true;
         g.funds = g.fundsSeen = funds;
         g.fundsChanged = 0;
@@ -496,7 +497,9 @@ void PollNeeds(int selected, ULONGLONG now) {
 void Reset() { g = State{}; }
 
 void Tick() {
-    uintptr_t lot = game::LotIdentity();
+    // The narrator's lot, not the fingerprint itself: that changes when a piece of it is moved,
+    // stolen or burnt, and the baselines must survive that.
+    uintptr_t lot = narrator::LotVisit();
     if (lot != g.lot) {
         g = State{};
         g.lot = lot;

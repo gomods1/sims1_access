@@ -268,6 +268,8 @@ and the rooms it is meant for. Moving past a page's last product turns the page.
 | Left, Right | The previous or next page of the catalog; Up and Down go product by product. |
 | Enter on a product | Start placing it. |
 
+F2 pressed again in buy mode sorts the catalog by room, and once more by kind of thing.
+
 ### Placing an object
 
 While you hold an object, the mod has already found the spots where it fits **and can be used**
@@ -330,6 +332,7 @@ corners between tiles.
 | Page Up, Page Down | The floor above or below. |
 | Home | Back to the selected Sim. |
 | R | Everything: the free space each way, the room. |
+| Control+Z, Control+Y | Undo or redo the last change, anywhere in build mode; the money is said. |
 | Escape | Leave the cursor. |
 
 Before building, the mod checks the new walls. If they would shut a Sim in, cut an object off,
@@ -349,6 +352,8 @@ Control+F1 for the details):
 - **Terrain**: level from a marked tile to the cursor, or raise and lower the ground.
 
 **Grass** uses the same cursor: Enter paints the tile under it.
+
+**Ponds** are the pool tool's second style, two tiles wide at least. With the raise and lower tools, Control+Enter or Delete does the opposite. Choosing another style keeps the cursor where it was.
 
 ### Doors, windows and stairs
 

@@ -431,8 +431,14 @@ Screen Collect(Ptr root) {
     Screen screen;
     Walker walker{screen, {}};
     walker.RegisterScreen(root);  // the root itself is not an item, but may define its buttons
+    // The question a downtown lot's description dialog draws itself (leaving the lot asks it).
+    if (game::IsKindOf(root, "cWinEditDTLotDesc") && game::Rd<uint8_t>(root + game::addr::lotdesc::kAsks)) {
+        std::string question = util::CleanForSpeech(game::ReadStdStringUtf8(root + game::addr::lotdesc::kQuestion));
+        if (!question.empty()) walker.Add(root, Role::Text, question);
+    }
     for (Ptr c : game::Children(root)) walker.Walk(c, 0);
     screen.groups = MakeGroups(walker.items);
+    if (game::IsKindOf(root, "cWinNeighborhood") || game::TravelMap(root)) ArrangeNeighborhood(screen.groups);
     // The lot view: the lot's things by kind and by room, after the HUD's status, needs, family
     // and action queue (nav/world.h).
     if (game::IsKindOf(root, "cDDDSimsView")) {

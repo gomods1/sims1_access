@@ -14,7 +14,7 @@ current saves.
     --restore path   copy a backup folder back into Saved Games (the reverse operation),
                      after backing up what is there
 
-Backups go to C:\Users\Nitropc\code\mods\sims-backups (next to this repo, not inside it).
+Backups go to ..\sims-backups (next to this repo, not inside it).
 The game must not be running: it writes the saves on exit. The install folder's UserData* are
 the untouched first copy (verified: a save only writes the Saved Games copy).
 """
@@ -26,8 +26,9 @@ import shutil
 import subprocess
 import sys
 from datetime import datetime
+import paths
 
-GAME = r"S:\steam\steamapps\common\The Sims Legacy Collection"
+GAME = paths.GAME
 SAVES = os.path.join(os.environ["USERPROFILE"], r"Saved Games\Electronic Arts\The Sims 25")
 BACKUPS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), os.pardir, "sims-backups")
 BACKUPS = os.path.normpath(BACKUPS)

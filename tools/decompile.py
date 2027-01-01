@@ -5,20 +5,37 @@
 Each address may be anywhere inside a function. Output files are re/decomp/<entry>_<name>.c.
 """
 
+import glob
 import os
 import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JAVA_HOME = r"C:\Users\Nitropc\scoop\apps\temurin21-jdk\current"
-HEADLESS = r"C:\Users\Nitropc\scoop\apps\ghidra\current\support\analyzeHeadless.bat"
+
+
+def _scoop(app: str, rel: str) -> str:
+    """scoop's `current` junction, else the newest versioned folder (Windows may refuse to follow
+    the junction as an untrusted mount point)."""
+    base = os.path.join(os.path.expanduser("~"), "scoop", "apps", app)
+    current = os.path.join(base, "current")
+    if os.path.exists(os.path.join(current, rel)):
+        return current
+    versions = sorted(d for d in glob.glob(os.path.join(base, "*")) if os.path.basename(d) != "current"
+                      and os.path.exists(os.path.join(d, rel)))
+    return versions[-1] if versions else current
+
+
+JAVA_HOME = _scoop("temurin21-jdk", r"bin\java.exe")
+HEADLESS = os.path.join(_scoop("ghidra", r"support\analyzeHeadless.bat"), r"support\analyzeHeadless.bat")
 
 
 def main(argv: list[str]) -> int:
     if not argv:
         print(__doc__)
         return 1
-    env = dict(os.environ, JAVA_HOME=JAVA_HOME, PATH=JAVA_HOME + r"\bin;" + os.environ["PATH"])
+    # the project's owner is "Nitropc": Ghidra refuses it to another user name (NotOwnerException)
+    env = dict(os.environ, JAVA_HOME=JAVA_HOME, PATH=JAVA_HOME + r"\bin;" + os.environ["PATH"],
+               JAVA_TOOL_OPTIONS="-Duser.name=Nitropc")
     out = os.path.join(ROOT, "re", "decomp")
     cmd = [HEADLESS, os.path.join(ROOT, "re", "ghidra"), "SimsRE", "-process", "-noanalysis", "-readOnly",
            "-scriptPath", os.path.join(ROOT, "tools", "ghidra"), "-postScript", "Decompile.java", out, *argv]

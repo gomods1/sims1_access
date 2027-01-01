@@ -94,6 +94,8 @@
     /* Widgets */                                                                                                      \
     X(MotiveValue, "%s, %d percent")                                                                                   \
     X(QueuedAction, "%s, queued")                                                                                      \
+    X(ActionRunning, "%s, in progress")                                                                                 \
+    X(ActionCancelled, "%s, cancelled")                                                                                 \
     X(TutorialIcon, "help system tip")                                                                                 \
     X(HouseNumber, "House %d")                                                                                         \
     X(FamilyMemberOne, "1 member")                                                                                     \
@@ -219,8 +221,6 @@
     X(PieMenu, "interactions")                                                                                         \
     X(NoInteractions, "no interactions")                                                                               \
     X(NoInteractionsAtAll, "no interactions: nothing can be done with this object")                                    \
-    X(OnlyForChildren, "only for children: %s")                                                                        \
-    X(OnlyForAdults, "only for adults: %s")                                                                            \
     X(NotAvailableNow, "not available right now: %s")                                                                  \
     X(Cancelled, "cancelled")                                                                                          \
     X(WalkingThere, "walking there")                                                                                   \
@@ -426,6 +426,13 @@
     X(MoodBad, "%s, %d of 5 bars red")                                                                                 \
     X(MoodNeutral, "%s, neutral")                                                                                      \
     X(RelationshipValues, "%s. Daily %d, lifetime %d")                                                                 \
+    X(RelationFriend, "friend")                                                                                         \
+    X(RelationCrush, "crush")                                                                                           \
+    X(RelationLove, "in love")                                                                                          \
+    X(Rising, "rising")                                                                                                 \
+    X(RisingFast, "rising fast")                                                                                        \
+    X(Falling, "falling")                                                                                               \
+    X(FallingFast, "falling fast")                                                                                      \
     X(SkillValue, "%s, %d of 10")                                                                                      \
     X(GroupJob, "job")                                                                                                 \
     X(JobPay, "pay")                                                                                                   \
@@ -579,6 +586,7 @@
     X(NarratorWarnings, "narrator: warnings only")                                                                   \
     X(NarratorOff, "narrator off; events are still kept")                                                            \
     X(NoSimSelected, "no Sim selected")                                                                              \
+    X(SimNotHere, "the selected Sim is not on the lot")                                                            \
     X(StatusInRoom, "in %s")                                                                                         \
     X(StatusIdle, "doing nothing")                                                                                   \
     X(StatusThen, "then %s")                                                                                         \
@@ -629,6 +637,11 @@
     X(BuildPreset, "room %1$d by %2$d, %3$d tiles, %4$s; Insert builds it with its north-west corner here")          \
     X(BuildPresetTooBig, "that room does not fit here: move the cursor north or west")                               \
     X(BuildCursorEnd, "build cursor off")                                                                            \
+    X(Undone, "undone")                                                                                                 \
+    X(Redone, "redone")                                                                                                 \
+    X(NothingToUndo, "nothing to undo")                                                                                 \
+    X(NothingToRedo, "nothing to redo")                                                                                 \
+    X(KeysUndo, "Control+Z undoes the last change and Control+Y does it again, anywhere in build mode.")                \
     X(KeysBuildCursor,                                                                                               \
       "Arrows move the cursor one corner, with Shift five. The cursor says where it is, the walls that meet "        \
       "there and what stands there; R says everything, including the free space each way and the room. "             \
@@ -674,6 +687,7 @@
     X(PaperPlan, "Enter papers every wall of %s")                                                                    \
     X(PaperCursorStart, "Wallpaper cursor, %s. Control+F1 says the keys.")                                           \
     X(PaperNoWalls, "this room has no walls to paper")                                                               \
+    X(PaperSame, "this room already has this wallpaper")                                                                \
     X(PaperDone, "room papered, %d wall sides")                                                                      \
     X(PaperStripped, "wallpaper taken off, %d wall sides")                                                           \
     X(PaperNoStart, "wallpaper goes on whole rooms: no start is needed")                                             \
@@ -686,6 +700,10 @@
     X(PoolPlan, "Enter digs a pool %1$d by %2$d, %3$d tiles, %4$s")                                                  \
     X(PoolCursorStart, "Pool cursor, %s. Control+F1 says the keys.")                                                 \
     X(PoolBuilt, "pool dug, %d tiles")                                                                               \
+    X(PondCursorStart, "Pond cursor, %s. Control+F1 says the keys.")                                                  \
+    X(PondPlan, "Enter digs a pond of %1$d by %2$d, %3$s")                                                            \
+    X(PondBuilt, "pond dug, %1$d by %2$d")                                                                                  \
+    X(PondRemoved, "pond filled in, %1$d by %2$d")                                                                          \
     X(PoolRemoved, "pool filled in, %d tiles")                                                                       \
     X(PoolNeedsLadder, "Sims need a pool ladder to get in and out: it is in this tool's list")                       \
     X(KeysPoolCursor,                                                                                                \
@@ -699,6 +717,8 @@
     X(LevelPlan, "Enter levels %1$d by %2$d to the height at the start")                                             \
     X(TerrainCursorStart, "Terrain cursor, %s. Control+F1 says the keys.")                                           \
     X(TerrainChanged, "done")                                                                                        \
+    X(TerrainNoStart, "this tool works one tile at a time: no start is needed")                                         \
+    X(KeysTerrainReverse, "With the raise and lower tools, Control+Enter or Delete does the opposite; with grass it takes the grass away.")\
     X(TerrainLeveled, "ground levelled, %1$d by %2$d")                                                               \
     X(KeysTerrainCursor,                                                                                             \
       "Arrows move the cursor one tile, with Shift five. With the level tool, Space marks the tile whose "           \
@@ -707,6 +727,7 @@
       "ground once at the cursor. Home goes back to the selected Sim, Escape leaves the cursor.")                    \
     /* Terrain (heights) */                                                                                          \
     X(TerrainHeight, "height %d")                                                                                    \
+    X(TerrainHeights, "height %1$d to %2$d")                                                                          \
     X(TerrainSloped, "sloped")                                                                                       \
     /* Room layout (Ctrl+L) */                                                                                       \
     X(LayoutUnknown, "no room here")                                                                                 \
@@ -821,6 +842,8 @@
     X(RoomFilterAll, "products for every room")                                                                      \
     X(RoomFilterOn, "only products for: %s")                                                                         \
     X(RoomFilterNoMore, "no more products for %s this way")                                                          \
+    X(CatalogByRoom, "catalog by room")                                                                                 \
+    X(CatalogByFunction, "catalog by kind of thing")                                                                    \
     X(KeysRoomFilter,                                                                                                \
       "Control+R keeps the catalog to the products meant for one kind of room: kitchen, bathroom, bedroom, "         \
       "living room, dining room, study, outside, or all again.")                                                     \
@@ -1025,6 +1048,7 @@
     X(MapStairs, "stairs")                                                                                           \
     X(MapOn, "House map. Control+F1 says the keys.")                                                                 \
     X(MapOff, "map off")                                                                                             \
+    X(MapNotNow, "no map while an object or the build cursor is in hand")                                               \
     X(MapNoFloor, "nothing is built on floor %d")                                                                    \
     X(MapNothingHere, "nothing to use here")                                                                         \
     X(KeysMap, "House map: arrows move one tile, with Shift five; each tile says what stands there and which way it faces, the room and the floor when they change, and the walls, fences, doors and windows around it, with a sound for each. Home goes back to the selected Sim. Page Down and Page Up go through the lot's things as always, and the map goes to each one. Control+Shift+Page Up and Page Down change floor. Enter opens the menu of what stands there; Control+Enter walks the selected Sim there. R says everything, Control+L the room's layout. Control+Shift+S turns the sounds off and on. Escape or Control+M leaves the map.")\

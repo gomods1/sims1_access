@@ -14,6 +14,7 @@
 #include "../util/text.h"
 #include "buffers.h"
 #include "build_mode.h"
+#include "buy_mode.h"
 #include "map_mode.h"
 #include "navigator.h"
 #include "placement.h"
@@ -64,10 +65,10 @@ void SayRoomLayout() {
         return;
     }
     int x = 0, y = 0, level = 1;
-    if (!build::CursorTile(&x, &y, &level) && !map::CursorTile(&x, &y, &level)) {
+    if (!build::CursorTile(&x, &y, &level) && !buy::HeldTile(&x, &y, &level) && !map::CursorTile(&x, &y, &level)) {
         game::LotObject sim;
-        if (!game::GetObject(game::SelectedSim(), &sim)) {
-            speech::Say(S(Str::NoSimSelected));
+        if (!game::SelectedSimHere(&sim) && !game::GetObject(world::FocusedObject(), &sim)) {
+            speech::Say(S(game::SelectedSim() ? Str::SimNotHere : Str::NoSimSelected));
             return;
         }
         x = sim.x >> 4;
@@ -161,7 +162,7 @@ void SayRoomLayout() {
     }
     if (along.empty() || lines.size() == (size_t)spoken) lines.push_back(S(Str::LayoutNothing));
 
-    buffers::SetDetails(lines);
+    buffers::SetDetails(lines, spoken);
     std::string say;
     for (int i = 0; i < spoken; i++) say += (say.empty() ? "" : ". ") + lines[i];
     speech::Say(say + ". " + S(Str::LayoutMore));

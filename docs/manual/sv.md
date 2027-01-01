@@ -203,6 +203,8 @@ F2 öppnar Köpläge. Katalogens kategorier är flikar och dess produkter är kn
 | Pil vänster, Pil höger | Katalogens föregående eller nästa sida; upp och ned går produkt för produkt. |
 | Enter på en produkt | Börjar placera den. |
 
+F2 en gång till i köpläget sorterar katalogen efter rum, och ännu en gång efter typ.
+
 ### Placera ett föremål
 
 Medan du håller ett föremål har modden redan hittat platserna där det får plats **och kan användas** (spelets placeringskontroll, rummets väggar och dörrar, utrymmet simmarna behöver för att använda det). Platsen säger sitt rum, vad den står bredvid och åt vilket håll den är vänd.
@@ -258,6 +260,7 @@ Enter på en stil av vägg eller staket startar byggmarkören vid den valda simm
 | Page Up, Page Down | Våningen ovanför eller under. |
 | Home | Tillbaka till den valda simmen. |
 | R | Allt: det fria utrymmet åt varje håll, rummet. |
+| Kontroll+Z, Kontroll+Y | Ångrar eller gör om den senaste ändringen, överallt i byggläget; pengarna sägs. |
 | Escape | Lämnar markören. |
 
 Innan något byggs kontrollerar modden de nya väggarna. Om de skulle stänga in en sim, skära av ett föremål, stänga en dörr eller stänga av en del av tomten säger den det, och en andra Enter bygger ändå.
@@ -272,6 +275,8 @@ Vart och ett av de här verktygen har samma markör på rutor (piltangenterna, S
 - **Terräng**: jämnar ut från en markerad ruta till markören, eller höjer och sänker marken.
 
 **Gräs** använder samma markör: Enter målar rutan under den.
+
+**Dammar** är poolverktygets andra stil, minst två rutor breda. Med verktygen som höjer och sänker marken gör Kontroll+Enter eller Delete tvärtom. Väljer du en annan stil stannar markören där den var.
 
 ### Dörrar, fönster och trappor
 

@@ -271,6 +271,8 @@ kääntyy. Jokainen tuote kertoo myös kokonsa ruutuina, pidempi sivu ensin ("2 
 | Nuoli vasemmalle, nuoli oikealle | Luettelon edellinen tai seuraava sivu; ylös ja alas käyvät tuote kerrallaan. |
 | Enter tuotteen kohdalla | Aloita sen sijoittaminen. |
 
+F2 uudelleen ostotilassa järjestää luettelon huoneittain, ja vielä kerran tyypeittäin.
+
 ### Esineen sijoittaminen
 
 Kun pidät esinettä, modi on jo löytänyt paikat, joihin se mahtuu **ja joissa sitä voi käyttää**
@@ -336,6 +338,7 @@ liikkuu ruutujen välisissä kulmissa.
 | Page Up, Page Down | Ylempi tai alempi kerros. |
 | Home | Takaisin valittuun simiin. |
 | R | Kaikki: vapaa tila joka suuntaan, huone. |
+| Control+Z, Control+Y | Kumoa tai tee uudelleen viimeisin muutos, kaikkialla rakennustilassa; raha kerrotaan. |
 | Escape | Poistu kohdistimesta. |
 
 Ennen rakentamista modi tarkistaa uudet seinät. Jos ne sulkisivat simin sisään, estäisivät pääsyn
@@ -357,6 +360,8 @@ R, Escape; Control+F1 kertoo yksityiskohdat):
 - **Maasto**: tasoita merkitystä ruudusta kohdistimeen tai nosta ja laske maata.
 
 **Ruoho** käyttää samaa kohdistinta: Enter maalaa sen alla olevan ruudun.
+
+**Lammet** ovat allastyökalun toinen tyyli, vähintään kaksi ruutua leveitä. Maan nosto- ja laskutyökaluilla Control+Enter tai Delete tekee päinvastoin. Toisen tyylin valitseminen jättää kohdistimen paikalleen.
 
 ### Ovet, ikkunat ja portaat
 

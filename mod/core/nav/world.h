@@ -25,6 +25,8 @@ std::string DisplayName(const game::LotObject& o);
 // The chemistry set's potion: "poción naranja lista", "preparando una poción, 40%", "sin poción";
 // empty for anything else. By color only: a sighted player learns the effect by drinking it.
 std::string PotionState(game::Ptr object);
+// What has just broken, leaks or burns ("Televisión, averiada", "charco", "fuego"); "" for the rest.
+std::string UrgentProblem(const game::LotObject& o);
 
 void Reset();
 void Refocus();  // the lot changed: read it again on the next list

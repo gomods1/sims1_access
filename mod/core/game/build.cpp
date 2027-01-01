@@ -1,9 +1,14 @@
 #include "build.h"
 
+#include <algorithm>
+#include <cstdlib>
+
 #include "../util/log.h"
+#include "../util/text.h"
 #include "addresses.h"
 #include "lotgrid.h"
 #include "hooks.h"
+#include "iff_strings.h"
 #include "rtti.h"
 #include "ui.h"
 
@@ -27,6 +32,9 @@ Ptr WallTool() {
     Ptr tool = Rd<Ptr>(Va(addr::kCurrentTool));
     return IsKindOf(tool, "cNewWallTool") ? tool : 0;
 }
+
+// What the drag in hand costs: paying it clears it, and so does a new mouse down.
+int RunningCost(Ptr tool) { return Rd<int>(tool + addr::tool::kRunningCost); }
 
 // screenDx: the pick message's screen position moves by this much, so a drag reads as a drag.
 bool CallMouse(Ptr tool, int slot, Ptr expected, const char* what, int vx, int vy, int screenDx = 0) {
@@ -109,11 +117,33 @@ bool PaperToolActive() { return PaperTool() != 0; }
 namespace {
 Ptr PoolTool() {
     Ptr tool = Rd<Ptr>(Va(addr::kCurrentTool));
-    return IsKindOf(tool, "cPoolTool") ? tool : 0;
+    return IsKindOf(tool, "cPoolTool") || IsKindOf(tool, "cWaterTool") ? tool : 0;
 }
 }  // namespace
 
 bool PoolToolActive() { return PoolTool() != 0; }
+
+bool PondToolActive() { return IsKindOf(PoolTool(), "cWaterTool"); }
+
+std::string TerrainErrorText(int code) {
+    int index = code >= 1 && code <= 6 ? code - 1 : code == 8 ? 6 : -1;  // the switch at 0x658014
+    return index < 0 ? "" : util::CleanForSpeech(GameDataString("UIText.iff", 149, index));
+}
+
+std::string NoFundsText() { return TerrainErrorText(6); }
+
+Ptr UndoButton(bool redo) {
+    std::string tip = util::CleanForSpeech(GameDataString("UIText.iff", 139, redo ? 13 : 12));
+    if (tip.empty()) return 0;
+    std::vector<Ptr> todo = Children(MainWindow());
+    for (size_t i = 0; i < todo.size() && i < 3000; i++) {
+        Ptr w = todo[i];
+        if (!Visible(w)) continue;
+        if (IsKindOf(w, "cTSWinBtn") && util::CleanForSpeech(Tooltip(w)) == tip) return w;
+        for (Ptr c : Children(w)) todo.push_back(c);
+    }
+    return 0;
+}
 
 int TerrainToolKind() {
     Ptr tool = Rd<Ptr>(Va(addr::kCurrentTool));
@@ -139,12 +169,10 @@ int LevelTerrain(Corner from, Corner to, int* cost) {
     Log("build: level %d,%d -> %d,%d: %s, cost %d, refused %d, error %d", from.x, from.y, to.x, to.y,
         ok ? "done" : "failed", price, refused, g_lastError);
     if (cost) *cost = price;
-    if (!ok) return -1;
-    if (refused) return refused;
-    return g_lastError;
+    return ok ? refused : -1;
 }
 
-int PressTerrain(Corner at) {
+int PressTerrain(Corner at, bool reverse) {
     Ptr tool = Rd<Ptr>(Va(addr::kCurrentTool));
     bool grass = IsKindOf(tool, "cGrassTool");
     if (!grass && !IsKindOf(tool, "cSimpleAltTool")) return -1;
@@ -152,12 +180,44 @@ int PressTerrain(Corner at) {
     TileToView(at, &vx, &vy);
     g_lastError = 0;
     g_lastCost = 0;
-    bool ok = CallMouse(tool, addr::terraintool::kDownSlot, grass ? addr::terraintool::kGrassDown : addr::terraintool::kAltDown, "terrain tool down", vx, vy) &&
-              CallMouse(tool, addr::terraintool::kUpSlot, grass ? addr::terraintool::kGrassUp : addr::terraintool::kAltUp, "terrain tool up", vx, vy);
-    Log("build: terrain press %d,%d: %s, error %d", at.x, at.y, ok ? "done" : "failed", g_lastError);
-    if (!ok) return -1;
-    return g_lastError;
+    ForceModifiers(!grass && reverse, grass && reverse);
+    bool ok = CallMouse(tool, addr::terraintool::kDownSlot, grass ? addr::terraintool::kGrassDown : addr::terraintool::kAltDown, "terrain tool down", vx, vy);
+    int refused = grass ? 0 : Rd<int>(tool + addr::terraintool::kLevelError);
+    int price = grass ? 0 : Rd<int>(tool + addr::terraintool::kLevelCost);
+    ok = ok && CallMouse(tool, addr::terraintool::kUpSlot, grass ? addr::terraintool::kGrassUp : addr::terraintool::kAltUp, "terrain tool up", vx, vy);
+    ClearForcedModifiers();
+    g_lastCost = price;
+    Log("build: terrain press %d,%d%s: %s, refused %d, cost %d", at.x, at.y, reverse ? " (reverse)" : "",
+        ok ? "done" : "failed", refused, price);
+    return ok ? refused : -1;
 }
+
+namespace {
+
+// A pond: the tool digs from its start to one tile past the drag's end, so the drag ends one short.
+// Its cost is the water's, not the running one (the release runs the drag once more).
+int DrawPond(Ptr tool, int ax, int ay, int bx, int by, bool remove, int* tilesOut) {
+    int x0 = std::min(ax, bx), y0 = std::min(ay, by);
+    int x1 = std::max(x0, std::max(ax, bx) - 16), y1 = std::max(y0, std::max(ay, by) - 16);
+    g_lastError = 0;
+    g_lastCost = 0;
+    WriteU8(tool + addr::watertool::kOverLot, 1);
+    WriteU32(tool + addr::pooltool::kRemoveMode, remove ? 1 : 0);
+    bool ok = CallMouse(tool, addr::pooltool::kDownSlot, addr::watertool::kDown, "cWaterTool::MouseDown", x0, y0) &&
+              CallMouse(tool, addr::pooltool::kDragSlot, addr::watertool::kDrag, "cWaterTool::MouseDrag", x1, y1, 60);
+    int tiles = std::abs(Rd<int>(tool + addr::pooltool::kTiles));  // negative when it takes water away
+    int refused = Rd<int>(tool + addr::watertool::kError);
+    ok = ok && CallMouse(tool, addr::pooltool::kUpSlot, addr::watertool::kUp, "cWaterTool::MouseUp", x1, y1, 60);
+    WriteU32(tool + addr::pooltool::kRemoveMode, 0);
+    Log("build: pond%s: %s, %d tiles, refused %d, error %d, cost %d", remove ? " (remove)" : "", ok ? "done" : "failed",
+        tiles, refused, g_lastError, g_lastCost);
+    if (tilesOut) *tilesOut = tiles;
+    if (!ok) return -1;
+    if (tiles > 0) return 0;
+    return g_lastError ? g_lastError : refused > 0 ? refused : kNothingBuilt;
+}
+
+}  // namespace
 
 int DrawPool(Corner fromTile, Corner toTile, bool remove, int* tilesOut) {
     Ptr tool = PoolTool();
@@ -166,6 +226,7 @@ int DrawPool(Corner fromTile, Corner toTile, bool remove, int* tilesOut) {
     int ax, ay, bx, by;
     TileToView(fromTile, &ax, &ay);
     TileToView(toTile, &bx, &by);
+    if (PondToolActive()) return DrawPond(tool, ax, ay, bx, by, remove, tilesOut);
     g_lastError = 0;
     g_lastCost = 0;
     WriteU8(tool + addr::pooltool::kOverLot, 1);
@@ -173,8 +234,10 @@ int DrawPool(Corner fromTile, Corner toTile, bool remove, int* tilesOut) {
     bool ok = CallMouse(tool, addr::pooltool::kDownSlot, addr::pooltool::kDown, "cPoolTool::MouseDown", ax, ay) &&
               CallMouse(tool, addr::pooltool::kDragSlot, addr::pooltool::kDrag, "cPoolTool::MouseDrag", bx, by, 60);
     int tiles = Rd<int>(tool + addr::pooltool::kTiles);
+    int cost = RunningCost(tool);
     ok = ok && CallMouse(tool, addr::pooltool::kUpSlot, addr::pooltool::kUp, "cPoolTool::MouseUp", bx, by, 60);
     WriteU32(tool + addr::pooltool::kRemoveMode, 0);
+    if (cost > 0) g_lastCost = cost;
     Log("build: pool %d,%d -> %d,%d%s: %s, %d tiles, error %d, cost %d", fromTile.x, fromTile.y, toTile.x, toTile.y,
         remove ? " (remove)" : "", ok ? "done" : "failed", tiles, g_lastError, g_lastCost);
     if (tilesOut) *tilesOut = tiles;
@@ -183,7 +246,7 @@ int DrawPool(Corner fromTile, Corner toTile, bool remove, int* tilesOut) {
     return tiles > 0 ? 0 : kNothingBuilt;
 }
 
-int PaperRoom(const std::vector<Corner>& roomTiles, bool strip, int* wallSides) {
+int PaperRoom(const std::vector<Corner>& roomTiles, bool strip, int* wallSides, bool* shortOfMoney) {
     Ptr tool = PaperTool();
     if (wallSides) *wallSides = 0;
     if (!tool) return -1;
@@ -191,32 +254,40 @@ int PaperRoom(const std::vector<Corner>& roomTiles, bool strip, int* wallSides) 
     g_lastCost = 0;
     ForceModifiers(true, strip);
     int sides = 0, tried = 0;
+    bool noFunds = false, already = false;
     Corner hit{};
     for (Corner t : roomTiles) {
         int vx, vy;
         TileToView(t, &vx, &vy);
         tried++;
+        g_lastError = 0;
         if (!CallMouse(tool, addr::papertool::kDownSlot, addr::papertool::kDown, "cNewWallpaperTool::MouseDown", vx, vy))
             break;
         sides = PaperSessionCount(tool);
-        if (sides > 0) {
+        Ptr session = Rd<Ptr>(tool + addr::papertool::kSession);
+        noFunds = session && Rd<uint8_t>(session + addr::papertool::kSessionNoFunds) != 0;
+        // A wall it took without changing a side: no money for any, or they all have this paper.
+        already = sides == 0 && !noFunds && g_lastError == 0;
+        if (sides > 0 || noFunds || already) {
             hit = t;
+            g_lastCost = RunningCost(tool);
             CallMouse(tool, addr::papertool::kUpSlot, addr::papertool::kUp, "cNewWallpaperTool::MouseUp", vx, vy);
             break;
         }
     }
     ClearForcedModifiers();
-    Log("build: paper room (%s): %d wall sides after %d tiles (at %d,%d), cost %d", strip ? "strip" : "paper", sides,
-        tried, hit.x, hit.y, g_lastCost);
+    Log("build: paper room (%s): %d wall sides after %d tiles (at %d,%d), cost %d%s%s", strip ? "strip" : "paper", sides,
+        tried, hit.x, hit.y, g_lastCost, noFunds ? ", short of money" : "", already ? ", already so" : "");
     if (wallSides) *wallSides = sides;
+    if (shortOfMoney) *shortOfMoney = noFunds;
     if (sides > 0) {
         g_lastError = 0;  // the tiles without a wall on their edge reported "no wall here"
         return 0;
     }
-    return kNothingBuilt;
+    return noFunds ? kNoFunds : already ? kAlreadySo : kNothingBuilt;
 }
 
-int DrawFloor(Corner fromTile, Corner toTile, FloorMode mode, int* tilesChanged) {
+int DrawFloor(Corner fromTile, Corner toTile, FloorMode mode, int* tilesChanged, bool* shortOfMoney) {
     Ptr tool = FloorTool();
     if (!tool) return -1;
     int ax, ay, bx, by;
@@ -232,13 +303,17 @@ int DrawFloor(Corner fromTile, Corner toTile, FloorMode mode, int* tilesChanged)
     Ptr session = Rd<Ptr>(tool + addr::floortool::kSession);
     int tiles = session ? (Rd<Ptr>(session + addr::floortool::kSessionLast) - Rd<Ptr>(session + addr::floortool::kSessionFirst)) / 0x3c : 0;
     if (tilesChanged) *tilesChanged = tiles;
+    bool noFunds = Rd<uint8_t>(tool + addr::floortool::kNoFunds) != 0;
+    if (shortOfMoney) *shortOfMoney = noFunds;
+    int cost = RunningCost(tool);
     ok = ok && CallMouse(tool, addr::floortool::kUpSlot, addr::floortool::kUp, "cNewFloorTool::MouseUp", bx, by, 60);
     ClearForcedModifiers();
+    if (cost > 0) g_lastCost = cost;
     Log("build: floor %d,%d -> %d,%d mode %d: %s, %d tiles, error %d, cost %d", fromTile.x, fromTile.y, toTile.x,
         toTile.y, (int)mode, ok ? "done" : "failed", tiles, g_lastError, g_lastCost);
     if (!ok) return -1;
     if (g_lastError) return g_lastError;
-    return tiles > 0 ? 0 : kNothingBuilt;
+    return tiles > 0 ? 0 : noFunds ? kNoFunds : kNothingBuilt;
 }
 
 bool WallToolActive() { return WallTool() != 0; }

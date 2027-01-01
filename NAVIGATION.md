@@ -64,6 +64,11 @@ manual, and the details where it applies. No obscure combinations nobody is told
   focus to its styles and puts away the object the game brings back with it (`buy::HoldOff`);
   otherwise the arrows would start moving that object with the styles out of reach. Only Enter on
   a style picks one up.
+- **The answer to a movement key cuts off what is being said** (`speech::Reply`, the user's rule of
+  2026-12-28): arrows, Tab, Home / End, the Page keys, comma / period, Backspace, Alt+letter, typing in
+  the search, a page turn. The rest of that answer, and everything else, queues.
+- A new screen lands on its main list (the neighborhood's houses, the family picker), else on its first
+  group; a group on its first item that can be used (build mode on its first tool, not on a disabled Undo).
 - When the focused thing goes away, focus stays in its group; after an interaction menu the focus
   is back where it was (the screen's remembered focus).
 
@@ -74,7 +79,7 @@ When the task is a place, the arrows move in space:
 | Tool | Arrows | PageDown / PageUp | Ctrl+PageDown / PageUp | Shift+PageDown / PageUp | Tab / Shift+Tab | comma / period | Other |
 |---|---|---|---|---|---|---|---|
 | Placing (buy mode, `nav/buy_mode.cpp`, `PlacingKey`) | one tile, Shift five; walls, fences and windows stop it, Alt+arrows go through | the spots where it fits | the rooms with spots | the other directions on the tile | the spots too | the directions too | Enter buys, Delete sells, Escape stops, R repeats |
-| Build cursor (`nav/build_mode.cpp`) | one corner or tile, Shift five | the floor above / below | the rooms (their north-west corner) | | the rooms too | the ready-made room sizes (Insert builds one) | Space marks, Enter builds, Ctrl+Enter or Delete removes, Home back to the Sim, R, Escape leaves |
+| Build cursor (`nav/build_mode.cpp`) | one corner or tile, Shift five | the floor above / below | the rooms (their first tile from the north) | | the rooms too | the ready-made room sizes (Insert builds one) | Space marks, Enter builds, Ctrl+Enter or Delete removes (terrain: the opposite), Ctrl+Z / Ctrl+Y undo and redo (anywhere in build mode), Home back to the Sim, R, Escape leaves |
 | Live map (`nav/map_mode.cpp`, Ctrl+M) | one tile, Shift five; walls, fences and windows stop it, Alt+arrows go through | the lot's things (the map goes to each) | the rooms, as the lot's things | the kinds, as the lot's things | the HUD's groups as usual | the layer each step says: everything, objects, floors, walls, rooms | Ctrl+Shift+PageUp/Down the floors, Enter the menu of what stands there, Ctrl+Enter walks there, Home back to the Sim, R, Escape or Ctrl+M leaves |
 
 A spatial tool that walks the house stops at walls (the tester's "Zones" idea, 2026-11-06: a room

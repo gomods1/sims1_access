@@ -363,6 +363,8 @@ uintptr_t LotIdentity() {
     return cached = used ? (uintptr_t)(hash | 1) : 0;
 }
 
+bool SelectedSimHere(LotObject* out) { return GetObject(SelectedSim(), out) && InGrid(out->x >> 4, out->y >> 4); }
+
 bool GetObject(Ptr object, LotObject* out) {
     if (!IsKindOf(object, "cXObject")) return false;
     LotObject o;

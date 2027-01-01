@@ -8,8 +8,9 @@ import os
 import subprocess
 import sys
 import time
+import paths
 
-LOG = r"S:\steam\steamapps\common\The Sims Legacy Collection\SimsAccess\SimsAccess.log"
+LOG = paths.LOG
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 

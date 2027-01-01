@@ -19,7 +19,9 @@ void Reset();
 
 // Focus spoke about something new: these are its details (the first line usually repeats what was
 // spoken). Empty lines are dropped.
-void SetDetails(std::vector<std::string> lines);
+// The details become the current buffer, on the line just spoken: the first Ctrl+Up reads what was
+// not. spoken = how many of them were just said (0: it reads the first).
+void SetDetails(std::vector<std::string> lines, int spoken = 1);
 void ClearDetails();  // the screen changed: old details would describe the wrong thing
 
 // Says an event and keeps it in the events buffer.

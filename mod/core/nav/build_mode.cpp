@@ -69,6 +69,13 @@ struct State {
     int lastRoom = -1;       // the room the cursor's line last named (said again when it changes)
     int lastRoomLevel = 0;
     std::string lastRoomName;
+    // Choosing another style goes on from where the cursor was (papering five rooms meant walking
+    // there five times), while build mode stays open on the same lot.
+    uintptr_t keptOn = 0;    // game::LotIdentity(), 0 nothing kept
+    // Undo or redo was pressed: the money it moved is said once the game has done it.
+    bool undoing = false, redo = false;
+    int undoFunds = 0;
+    ULONGLONG undoAt = 0;
 };
 
 State g;
@@ -129,7 +136,7 @@ std::string RoomNameAt(int level, Tile t) {
     game::Room info;
     if (!game::GetRoom(room, &info)) return name;
     if (name.empty()) return info.outside ? S(Str::RoomOutside) : util::Format(S(Str::RoomEmpty), game::RoomTileCount(room));
-    return util::Format(S(Str::BuildRoomSize), name.c_str(), info.tiles);
+    return util::Format(S(Str::BuildRoomSize), name.c_str(), game::RoomTileCount(room));
 }
 
 std::string RoomName(Tile t) { return RoomNameAt(g.level, t); }
@@ -196,6 +203,9 @@ std::string PoolPlanLine() {
     Corner a = g.hasStart ? g.start : g.cursor;
     int w = Width(a, g.cursor), h = Depth(a, g.cursor);
     std::string from = !g.hasStart || g.start == g.cursor ? "" : util::Format(S(Str::BuildFromStart), Offset(g.start, g.cursor).c_str()) + ". ";
+    // A pond is two tiles wide at least; the game charges what lies between its tiles.
+    if (game::PondToolActive())
+        return from + util::Format(S(Str::PondPlan), std::max(w, 2), std::max(h, 2), Money((std::max(w, 2) - 1) * (std::max(h, 2) - 1) * g.price).c_str());
     return from + util::Format(S(Str::PoolPlan), w, h, w * h, Money(w * h * g.price).c_str());
 }
 
@@ -228,6 +238,12 @@ std::string PlanLine() {
 
 Tile TileSE(Corner c) { return Tile{c.x, c.y}; }
 
+// "altura 6", or "altura 6 a 9" on a slope: raising a tile lifts one of its corners.
+std::string HeightText(const uint8_t h[4]) {
+    int low = std::min({h[0], h[1], h[2], h[3]}), high = std::max({h[0], h[1], h[2], h[3]});
+    return low == high ? util::Format(S(Str::TerrainHeight), low) : util::Format(S(Str::TerrainHeights), low, high);
+}
+
 // What is at the cursor, in the order a builder needs it (the tester, 2026-10-31: coordinates
 // first made the line hard to filter): what stands there, the room when the cursor has just
 // entered it, walls or floor, whether it can be built on, the plan from the start; the
@@ -255,7 +271,7 @@ std::string ShortLine(bool withRoom = false, const std::string& fromRoom = "") {
     uint8_t h[4];
     if (game::TileHeights(g.cursor.x, g.cursor.y, h)) {
         bool sloped = h[0] != h[1] || h[0] != h[2] || h[0] != h[3];
-        if (g.terrain) parts.push_back(util::Format(S(Str::TerrainHeight), (int)std::min({h[0], h[1], h[2], h[3]})));
+        if (g.terrain) parts.push_back(HeightText(h));
         if (sloped) parts.push_back(S(Str::TerrainSloped));
     }
     std::string below = BelowLine(TileSE(g.cursor));
@@ -375,29 +391,30 @@ void AskConfirm(const std::string& warning, Corner from, Corner to, int kind) {
     speech::Say(util::Format(S(Str::BuildWarning), warning.c_str()));
 }
 
-// Draws, and says what happened; the money line comes from the narrator.
-void Draw(Corner from, Corner to, game::WallMode mode, const std::string& what) {
+// Draws, and says what happened; the money line comes from the narrator. false: nothing was built.
+bool Draw(Corner from, Corner to, game::WallMode mode, const std::string& what) {
     g.pending = false;
     int error = game::DrawWalls(from, to, mode);
     if (error == game::kNothingBuilt) {
         bool outside = !game::CornerBuildable(from) || !game::CornerBuildable(to);
         speech::Say(S(outside ? Str::BuildOutsideArea : Str::BuildFailed));
-        return;
+        return false;
     }
     if (error < 0) {
         speech::Say(S(Str::BuildFailed));
-        return;
+        return false;
     }
     if (error > 0) {
         std::string reason = game::PlacementErrorText(error);
         speech::Say(reason.empty() ? std::string(S(Str::BuildFailed)) : reason);
-        return;
+        return false;
     }
     g.rooms = rooms::NameRooms(game::LotObjects());
     // The game charges it later (on a following action), so its price is said now, as its own
     // tooltip showed it.
     int cost = game::LastDrawCost();
     buffers::Event(cost > 0 ? what + ". " + util::Format(S(Str::BuildCostWas), Money(cost).c_str()) : what);
+    return true;
 }
 
 void BuildRoom(Corner a, Corner b) {
@@ -453,7 +470,19 @@ bool Begin(uintptr_t productButton) {
 
 namespace {
 
-constexpr ULONGLONG kSettleMs = 250, kGiveUpMs = 1500;
+constexpr ULONGLONG kSettleMs = 250, kGiveUpMs = 1500, kUndoMs = 400;
+
+// "deshecho, +$70": what the undo gave back, once the game has done it.
+void FinishUndo() {
+    if (!g.undoing || GetTickCount64() - g.undoAt < kUndoMs) return;
+    g.undoing = false;
+    int funds = 0;
+    std::string line = S(g.redo ? Str::Redone : Str::Undone);
+    if (game::GetFunds(&funds) && funds != g.undoFunds)
+        line += std::string(", ") + (funds > g.undoFunds ? "+" : "-") + Money(std::abs(funds - g.undoFunds));
+    g.rooms = rooms::NameRooms(game::LotObjects());
+    buffers::Event(line);
+}
 
 bool ToolActive() {
     if (g.terrain) return game::TerrainToolKind() == g.terrain;
@@ -478,19 +507,31 @@ bool Start(uintptr_t productButton) {
         g.price = p.price;
         g.style = p.name;
     }
-    bool resume = g.active;
+    bool resume = g.active, kept = !resume && g.keptOn && g.keptOn == game::LotIdentity();
+    int floorBefore = g.level;
     g.active = true;
+    g.keptOn = game::LotIdentity();
     g.level = game::HeldLevel();
     g.rooms = rooms::NameRooms(game::LotObjects());
-    if (!resume) {
+    if (kept && floorBefore != g.level && !pool && !terrain)  // the game went back to the first floor
+        if (game::Ptr button = game::FloorButton(game::FindViewControl(game::InputRoot()), floorBefore)) {
+            game::Press(button);
+            game::Unhover(button);
+            g.level = floorBefore;
+            g.levelSetAt = GetTickCount64();
+        }
+    if (kept) {
+        g.hasStart = false;
+        g.cursor = Clamp(g.cursor);
+    } else if (!resume) {
         g.hasStart = false;
         game::LotObject sim;
-        if (game::GetObject(game::SelectedSim(), &sim)) g.cursor = Clamp({sim.x >> 4, sim.y >> 4});
+        if (game::SelectedSimHere(&sim)) g.cursor = Clamp({sim.x >> 4, sim.y >> 4});
         else g.cursor = Clamp({Size() / 2, Size() / 2});
     }
     std::vector<std::string> lines = FullLines();
     buffers::SetDetails(lines);
-    Str start = g.terrain ? Str::TerrainCursorStart : g.pool ? Str::PoolCursorStart : g.paper ? Str::PaperCursorStart
+    Str start = g.terrain ? Str::TerrainCursorStart : game::PondToolActive() ? Str::PondCursorStart : g.pool ? Str::PoolCursorStart : g.paper ? Str::PaperCursorStart
               : g.floors ? Str::FloorCursorStart : Str::BuildCursorStart;
     // The floor it works on: choosing a tool puts the view back on the first floor.
     speech::Say(util::Format(S(start), g.style.c_str()) + " " + util::Format(S(Str::FloorNumber), g.level) + ". " +
@@ -505,8 +546,15 @@ bool Start(uintptr_t productButton) {
 void Tick() {
     if (g.pressed) {
         ULONGLONG waited = GetTickCount64() - g.pressedAt;
-        if (waited >= kSettleMs && (Start(g.pressed) || waited > kGiveUpMs)) g.pressed = 0;
+        if (waited >= kSettleMs && Start(g.pressed)) g.pressed = 0;
+        else if (waited >= kSettleMs && game::HeldObject()) g.pressed = 0;  // a door, a window: buy mode's
+        else if (waited > kGiveUpMs) {  // an object in hand is buy mode's; anything else has no cursor yet
+            g.pressed = 0;
+            if (LotViewActive() && game::BuildPanelShown(game::InputRoot()) && !game::HeldObject()) speech::Say(S(Str::Unavailable));
+        }
     }
+    FinishUndo();
+    if (g.keptOn && LotViewActive() && !game::BuildPanelShown(game::InputRoot())) g.keptOn = 0;
     if (!g.active) return;
     // The floor buttons (the player's, or Shift+PageUp) change the floor the tool works on.
     if (GetTickCount64() - g.levelSetAt > 1000) g.level = game::HeldLevel();
@@ -531,8 +579,8 @@ void Move(int dx, int dy) {
 
 void MarkStart() {
     g.pending = false;
-    if (g.paper) {
-        speech::Say(S(Str::PaperNoStart));
+    if (g.paper || g.terrain == 2) {
+        speech::Say(S(g.paper ? Str::PaperNoStart : Str::TerrainNoStart));
         return;
     }
     if (g.hasStart && g.start == g.cursor) {
@@ -547,10 +595,17 @@ void MarkStart() {
 
 namespace {
 
-void DrawFloorAndSay(Corner a, Corner b, game::FloorMode mode, const std::string& what) {
+// Says the tiles the game changed, not the rectangle asked for: it leaves out those it cannot be
+// paid for (and those that already had this floor).
+void DrawFloorAndSay(Corner a, Corner b, game::FloorMode mode) {
     g.pending = false;
     int tiles = 0;
-    int error = game::DrawFloor(a, b, mode, &tiles);
+    bool shortOfMoney = false;
+    int error = game::DrawFloor(a, b, mode, &tiles, &shortOfMoney);
+    if (error == game::kNoFunds) {
+        speech::Say(game::NoFundsText());
+        return;
+    }
     if (error == game::kNothingBuilt) {
         bool outside = !game::CornerBuildable(a) || !game::CornerBuildable(b);
         speech::Say(S(outside ? Str::BuildOutsideArea : Str::FloorNothing));
@@ -569,22 +624,22 @@ void DrawFloorAndSay(Corner a, Corner b, game::FloorMode mode, const std::string
     int cost = game::LastDrawCost();
     bool laying = mode == game::FloorMode::Area || mode == game::FloorMode::FillRoom;
     if (cost <= 0 && laying) cost = tiles * g.price;
-    std::string line = what;
+    std::string line;
     if (mode == game::FloorMode::FillRoom || mode == game::FloorMode::ClearRoom)
-        line += ", " + util::Format(S(Str::FloorTiles), tiles);
+        line = std::string(S(mode == game::FloorMode::FillRoom ? Str::FloorRoomLaid : Str::FloorRoomCleared)) + ", " +
+               util::Format(S(Str::FloorTiles), tiles);
+    else
+        line = util::Format(S(laying ? Str::FloorLaid : Str::FloorRemoved), tiles);
+    if (shortOfMoney) line += ". " + game::NoFundsText();
     buffers::Event(cost > 0 ? line + ". " + util::Format(S(Str::BuildCostWas), Money(cost).c_str()) : line);
 }
 
 void BuildFloor(bool room, bool remove) {
     if (room) {  // the room under the cursor: no start needed
-        DrawFloorAndSay(g.cursor, g.cursor, remove ? game::FloorMode::ClearRoom : game::FloorMode::FillRoom,
-                        S(remove ? Str::FloorRoomCleared : Str::FloorRoomLaid));
+        DrawFloorAndSay(g.cursor, g.cursor, remove ? game::FloorMode::ClearRoom : game::FloorMode::FillRoom);
         return;
     }
-    Corner a = g.hasStart ? g.start : g.cursor, b = g.cursor;
-    int tiles = Width(a, b) * Depth(a, b);
-    DrawFloorAndSay(a, b, remove ? game::FloorMode::Remove : game::FloorMode::Area,
-                    util::Format(S(remove ? Str::FloorRemoved : Str::FloorLaid), tiles));
+    DrawFloorAndSay(g.hasStart ? g.start : g.cursor, g.cursor, remove ? game::FloorMode::Remove : game::FloorMode::Area);
 }
 
 }  // namespace
@@ -612,14 +667,19 @@ void PaperRoom(bool strip) {
         return (game::WallsAt(g.level, c.x, c.y) & (game::kWallNorth | game::kWallWest)) != 0;
     });
     int sides = 0;
-    int error = game::PaperRoom(walled, strip, &sides);
+    bool shortOfMoney = false;
+    int error = game::PaperRoom(walled, strip, &sides, &shortOfMoney);
     if (error != 0) {
-        speech::Say(S(Str::PaperNoWalls));
+        speech::Say(error == game::kNoFunds      ? game::NoFundsText()
+                    : error == game::kAlreadySo ? std::string(S(strip ? Str::FloorNothing : Str::PaperSame))
+                                                : std::string(S(Str::PaperNoWalls)));
         return;
     }
     int cost = game::LastDrawCost();
-    if (cost <= 0 && !strip) cost = sides * g.price;
+    // the tool lists tiles; a corner's has two sides, each paid
+    if (cost > 0 && !strip && g.price > 0) sides = cost / g.price;
     std::string line = util::Format(S(strip ? Str::PaperStripped : Str::PaperDone), sides);
+    if (shortOfMoney) line += ". " + game::NoFundsText();
     buffers::Event(cost > 0 ? line + ". " + util::Format(S(Str::BuildCostWas), Money(cost).c_str()) : line);
 }
 
@@ -668,8 +728,10 @@ void BuildPool(bool remove) {
     }
     int cost = game::LastDrawCost();
     if (cost <= 0 && !remove) cost = tiles * g.price;
-    std::string line = util::Format(S(remove ? Str::PoolRemoved : Str::PoolBuilt), tiles);
-    if (!remove) line += ". " + std::string(S(Str::PoolNeedsLadder));
+    bool pond = game::PondToolActive();
+    std::string line = pond ? util::Format(S(remove ? Str::PondRemoved : Str::PondBuilt), std::max(se.x - nw.x + 1, 2), std::max(se.y - nw.y + 1, 2))
+                            : util::Format(S(remove ? Str::PoolRemoved : Str::PoolBuilt), tiles);
+    if (!remove && !pond) line += ". " + std::string(S(Str::PoolNeedsLadder));
     buffers::Event(cost > 0 ? line + ". " + util::Format(S(Str::BuildCostWas), Money(cost).c_str()) : line);
 }
 
@@ -677,24 +739,47 @@ void BuildPool(bool remove) {
 
 namespace {
 
-void BuildTerrain() {
+void SayTerrainError(int error) {
+    std::string reason = error > 0 ? game::TerrainErrorText(error) : "";
+    speech::Say(reason.empty() ? std::string(S(Str::BuildFailed)) : reason);
+}
+
+// `remove`: Ctrl+Enter and Delete, the opposite of what the tool does (lower, raise, no grass).
+void BuildTerrain(bool remove) {
     g.pending = false;
-    if (g.terrain >= 2) {  // raise, lower, grass: the tile under the cursor
-        int error = game::PressTerrain(g.cursor);
-        if (error != 0) {
-            std::string reason = error > 0 ? game::PlacementErrorText(error) : "";
-            speech::Say(reason.empty() ? std::string(S(Str::BuildFailed)) : reason);
+    if (g.terrain == 3) {  // grass: the rectangle from the start, or the tile under the cursor
+        Corner a = g.hasStart ? g.start : g.cursor;
+        for (int y = std::min(a.y, g.cursor.y); y <= std::max(a.y, g.cursor.y); y++)
+            for (int x = std::min(a.x, g.cursor.x); x <= std::max(a.x, g.cursor.x); x++)
+                if (int error = game::PressTerrain({x, y}, remove)) {
+                    SayTerrainError(error);
+                    return;
+                }
+        buffers::Event(S(Str::TerrainChanged));
+        return;
+    }
+    if (g.terrain == 2) {  // raise, lower: the tile under the cursor
+        if (int error = game::PressTerrain(g.cursor, remove)) {
+            SayTerrainError(error);
             return;
         }
-        buffers::Event(S(Str::TerrainChanged));
+        int cost = game::LastDrawCost();
+        std::string line = S(Str::TerrainChanged);
+        uint8_t h[4];
+        if (game::TileHeights(g.cursor.x, g.cursor.y, h))
+            line += ", " + HeightText(h);
+        buffers::Event(cost > 0 ? line + ". " + util::Format(S(Str::BuildCostWas), Money(cost).c_str()) : line);
+        return;
+    }
+    if (remove) {  // level ground has nothing to take away
+        speech::Say(S(Str::FloorNothing));
         return;
     }
     Corner a = g.hasStart ? g.start : g.cursor;
     int cost = 0;
     int error = game::LevelTerrain(a, g.cursor, &cost);
     if (error != 0) {
-        std::string reason = error > 0 ? game::PlacementErrorText(error) : "";
-        speech::Say(reason.empty() ? std::string(S(Str::BuildFailed)) : reason);
+        SayTerrainError(error);
         return;
     }
     std::string line = util::Format(S(Str::TerrainLeveled), Width(a, g.cursor), Depth(a, g.cursor));
@@ -705,7 +790,7 @@ void BuildTerrain() {
 
 void Build(bool room, bool remove) {
     if (g.terrain) {
-        BuildTerrain();
+        BuildTerrain(remove);
         return;
     }
     if (g.pool) {
@@ -752,8 +837,8 @@ void Build(bool room, bool remove) {
         AskConfirm(warning, a, b, 0);
         return;
     }
-    Draw(a, b, game::WallMode::Line, util::Format(S(shape == kDiagonal ? Str::BuiltDiagonal : Str::BuiltWall), Segments(a, b)));
-    g.start = b;  // the next wall goes on from here, as a sighted builder draws room outlines
+    if (Draw(a, b, game::WallMode::Line, util::Format(S(shape == kDiagonal ? Str::BuiltDiagonal : Str::BuiltWall), Segments(a, b))))
+        g.start = b;  // the next wall goes on from here, as a sighted builder draws room outlines
 }
 
 void NextPreset(int delta) {
@@ -802,19 +887,20 @@ void ChangeFloor(int delta) {
     Cue();
 }
 
-// Ctrl+PageDown / Ctrl+PageUp: the rooms of this floor (on an upper floor, of the floor below,
-// where its walls and floors go), by the engine's room order; the cursor goes to the room's
-// north-west corner.
+// Ctrl+PageDown / Ctrl+PageUp: the rooms of this floor (on an upper floor, for walls, of the floor
+// below, where they go), by the engine's room order; the cursor goes to the room's first tile from
+// the north (the corner of an L-shaped room's bounds can stand in another room).
 void NextRoom(int delta) {
     int level = g.level;
     int n = Size();
     struct Box {
         int room, x0, y0, x1, y1;
+        Corner first;
     };
     std::vector<Box> boxes;
-    for (int pass = 0; pass < 2 && boxes.empty(); pass++) {
-        level = pass == 0 && g.level > 1 ? g.level - 1 : g.level;
-        if (pass == 1 && level == (g.level > 1 ? g.level - 1 : g.level)) break;
+    bool inside = g.paper || (g.floors && !g.pool && !g.terrain);  // these work in the rooms of their own floor
+    for (int pass = 0; pass < (g.level > 1 ? 2 : 1) && boxes.empty(); pass++) {
+        level = g.level > 1 && (pass == 0) != inside ? g.level - 1 : g.level;
         std::map<int, Box> byRoom;
         for (int y = 0; y < n; y++)
             for (int x = 0; x < n; x++) {
@@ -822,7 +908,7 @@ void NextRoom(int delta) {
                 game::Room info;
                 if (room == game::kNoRoom || !game::GetRoom(room, &info) || info.outside) continue;
                 auto it = byRoom.find(room);
-                if (it == byRoom.end()) byRoom[room] = Box{room, x, y, x, y};
+                if (it == byRoom.end()) byRoom[room] = Box{room, x, y, x, y, {x, y}};
                 else {
                     Box& b = it->second;
                     b.x0 = std::min(b.x0, x);
@@ -840,8 +926,8 @@ void NextRoom(int delta) {
     int count = (int)boxes.size();
     g.roomIndex = g.roomIndex < 0 ? (delta > 0 ? 0 : count - 1) : ((g.roomIndex + delta) % count + count) % count;
     const Box& b = boxes[g.roomIndex];
-    g.cursor = Clamp({b.x0, b.y0});
-    std::string line = util::Format(S(Str::BuildRoomJump), RoomNameAt(level, Tile{b.x0, b.y0}).c_str(),
+    g.cursor = Clamp(b.first);
+    std::string line = util::Format(S(Str::BuildRoomJump), RoomNameAt(level, Tile{b.first.x, b.first.y}).c_str(),
                                     b.x1 - b.x0 + 1, b.y1 - b.y0 + 1);
     std::vector<std::string> lines = FullLines();
     buffers::SetDetails(lines);
@@ -852,10 +938,35 @@ void NextRoom(int delta) {
 
 void Home() {
     game::LotObject sim;
-    if (!game::GetObject(game::SelectedSim(), &sim)) return;
-    g.cursor = Clamp({sim.x >> 4, sim.y >> 4});
+    if (game::SelectedSimHere(&sim)) g.cursor = Clamp({sim.x >> 4, sim.y >> 4});
+    else g.cursor = Clamp({Size() / 2, Size() / 2});  // a lot without a family: its middle
     SayShort();
 }
+
+bool Undo(bool redo) {
+    game::Ptr button = LotViewActive() ? game::UndoButton(redo) : 0;
+    if (!button) return false;
+    if (!game::ButtonEnabled(button)) {
+        speech::Say(S(redo ? Str::NothingToRedo : Str::NothingToUndo));
+        return true;
+    }
+    g.undoing = true;
+    g.redo = redo;
+    g.undoAt = GetTickCount64();
+    g.pending = false;
+    if (!game::GetFunds(&g.undoFunds)) g.undoFunds = 0;
+    game::Press(button);
+    game::Unhover(button);
+    return true;
+}
+
+bool UndoButtonPressed(uintptr_t button) {
+    for (bool redo : {false, true})
+        if (button && button == game::UndoButton(redo)) return Undo(redo);
+    return false;
+}
+
+bool SaysMoney() { return g.undoAt && GetTickCount64() - g.undoAt < 2000; }
 
 void Repeat() {
     std::vector<std::string> lines = FullLines();

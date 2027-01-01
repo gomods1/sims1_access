@@ -1,5 +1,6 @@
 #include "buffers.h"
 
+#include <algorithm>
 #include <cctype>
 
 #include "../speech/speech.h"
@@ -60,16 +61,17 @@ void Reset() {
     g_current = 0;
 }
 
-void SetDetails(std::vector<std::string> lines) {
+void SetDetails(std::vector<std::string> lines, int spoken) {
     std::vector<std::string> clean;
     for (std::string& line : lines) {
         std::string text = util::CleanForSpeech(line);
         if (!text.empty()) clean.push_back(std::move(text));
     }
     Buffer& b = Details();
+    g_current = 0;  // after reading events, Ctrl+Up is about the thing in focus again
     if (clean == b.items) return;  // the same thing again: the player keeps their place
     b.items = std::move(clean);
-    b.cursor = -1;
+    b.cursor = std::min(spoken, (int)b.items.size()) - 1;
 }
 
 void ClearDetails() {
@@ -78,7 +80,7 @@ void ClearDetails() {
 }
 
 void Event(const std::string& text) {
-    speech::Say(text);
+    speech::SayEvent(text);
     Record(text);
 }
 

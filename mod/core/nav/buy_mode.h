@@ -25,6 +25,7 @@ void Reset();
 // (the lot may have changed since: a new upper floor makes room for stairs).
 void Renew();
 void Tick();        // follows the buy tool: placing starts and ends, the next one of a kind
+bool HeldTile(int* x, int* y, int* level);  // where the object in hand is shown; false with none
 bool Placing();     // an object is being placed: the spot keys work
 
 void NextSpot(int delta);

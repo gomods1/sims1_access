@@ -203,6 +203,8 @@ F2 abre el Modo Comprar. Las categorías del catálogo son pestañas y sus produ
 | Izquierda, Derecha | La página anterior o siguiente del catálogo; Arriba y Abajo van producto a producto. |
 | Intro sobre un producto | Empieza a colocarlo. |
 
+Pulsar otra vez F2 en el modo Comprar ordena el catálogo por habitación, y una vez más por tipo de objeto.
+
 ### Colocar un objeto
 
 Mientras sostienes un objeto, el mod ya ha encontrado los sitios donde cabe **y se puede usar** (la comprobación de colocación del juego, las paredes y puertas de la habitación, el espacio que necesitan los Sims para usarlo). El sitio dice su habitación, lo que tiene al lado y hacia dónde mira.
@@ -258,6 +260,7 @@ Intro sobre un estilo de pared o de valla inicia el cursor de construcción en e
 | Retroceder página, Avanzar página | El piso de arriba o de abajo. |
 | Inicio | Vuelve al Sim seleccionado. |
 | R | Todo: el espacio libre en cada dirección, la habitación. |
+| Control+Z, Control+Y | Deshace o rehace el último cambio, en cualquier parte del modo Construir; dice el dinero. |
 | Escape | Sale del cursor. |
 
 Antes de construir, el mod comprueba las paredes nuevas. Si encerrarían a un Sim, dejarían un objeto sin acceso, cerrarían una puerta o aislarían parte del solar, lo dice, y un segundo Intro construye de todos modos.
@@ -272,6 +275,8 @@ Cada una de estas herramientas tiene el mismo cursor por casillas (flechas, May�
 - **Terreno**: nivelar desde una casilla marcada hasta el cursor, o subir y bajar el terreno.
 
 **Hierba** usa el mismo cursor: Intro pinta la casilla bajo él.
+
+Los **estanques** son el segundo estilo de la herramienta de agua, de dos casillas de ancho como mínimo. Con las herramientas de elevar y rebajar el terreno, Control+Intro o Suprimir hace lo contrario. Al elegir otro estilo, el cursor se queda donde estaba.
 
 ### Puertas, ventanas y escaleras
 

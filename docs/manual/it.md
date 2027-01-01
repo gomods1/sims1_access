@@ -203,6 +203,8 @@ F2 apre Compra. Le categorie del catalogo sono schede e i suoi prodotti pulsanti
 | Freccia sinistra, freccia destra | La pagina precedente o successiva del catalogo; su e giù vanno da un prodotto all'altro. |
 | Invio su un prodotto | Inizia a posizionarlo. |
 
+Premere ancora F2 in modalità Compra ordina il catalogo per stanza, e un'altra volta per tipo di oggetto.
+
 ### Posizionare un oggetto
 
 Mentre tieni un oggetto, la mod ha già trovato le posizioni in cui ci sta **e si può usare** (il controllo di posizionamento del gioco, i muri e le porte della stanza, lo spazio che serve ai Sim per usarlo). La posizione dice la sua stanza, cosa c'è accanto e verso dove è rivolto l'oggetto.
@@ -258,6 +260,7 @@ Invio su uno stile di muro o di recinto avvia il cursore di costruzione sul Sim 
 | Pagina su, Pagina giù | Il piano di sopra o di sotto. |
 | Inizio | Torna al Sim selezionato. |
 | R | Tutto: lo spazio libero in ogni direzione, la stanza. |
+| Control+Z, Control+Y | Annulla o ripristina l'ultima modifica, ovunque in modalità Costruisci; il denaro viene detto. |
 | Esc | Esce dal cursore. |
 
 Prima di costruire, la mod controlla i nuovi muri. Se chiudessero dentro un Sim, impedissero di raggiungere un oggetto, chiudessero una porta o isolassero parte del lotto, lo dice, e un secondo Invio costruisce comunque.
@@ -272,6 +275,8 @@ Ognuno di questi strumenti ha lo stesso cursore sulle caselle (frecce, Maiusc pe
 - **Terreno**: livella da una casella segnata fino al cursore, oppure alza e abbassa il terreno.
 
 **Erba** usa lo stesso cursore: Invio dipinge la casella sotto.
+
+I **laghetti** sono il secondo stile dello strumento piscina, larghi almeno due caselle. Con gli strumenti che alzano e abbassano il terreno, Control+Invio o Canc fa il contrario. Scegliere un altro stile lascia il cursore dov'era.
 
 ### Porte, finestre e scale
 

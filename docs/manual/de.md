@@ -203,6 +203,8 @@ F2 öffnet den Kaufmodus. Die Kategorien des Katalogs sind Registerkarten und se
 | Pfeil nach links, Pfeil nach rechts | Die vorige oder nächste Seite des Katalogs; oben und unten gehen von Produkt zu Produkt. |
 | Eingabe auf einem Produkt | Beginnt, es zu platzieren. |
 
+F2 noch einmal im Kaufmodus sortiert den Katalog nach Räumen, und ein weiteres Mal nach Art der Dinge.
+
 ### Ein Objekt platzieren
 
 Während Du ein Objekt hältst, hat der Mod schon die Plätze gefunden, an die es passt **und an denen es benutzt werden kann** (die Platzierungsprüfung des Spiels, die Wände und Türen des Raums, der Platz, den Sims zum Benutzen brauchen). Der Platz sagt seinen Raum, was daneben steht und wohin das Objekt schaut.
@@ -258,6 +260,7 @@ Eingabe auf einem Wand- oder Zaunstil startet den Bau-Cursor beim ausgewählten 
 | Bild auf, Bild ab | Das Stockwerk darüber oder darunter. |
 | Pos1 | Zurück zum ausgewählten Sim. |
 | R | Alles: der freie Platz in jede Richtung, der Raum. |
+| Strg+Z, Strg+Y | Macht die letzte Änderung rückgängig oder stellt sie wieder her, überall im Baumodus; das Geld wird angesagt. |
 | Esc | Verlässt den Cursor. |
 
 Vor dem Bauen prüft der Mod die neuen Wände. Wenn sie einen Sim einsperren, ein Objekt abschneiden, eine Tür schließen oder einen Teil des Grundstücks abtrennen würden, sagt er es, und ein zweites Eingabe baut trotzdem.
@@ -272,6 +275,8 @@ Jedes dieser Werkzeuge hat denselben Cursor auf den Feldern (Pfeiltasten, Umscha
 - **Gelände**: von einem markierten Feld bis zum Cursor einebnen, oder den Boden anheben und absenken.
 
 **Gras** benutzt denselben Cursor: Eingabe malt das Feld darunter.
+
+**Teiche** sind der zweite Stil des Pool-Werkzeugs, mindestens zwei Felder breit. Bei den Werkzeugen zum Anheben und Absenken macht Strg+Eingabe oder Entf das Gegenteil. Wer einen anderen Stil wählt, behält die Stelle des Cursors.
 
 ### Türen, Fenster und Treppen
 

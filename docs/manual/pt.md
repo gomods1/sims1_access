@@ -275,6 +275,8 @@ página. Cada produto diz também o seu tamanho em quadrados, o lado mais longo 
 | Seta para a esquerda, Seta para a direita | A página anterior ou seguinte do catálogo; cima e baixo vão de produto em produto. |
 | Enter em um produto | Começa a posicioná-lo. |
 
+F2 de novo no modo Compra organiza o catálogo por cômodo, e mais uma vez por tipo de objeto.
+
 ### Posicionar um objeto
 
 Enquanto você segura um objeto, o mod já encontrou os lugares onde ele cabe **e pode ser usado**
@@ -340,6 +342,7 @@ move pelos cantos entre os quadrados.
 | Page Up, Page Down | O andar de cima ou de baixo. |
 | Home | Volta ao Sim selecionado. |
 | R | Tudo: o espaço livre em cada direção, o cômodo. |
+| Control+Z, Control+Y | Desfaz ou refaz a última mudança, em qualquer parte do modo Construção; o dinheiro é dito. |
 | Esc | Sai do cursor. |
 
 Antes de construir, o mod verifica as novas paredes. Se elas fossem prender um Sim, isolar um
@@ -361,6 +364,8 @@ R, Esc; Control+F1 para os detalhes):
 - **Terreno**: nivela de um quadrado marcado até o cursor, ou levanta e abaixa o chão.
 
 **Grama** usa o mesmo cursor: Enter pinta o quadrado embaixo dele.
+
+Os **lagos** são o segundo estilo da ferramenta de piscina, com pelo menos dois quadrados de largura. Com as ferramentas de levantar e abaixar o terreno, Control+Enter ou Delete faz o contrário. Ao escolher outro estilo, o cursor fica onde estava.
 
 ### Portas, janelas e escadas
 

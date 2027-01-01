@@ -9,6 +9,8 @@ Usage:
   python tools/mod_strings.py export <language>        JSON to stdout: [{id, group, english, text}]
   python tools/mod_strings.py write <language> <json>  lang/<language>.cpp from {id: text} (or the
                                                        export format); missing ids are left out
+  python tools/mod_strings.py add <json>               new strings into every file at once, from
+                                                       {id: {language: text}}
 Languages: french german italian spanish dutch danish swedish norwegian finnish portuguese japanese
 polish simplified_chinese traditional_chinese thai korean
 """
@@ -159,9 +161,9 @@ def entry_lines(string_id: str, text: str) -> list[str]:
     return lines
 
 
-def write(language: str, json_path: str) -> int:
+def write(language: str, json_path: str | dict) -> int:
     name, table, numbers = LANGUAGES[language]
-    data = json.load(open(json_path, encoding="utf-8"))
+    data = json_path if isinstance(json_path, dict) else json.load(open(json_path, encoding="utf-8"))
     texts = {r["id"]: r["text"] for r in data} if isinstance(data, list) else data
     out = [
         f"// {name}: the game's language {numbers}. Written by tools/mod_strings.py from a translation of",
@@ -201,6 +203,15 @@ def write(language: str, json_path: str) -> int:
     return 0
 
 
+def add(json_path: str) -> int:
+    data = json.load(open(json_path, encoding="utf-8"))
+    for language in LANGUAGES:
+        texts = read_translation(language)
+        texts.update({i: by_language[language] for i, by_language in data.items() if by_language.get(language)})
+        write(language, texts)
+    return check()
+
+
 def main(argv: list[str]) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     if argv[:1] == ["check"]:
@@ -209,6 +220,8 @@ def main(argv: list[str]) -> int:
         return export(argv[1])
     if len(argv) == 3 and argv[0] == "write" and argv[1] in LANGUAGES:
         return write(argv[1], argv[2])
+    if len(argv) == 2 and argv[0] == "add":
+        return add(argv[1])
     print(__doc__)
     return 1
 

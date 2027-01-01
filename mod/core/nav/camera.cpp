@@ -152,10 +152,12 @@ void SelectSim(int index, bool card) {
         speech::Say(S(Str::NotOnLot));
         return;
     }
+    int before = game::SelectedNeighborId();
     int id = game::SelectFamilyMember(game::InputRoot(), index, card);
     if (id < 0) speech::Say(util::Format(S(Str::NoSuchSim), index + 1));
     // The change itself is announced by Tick ("Isabel, seleccionado, Comer"); pressing the
     // portrait of the Sim already selected centers the camera on it, as the game does.
+    else if (id == before && !card) speech::Say(game::NeighborName(id) + ", " + S(Str::Selected));
 }
 
 }  // namespace nav::camera

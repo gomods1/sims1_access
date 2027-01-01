@@ -301,10 +301,30 @@ void Renew() {
 
 bool Placing() { return game::IsPlacing() && game::HeldObject() != 0; }
 
+bool HeldTile(int* x, int* y, int* level) {
+    const placement::Spot* s = Placing() && !g.free ? CurrentSpot() : nullptr;
+    if (!Placing() || (!g.free && !s)) return false;
+    game::Tile t = g.free ? g.freeTile : s->tile;
+    *x = t.x;
+    *y = t.y;
+    *level = game::HeldLevel();
+    return true;
+}
+
+// Buy mode's button (or F2) pressed again sorts the catalog the other way: by what things do, by
+// the room they are for.
+void WatchCatalogSort() {
+    static int was = -1;
+    int sort = LotViewActive() && game::BuyCatalogShown() ? game::CatalogSort() : -1;
+    if (sort != was && sort >= 0 && was >= 0) buffers::Event(S(sort == 0 ? Str::CatalogByRoom : Str::CatalogByFunction));
+    was = sort;
+}
+
 // The game makes a new held object whenever the real mouse enters the lot; the same product
 // keeps its spots and just shows again. A new product, or the next one after buying, gets new
 // spots.
 void Tick() {
+    WatchCatalogSort();
     if (GetTickCount64() < g_holdOffUntil) {
         if (game::IsBuying()) {
             game::CancelPlacing();
@@ -590,6 +610,32 @@ std::string CursorPart(const std::vector<game::Tile>& footprint, game::Tile lead
 
 constexpr int kNearestFitRadius = 6;
 
+// Whether the held object (lifted, turned) goes on the tile, as the game's own cursor decides it
+// (0x633290): on the floor, and when it runs into something there, on a free place of that thing
+// (a lamp on a table; *on = the table). 0, or the engine's reason.
+int CheckHere(game::Tile tile, int level, game::Ptr* on = nullptr) {
+    int error = game::CheckHeldAt(tile, level);
+    if (on) *on = 0;
+    if (error != game::kErrorIntersects) return error;
+    // Everything on the tile: a counter under a window shares it with the window. One reading of
+    // the lot serves the hundreds of tiles a key press asks about (FitHint).
+    static std::vector<game::PlacedPart> parts;
+    static ULONGLONG readAt = 0;
+    if (GetTickCount64() - readAt > 200) {
+        parts = game::PlacedParts();
+        readAt = GetTickCount64();
+    }
+    for (const game::PlacedPart& p : parts) {
+        if (p.level != level || p.tileX != tile.x || p.tileY != tile.y || p.object == game::HeldObject()) continue;
+        for (int slot : game::FreeSlotsFor(p.object))
+            if (game::CheckHeldOn(tile, level, p.object, slot) == 0) {
+                if (on) *on = p.object;
+                return 0;
+            }
+    }
+    return error;
+}
+
 // Where the held object (lifted) fits after all, when it does not on the cursor's tile facing
 // the cursor's way: turned on the same tile ("cabe girado: mirando al sur": a pool ladder was on
 // the right tile facing the wrong way, a tester), else the nearest tile it fits on. Leaves it
@@ -600,7 +646,7 @@ std::string FitHint(game::Tile tile, int level, int direction) {
     if (game::HeldRotationStep() > 0)
         for (int k = 1; k < 4; k++) directions.push_back((direction + 2 * k) & 7);
     for (size_t i = 1; i < directions.size(); i++)
-        if (game::TurnHeld(directions[i]) && game::CheckHeldAt(tile, level) == 0)
+        if (game::TurnHeld(directions[i]) && CheckHere(tile, level) == 0)
             return util::Format(S(Str::FitsTurned),
                                 util::Format(S(Str::FacingDirection), S(placement::CompassWord(game::CompassOf(directions[i])))).c_str());
     // the tiles around, nearest first (the cursor's room before others at the same distance)
@@ -616,7 +662,7 @@ std::string FitHint(game::Tile tile, int level, int direction) {
     std::stable_sort(around.begin(), around.end(), [](const auto& a, const auto& b) { return a.first < b.first; });
     for (const auto& candidate : around)
         for (int d : directions) {
-            if (!game::TurnHeld(d) || game::CheckHeldAt(candidate.second, level) != 0) continue;
+            if (!game::TurnHeld(d) || CheckHere(candidate.second, level) != 0) continue;
             LogVerbose("nearest fit %d,%d facing %d after %llu ms", candidate.second.x, candidate.second.y, d,
                        GetTickCount64() - start);
             return util::Format(S(Str::NearestFit), OffsetWords(candidate.second.x - tile.x, candidate.second.y - tile.y).c_str(),
@@ -631,7 +677,8 @@ std::string FreeLine(bool withRoom = false, bool withShape = false) {
     game::Ptr held = game::HeldObject();
     game::LiftHeld();
     game::TurnHeld(g.freeDirection);
-    int error = game::CheckHeldAt(g.freeTile, level);
+    game::Ptr on = 0;
+    int error = CheckHere(g.freeTile, level, &on);
     g.freeFits = error == 0;
     std::string hint;
     if (error != 0) {
@@ -642,7 +689,12 @@ std::string FreeLine(bool withRoom = false, bool withShape = false) {
     camera::LookAt(held);
     std::vector<game::Tile> footprint = game::FootprintAt(held, g.freeTile);
     std::string line;
-    if (error == 0) line = S(Str::FreeFits);
+    if (error == 0) {
+        line = S(Str::FreeFits);
+        game::LotObject surface;
+        if (on && game::GetObject(on, &surface))
+            line += ", " + util::Format(S(Str::OnTopOf), world::DisplayName(surface).c_str());
+    }
     else {
         std::string why = game::PlacementErrorText(error);
         line = util::Format(S(Str::FreeNoFit), why.empty() ? S(Str::DoesNotFit) : why.c_str());
@@ -722,7 +774,7 @@ void MoveFree(int dx, int dy, bool throughWalls) {
         if (s) {
             g.freeTile = s->tile;
             g.freeDirection = s->direction >= 0 ? s->direction : game::ObjectDirection(game::HeldObject());
-        } else if (game::GetObject(game::SelectedSim(), &sim)) {
+        } else if (game::SelectedSimHere(&sim)) {
             g.freeTile = game::Tile{sim.x >> 4, sim.y >> 4};
             g.freeDirection = game::ObjectDirection(game::HeldObject());
         }
@@ -771,7 +823,7 @@ void NextThing(int delta) {
         game::LotObject sim;
         if (g.free) origin = g.freeTile;
         else if (spot) origin = spot->tile;
-        else if (game::GetObject(game::SelectedSim(), &sim)) origin = game::Tile{sim.x >> 4, sim.y >> 4};
+        else if (game::SelectedSimHere(&sim)) origin = game::Tile{sim.x >> 4, sim.y >> 4};
         std::vector<std::pair<int, int>> byDistance;  // (squared distance, id)
         for (const game::LotObject& o : game::LotObjects()) {
             if (o.person || o.level != level || o.object == held || std::find(own.begin(), own.end(), o.object) != own.end())
@@ -821,7 +873,7 @@ void NextThing(int delta) {
                 }
                 for (int k = 0; k < (pass == 0 ? 1 : 4) && !found; k++) {
                     int d = (facing + 2 * k) % 8;
-                    if (!game::TurnHeld(d) || game::CheckHeldAt(t, level) != 0) continue;
+                    if (!game::TurnHeld(d) || CheckHere(t, level) != 0) continue;
                     found = true;
                     g.freeTile = t;
                     g.freeDirection = d;
@@ -867,6 +919,8 @@ void Repeat() {
     SaySpot(SpotLine());
 }
 
+bool BuildStyle(game::Ptr button) { return game::IsKindOf(game::Parent(button), "cWinArch"); }
+
 // What the catalog's popup shows on hover: name, price, ratings, then its description. The
 // button's role and state follow the name: "Silla Nalghaus, botón, $80, comodidad 2. ...".
 std::string ProductText(game::Ptr button) {
@@ -877,7 +931,9 @@ std::string ProductText(game::Ptr button) {
     std::string s = p.name + role;
     if (game::ButtonChecked(button)) s += std::string(", ") + S(Str::Selected);
     s += ", " + ProductFacts(p, price.empty() ? util::Money(p.price) : price);
-    if (!p.description.empty()) s += ". " + p.description;
+    // A wallpaper's or floor's ends with half a minute of mouse instructions, for each of hundreds of
+    // styles: build mode's say their name and price, the details have what describes them.
+    if (!p.description.empty() && !BuildStyle(button)) s += ". " + p.description;
     return s;
 }
 
@@ -935,6 +991,7 @@ std::vector<std::string> FoundProductDetails(game::Ptr product) {
 std::vector<std::string> ProductDetails(game::Ptr button) {
     game::ProductInfo p;
     if (!game::ReadProductOfButton(button, &p)) return {game::Tooltip(button)};
+    if (BuildStyle(button)) p.description = p.summary;  // without the mouse's instructions
     return DetailsOf(p, game::Tooltip(button));
 }
 

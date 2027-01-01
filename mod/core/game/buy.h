@@ -18,6 +18,7 @@ constexpr int kSkillCount = 7;   // cooking, mechanical, logic, body, creativity
 struct ProductInfo {
     Ptr product = 0;
     std::string name, description;  // UTF-8, the catalog's
+    std::string summary;             // the description up to its first empty line (the rest: how to use it)
     int price = 0;
     Ptr type = 0;                    // object type record
     uint16_t functionFlags = 0;      // buy mode category (game/lot.h FunctionFlag)
@@ -42,6 +43,7 @@ bool HeldProduct(ProductInfo* out);
 // applies before its category ones. Names starting with "*" are left out.
 std::vector<Ptr> BuyCatalogProducts();
 Ptr BuyCatalog();        // the Catalog those come from (it is made again when the lot changes)
+int CatalogSort();        // 0 by room, 1 by function (a home); 2.. the catalogs of other kinds of lot; -1 none
 bool BuyCatalogShown();  // buy mode's catalog panel (cWinCatalog) is on screen
 // Chooses a product the way a press on its catalog button does (0x4744a0), whatever page the
 // catalog shows: the buy tool takes it in hand. The game refuses what the family cannot afford.
@@ -77,6 +79,7 @@ int CheckHeldAt(Tile lead, int level);
 // The catalog's "Atrás" (back from a category's subsorts to the categories), 0 when not shown.
 Ptr CatalogBackButton();
 
+constexpr int kErrorIntersects = 11;    // another object is there: then the cursor tries its free places
 constexpr int kErrorNeedsSurface = 24;  // STR# 137 entry 23, "Must place on a table or surface"
 std::string PlacementErrorText(int code);  // the game's message, UTF-8
 // The same on top of another object (a lamp on a table): `surface` is the part standing on the

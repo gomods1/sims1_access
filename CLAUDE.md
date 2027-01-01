@@ -30,12 +30,29 @@ corner/tile cursor for walls, rooms, floors, wallpaper, pools, terrain and upper
 ready-made rooms and warnings before walls cut anything off; `nav/build_mode.cpp`), the house
 overview on entering build mode, the family watch (needs, actions, rooms, relationships, money;
 `nav/sim_watch.cpp`), trips (Hot Date downtown, Unleashed's Old Town map and pet adoption), the
-wardrobe and the pet picker. Not done yet: see `ROADMAP.md` (Vacation, Superstar and Makin'
+wardrobe and the pet picker. Since 2027-01-01 an independent review (`REVIEWS.md`) and its fixes, heard live: focus interrupts speech; the first Ctrl+Up reads what was not said; the neighborhood lands on its houses; relationships say friend, crush and love, needs and relationships their arrows; the queue says what runs and what is cancelled; things that break, leak or burn are announced; "go here" on the map's floor; undo and redo, ponds, terrain's real refusals and the tools' own running cost in build mode; lamps on tables by the arrows; the by-room catalog (F2 again). Not done yet: see `ROADMAP.md` (Vacation, Superstar and Makin'
 Magic flows, a tile cursor for buy mode). Screen
 inventory: `SCREENS.md`. Verified targets: `PATCH_TARGETS.md`; layouts: `STRUCTS.md`.
 
 ## Working on this machine (read first)
 
+- **More than one PC** (since 2027-01-01): `tools/paths.py` finds the game through Steam's own library list
+  (`SIMS1_GAME` overrides it) and Prism beside the mods folder; no tool names a drive or a user any more. the drive
+  and home folder in the notes below are the first PC's. Ghidra is only there; elsewhere use `tools/disasm.py`.
+- **Launching**: `python tools/game.py launch` starts the exe itself with its app id in the environment: no
+  Steam prompt for arguments, and it works while the Steam window is stuck (Steam must be running).
+- **The game stays behind the user's windows** while `SimsAccess\stay_behind.txt` is there (launch makes it): each time it
+  takes the foreground the dev core hands it back. Without it a game that had come to the front took the
+  user's typing (2027-01-01). **Run `python tools/game.py front` when done**, or nobody can play on that PC.
+- **Dev loop**: `mod\build.bat quick` compiles only what changed and deploys the core (5 s for a file; a new string
+  recompiles everything). `deploy` first, and before a release.
+- `python tools/say.py <keys>` presses keys and prints what the mod said, each key as soon as the last one was
+  answered: `down*text` presses until the text is heard and stops when the answers repeat, `until:text` listens, `ok`
+  closes notices. Put a whole path in one call: a later call acts even when an earlier one failed.
+- `python tools/mod_strings.py add <json>` puts new strings into every language at once (`{id: {language: text}}`).
+- `SimsAccess\force_active.txt` is needed for the game's own keys (P, F1...) while it is behind. With Caps Lock on
+  the game ignores its letter keys (it compares small letters): the mod sends them small (`input::OnChar`).
+- `python tools/objvar.py` lists the lot's objects and sets a SimAntics variable (`118 15 1` breaks the fridge).
 - **The user uses this PC while sessions run** (e.g. audio in Chrome in front of the game). Never
   move the real mouse, steal focus, or grab the screen. Use `tools/game.py shot` (PrintWindow,
   works while the game is covered) and `tools/frida/virtual_mouse.js` (fakes `GetCursorPos` for
@@ -92,8 +109,8 @@ inventory: `SCREENS.md`. Verified targets: `PATCH_TARGETS.md`; layouts: `STRUCTS
   `SimsAccess\force_active.txt` the core keeps the game's app-active flag set, so the game takes
   input while other windows are in front (development only). `version.dll` and `SpeechHost.exe`
   only update after the game exits.
-- **Launching**: the game restarts itself through Steam (SteamStub) with its arguments, and Steam
-  then waits for the user to confirm "launch with these arguments" (2026-09-23: `launch.py` and
+- **Launching, before 2027-01-01** (`game.py launch` above does none of this): the game restarts itself
+  through Steam (SteamStub) with its arguments, and Steam then waits for the user to confirm "launch with these arguments" (2026-09-23: `launch.py` and
   `game.py launch` both hung there; every later launch queues behind it). Ask the user to accept
   it, or launch with no arguments (`steam://run/3314060`). `launch.py` writes the user's
   foreground window to `SimsAccess

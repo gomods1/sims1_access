@@ -7,6 +7,8 @@
 #include <vector>
 
 #include "../game/memory.h"
+#include "../game/rtti.h"
+#include "../game/ui.h"
 
 namespace nav {
 
@@ -144,9 +146,14 @@ inline bool IsTextOnly(const Group& g) {
 
 // Index of the first item that is not text (what focus lands on when entering the group).
 inline int FirstControl(const Group& g) {
-    for (int i = 0; i < (int)g.items.size(); i++)
-        if (g.items[i].role != Role::Text) return i;
-    return 0;
+    int first = -1;
+    for (int i = 0; i < (int)g.items.size(); i++) {
+        if (g.items[i].role == Role::Text) continue;
+        if (first < 0) first = i;
+        // one that can be used, when the group has any (build mode starts with a disabled Undo)
+        if (g.items[i].role != Role::Button || game::ButtonEnabled(g.items[i].widget)) return i;
+    }
+    return first < 0 ? 0 : first;
 }
 
 }  // namespace nav
